@@ -14,7 +14,8 @@ export const HESITATION_THRESHOLD = 0.2;
 export const STREAK_STEP = 0.05;
 export const STREAK_CAP = 0.35;
 export const SHIELD_PENALTY = 150;
-export const MAX_GAMES_PER_DAY = 5;
+// Limite di Torri al giorno. null = nessun limite (disattivato per ora; rimettere 5 per riattivarlo).
+export const MAX_GAMES_PER_DAY = null;
 
 // Sotto questo numero di risposte registrate per un club si usa il moltiplicatore "a freddo".
 export const MIN_LOCAL_SAMPLES = 8;

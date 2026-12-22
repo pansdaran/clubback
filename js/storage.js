@@ -31,15 +31,18 @@ const previousDay = (day) => {
   return dayKey(new Date(y, m - 1, d - 1));
 };
 
-export function gamesLeft(day = dayKey()) {
+const playedOn = (day) => {
   const a = read('attempts', null);
-  return Math.max(0, MAX_GAMES_PER_DAY - (a?.day === day ? a.count : 0));
+  return a?.day === day ? a.count : 0;
+};
+
+export function gamesLeft(day = dayKey(), max = MAX_GAMES_PER_DAY) {
+  return max === null ? Infinity : Math.max(0, max - playedOn(day));
 }
 
-export function consumeGame(day = dayKey()) {
-  const left = gamesLeft(day);
-  if (!left) return false;
-  write('attempts', { day, count: MAX_GAMES_PER_DAY - left + 1 });
+export function consumeGame(day = dayKey(), max = MAX_GAMES_PER_DAY) {
+  if (!gamesLeft(day, max)) return false;
+  write('attempts', { day, count: playedOn(day) + 1 });
   return true;
 }
 

@@ -91,11 +91,13 @@ test('punteggi, rarità, bonus e streak', () => {
   assert.equal(finalScore([], { shieldsUsed: 1 }).score, 0);
 });
 
-test('limite di 5 Torri al giorno e streak', () => {
+test('limite giornaliero (con 5 e disattivato) e streak', () => {
   store.resetMemory();
-  for (let i = 0; i < 5; i++) assert.equal(store.consumeGame('2026-12-21'), true);
-  assert.equal(store.consumeGame('2026-12-21'), false);
-  assert.equal(store.gamesLeft('2026-12-22'), 5);
+  for (let i = 0; i < 5; i++) assert.equal(store.consumeGame('2026-12-21', 5), true);
+  assert.equal(store.consumeGame('2026-12-21', 5), false);
+  assert.equal(store.gamesLeft('2026-12-22', 5), 5);
+  for (let i = 0; i < 20; i++) assert.equal(store.consumeGame('2026-12-23', null), true);
+  assert.equal(store.gamesLeft('2026-12-23', null), Infinity);
   assert.equal(store.touchStreak('2026-12-31'), 1);
   assert.equal(store.touchStreak('2027-01-01'), 2);
   assert.equal(store.touchStreak('2027-01-01'), 2);

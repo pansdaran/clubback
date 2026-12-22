@@ -54,7 +54,7 @@ revisione) sono in `meta.pages`; gli autori sono nella cronologia di ciascuna vo
 | Tema | Comportamento |
 |---|---|
 | Invio valido | Si sceglie un calciatore dai suggerimenti. Testo libero o un nome già usato non fermano il timer. |
-| Limite | 5 Torri per giorno di calendario (ora locale), in tutte le modalità; la partita conta all'avvio. |
+| Limite | **Disattivato per ora.** Con `MAX_GAMES_PER_DAY = 5` in `js/config.js`: 5 Torri per giorno di calendario (ora locale), in tutte le modalità; la partita conta all'avvio. |
 | Niente vicoli ciechi | Ogni piano ha più risposte valide dei piani precedenti che possono consumarle. |
 | Rarità a freddo | `1 + 1/√(risposte valide)`, limitata a 1.0x–2.0x. |
 | Rarità con storico | Da 8 risposte salvate per quel club: `3 − 4 × quota della scelta`, limitata a 1.0x–3.0x. |

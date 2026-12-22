@@ -39,11 +39,15 @@ function banner(text) {
 
 function refreshHome() {
   const left = store.gamesLeft();
-  $('stat-left').textContent = `${left}/${R.MAX_GAMES_PER_DAY}`;
+  const limit = R.MAX_GAMES_PER_DAY;
+  $('stat-left').textContent = `${left}/${limit}`;
+  $('stat-left').parentElement.hidden = limit === null;
+  $('rule-limit').hidden = limit === null;
+  $('rule-limit').textContent = `Massimo ${limit} Torri al giorno, in qualsiasi modalità.`;
   $('stat-best').textContent = store.getBest();
   $('stat-streak').textContent = store.currentStreak();
   for (const b of document.querySelectorAll('[data-start]')) b.disabled = !db || !left;
-  if (db && !left) banner('Hai usato le 5 Torri di oggi. Si riparte a mezzanotte!');
+  if (db && !left) banner(`Hai usato le ${limit} Torri di oggi. Si riparte a mezzanotte!`);
 }
 
 function goHome() {
@@ -398,7 +402,8 @@ function bind() {
   });
   $('btn-mute').addEventListener('click', () => { toggleMute(); unlock(); paintMute(); });
   $('btn-home').addEventListener('click', () => {
-    if (game && !confirm('Abbandonare la Torre? La partita conta comunque tra le 5 di oggi.')) return;
+    const counts = R.MAX_GAMES_PER_DAY === null ? '' : ` La partita conta comunque tra le ${R.MAX_GAMES_PER_DAY} di oggi.`;
+    if (game && !confirm(`Abbandonare la Torre?${counts}`)) return;
     goHome();
   });
   $('btn-again').addEventListener('click', goHome);

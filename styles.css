@@ -52,7 +52,7 @@ h2 { margin: 0 0 6px; font-size: 1.25rem; }
 .btn:active:not(:disabled) { transform: translateY(2px); }
 
 .challenge-card { background: var(--card); border: 3px solid var(--sky); border-radius: var(--radius); padding: 14px; margin-bottom: 12px; text-align: center; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 16px 0; }
+.stats { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 8px; margin: 16px 0; }
 .stats div { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 8px; text-align: center; }
 .stats dt { font-size: .72rem; color: var(--muted); }
 .stats dd { margin: 0; font-size: 1.5rem; font-weight: 800; }
