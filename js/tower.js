@@ -30,7 +30,7 @@ export function hasNoDeadEnd(clubIds, clubs) {
 }
 
 function candidatesFor(floor, entries, rng) {
-  if (floor === 0) return shuffle(entries.filter((c) => c.current && c.set.size), rng);
+  if (floor === 0) return shuffle(entries.filter((c) => c.current && c.tier === 1), rng);
   const [lo, hi] = TIER_BANDS[floor];
   const exact = entries.filter((c) => c.tier >= lo && c.tier <= hi);
   const tolerated = entries.filter((c) => c.tier === lo - 1 || c.tier === hi + 1);
@@ -41,7 +41,7 @@ function candidatesFor(floor, entries, rng) {
 export function generateTower(clubs, rng, { maxSteps = 20000 } = {}) {
   const entries = Object.entries(clubs)
     .map(([id, c]) => ({ id, tier: c.difficulty_tier, current: !!c.is_current_serie_a, set: new Set(c.valid_players) }))
-    .filter((c) => c.set.size > 0);
+    .filter((c) => c.set.size > 0 && c.tier > 0); // tier 0: fuori dalla Torre
   const pools = TIER_BANDS.map((_, floor) => candidatesFor(floor, entries, rng));
   const chosen = [];
   const used = new Set();

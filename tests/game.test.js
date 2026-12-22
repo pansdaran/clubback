@@ -18,7 +18,7 @@ test('il database rispetta lo schema', () => {
   assert.equal(db.meta.total_players, Object.keys(db.players).length);
   assert.equal(db.meta.total_clubs, Object.keys(db.clubs).length);
   for (const [id, c] of Object.entries(db.clubs)) {
-    assert.ok(c.difficulty_tier >= 1 && c.difficulty_tier <= 10, id);
+    assert.ok(c.difficulty_tier >= 0 && c.difficulty_tier <= 10, id);
     assert.equal(c.colors.length, 2);
     assert.ok(c.colors.every((x) => /^#[0-9a-f]{6}$/i.test(x)));
     assert.ok(c.valid_players.length && c.valid_players.every((p) => db.players[p]), id);
@@ -30,7 +30,7 @@ test('il database rispetta lo schema', () => {
   assert.equal(Object.values(db.clubs).filter((c) => c.is_current_serie_a).length, 20);
 });
 
-test('timer dei piani', () => assert.deepEqual(TIMERS, [8, 12, 15, 18, 21, 24, 27, 30, 33, 36]));
+test('timer dei piani', () => assert.deepEqual(TIMERS, [15, 15, 18, 18, 21, 24, 27, 30, 33, 36]));
 
 test('ricerca senza accenti, maiuscole e trattini', () => {
   assert.equal(normalize('Vanja Milinković-Savić'), 'vanja milinkovic savic');

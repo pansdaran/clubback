@@ -158,15 +158,15 @@ def search_key(name):
     return re.sub(r"[^a-z0-9]+", " ", unidecode(name).lower().replace("'", "")).strip()
 
 
-def assign_tiers(clubs, popularity):
-    """Serie A attuale = tier 1. Gli altri: più notorietà e più giocatori = più facile (2..10)."""
-    others = [c for c, v in clubs.items() if not v["is_current_serie_a"]]
-    others.sort(key=lambda c: (-(popularity.get(c, 0) + 10 * min(len(clubs[c]["valid_players"]), 10)), c))
-    for rank, club_id in enumerate(others):
-        clubs[club_id]["difficulty_tier"] = 2 + rank * 9 // len(others)
+def assign_tiers(clubs, floors, aliases=None):
+    """Il piano di ogni club è scelto a mano (overrides "floors"); 0 = non esce nella Torre."""
     for v in clubs.values():
-        if v["is_current_serie_a"]:
-            v["difficulty_tier"] = 1
+        v["difficulty_tier"] = 0
+    for floor, names in floors.items():
+        for name in names:
+            club_id = find(clubs, name, "club", aliases)
+            if club_id:
+                clubs[club_id]["difficulty_tier"] = int(floor)
 
 
 # ---------- Correzioni manuali ----------
@@ -420,8 +420,9 @@ def build(wiki, session, overrides):
                     and len(v["valid_players"]) < 2 and popularity[c] < MIN_SINGLE_LINKS]:
         del clubs[club_id]
 
-    assign_tiers(clubs, popularity)
     apply_overrides(players, clubs, overrides, aliases)
+    # Dopo i ritocchi, così "floors" usa i nomi italiani dei club.
+    assign_tiers(clubs, overrides.get("floors", {}), aliases)
     # Chi è stato tolto dagli override non è più un caso da controllare.
     gone = tuple(f"{p['entry'].name} ({p['club_name']})" for q, p in raw.items() if q not in players)
     doubts = {title: [r for r in rows if not (gone and r.startswith(gone))] for title, rows in doubts.items()}
@@ -465,9 +466,10 @@ def problems(db, min_squad=18, min_players=450):
         found.append(f"rose sospette (<{min_squad}): " + ", ".join(thin))
     if db["meta"]["total_players"] < min_players:
         found.append(f"solo {db['meta']['total_players']} calciatori")
-    for tier in range(2, 11):
-        if not any(c["difficulty_tier"] == tier for c in db["clubs"].values()):
-            found.append(f"nessun club di tier {tier}")
+    for tier in range(1, 11):
+        n = sum(c["difficulty_tier"] == tier for c in db["clubs"].values())
+        if n < 5:
+            found.append(f"solo {n} club al piano {tier}")
     return found
 
 

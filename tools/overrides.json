@@ -4,10 +4,11 @@
     "I riferimenti a club e calciatori accettano il QID oppure il nome esatto.",
     "transfers: sposta un calciatore; se 'to' non è un club di Serie A il calciatore esce dal database.",
     "add_career / remove_career: aggiunge o toglie un club dalla carriera.",
-    "clubs: colors, difficulty_tier (1-10), name, country, pattern (plain|stripes|hoops|halves|sleeves|sash|band) o exclude.",
+    "clubs: colors, difficulty_tier (0-10), name, country, pattern (plain|stripes|hoops|halves|sleeves|sash|band) o exclude.",
     "add_clubs: [{id, name, country, colors, difficulty_tier}], add_players: [{id, name, current_club, nationality}].",
     "Le righe in _esempi NON vengono applicate: copiarle nelle liste vere per usarle.",
-    "Le voci con chiave QID in clubs danno nomi italiani e colori curati ai club più noti."
+    "Le voci con chiave QID in clubs danno nomi italiani e colori curati ai club più noti.",
+    "floors: i club che possono uscire a ogni piano della Torre (1-10). Chi non è elencato resta nel database ma non esce (tier 0)."
   ],
   "_esempi": {
     "transfers": [
@@ -1226,5 +1227,143 @@
       ],
       "pattern": "plain"
     }
+  },
+  "floors": {
+    "1": [
+      "Inter",
+      "Milan",
+      "Juventus",
+      "Napoli",
+      "Roma",
+      "Atalanta",
+      "Lazio",
+      "Fiorentina"
+    ],
+    "2": [
+      "Torino",
+      "Bologna",
+      "Como",
+      "Genoa",
+      "Cagliari",
+      "Udinese",
+      "Parma",
+      "Sassuolo"
+    ],
+    "3": [
+      "Real Madrid",
+      "Manchester City",
+      "Manchester United",
+      "Chelsea",
+      "Paris Saint-Germain",
+      "Bayern Monaco",
+      "Tottenham",
+      "Atlético Madrid",
+      "Borussia Dortmund"
+    ],
+    "4": [
+      "Barcellona",
+      "Arsenal",
+      "Ajax",
+      "Marsiglia",
+      "Lille",
+      "Sampdoria",
+      "Verona",
+      "Empoli",
+      "Lecce",
+      "Monza"
+    ],
+    "5": [
+      "Venezia",
+      "Frosinone",
+      "Monaco",
+      "Porto",
+      "Benfica",
+      "Aston Villa",
+      "Bayer Leverkusen",
+      "Everton",
+      "Red Bull Salisburgo",
+      "Eintracht Francoforte",
+      "Salernitana",
+      "Spezia",
+      "Cremonese"
+    ],
+    "6": [
+      "PSV",
+      "Dinamo Zagabria",
+      "Sporting Lisbona",
+      "Lione",
+      "Lipsia",
+      "Palermo",
+      "Villarreal",
+      "Nottingham Forest",
+      "Leeds",
+      "Genk",
+      "Club Brugge",
+      "Rennes",
+      "SPAL"
+    ],
+    "7": [
+      "AZ Alkmaar",
+      "Basilea",
+      "Borussia Mönchengladbach",
+      "Valencia",
+      "Siviglia",
+      "Betis",
+      "Brighton",
+      "Bournemouth",
+      "Fulham",
+      "Bari",
+      "Pisa",
+      "Perugia",
+      "Pescara"
+    ],
+    "8": [
+      "Watford",
+      "Wolfsburg",
+      "Southampton",
+      "West Ham",
+      "Newcastle",
+      "Liverpool",
+      "Nizza",
+      "Crotone",
+      "Reggina",
+      "Hajduk Spalato",
+      "Stella Rossa",
+      "Shakhtar Donetsk",
+      "Boca Juniors"
+    ],
+    "9": [
+      "River Plate",
+      "Feyenoord",
+      "Fenerbahçe",
+      "Galatasaray",
+      "Celtic",
+      "Leicester City",
+      "Modena",
+      "Cesena",
+      "Ascoli",
+      "Vicenza",
+      "Avellino",
+      "Juve Stabia",
+      "Catanzaro",
+      "Siena"
+    ],
+    "10": [
+      "Stoccarda",
+      "Schalke 04",
+      "Werder Brema",
+      "Amburgo",
+      "Hertha Berlino",
+      "Hoffenheim",
+      "Nantes",
+      "Tolosa",
+      "Bordeaux",
+      "Crystal Palace",
+      "Braga",
+      "Brescia",
+      "Ternana",
+      "Carpi",
+      "Cosenza"
+    ]
   }
 }

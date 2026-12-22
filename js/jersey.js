@@ -29,7 +29,7 @@ export function jersey({ colors = [], pattern = 'plain', label = 'Maglia' } = {}
 
   svg.append(
     clip, fill,
-    el('path', { d: BODY, fill: 'none', stroke: '#10261a', 'stroke-width': 2.5, 'stroke-linejoin': 'round' }),
+    el('path', { d: BODY, fill: 'none', stroke: '#f4efe4', 'stroke-width': 2.5, 'stroke-linejoin': 'round' }),
     el('path', { d: 'M38 8 C42 18 50 23 60 23 C70 23 78 18 82 8', fill: 'none', stroke: b, 'stroke-width': 5 }),
   );
   return svg;

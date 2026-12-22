@@ -5,14 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'self'">
   <meta name="description" content="CLUBBACK: scala la Torre di 10 piani indovinando i calciatori della Serie A 2026/27 dai loro club.">
-  <meta name="theme-color" content="#0f7a43">
+  <meta name="theme-color" content="#0d1020">
   <title>CLUBBACK · La Torre del calcio</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f7a43'/%3E%3Cpath d='M8 26h16v-5H8zm2-7h12v-5H10zm3-7h6V7h-6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1020'/%3E%3Cpath d='M16 8L6 16L16 24ZM27 8L17 16L27 24Z' fill='%23ff6a3d'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="w-club" viewBox="-6 -4 190 68"><g fill="none" stroke="currentColor" stroke-width="12"><path transform="translate(0 0)" d="M34 7H15L7 15V45L15 53H34"/><path transform="translate(46 0)" d="M7 1V53H34"/><path transform="translate(92 0)" d="M7 1V45L15 53H27L35 45V1"/><path transform="translate(138 0)" d="M7 7H26L33 14V23L26 30H7M26 30L35 38V45L27 53H7M7 1V59"/></g></symbol>
+    <symbol id="w-back" viewBox="-6 -4 190 68"><g fill="none" stroke="currentColor" stroke-width="12"><path transform="translate(0 0)" d="M7 7H26L33 14V23L26 30H7M26 30L35 38V45L27 53H7M7 1V59"/><path transform="translate(46 0)" d="M7 59V16L16 7H26L35 16V59M7 37H35"/><path transform="translate(92 0)" d="M34 7H15L7 15V45L15 53H34"/><path transform="translate(138 0)" d="M7 1V59M37 3L12 30L37 57"/></g></symbol>
+    <symbol id="rewind" viewBox="0 0 64 60"><path fill="currentColor" d="M30 0L0 30L30 60ZM64 0L34 30L64 60Z"/></symbol>
+  </svg>
   <header class="topbar">
-    <button type="button" class="brand" id="btn-home">CLUB<span>BACK</span></button>
+    <button type="button" class="brand" id="btn-home" aria-label="CLUBBACK: torna alla partenza">
+      <svg class="brand-mark" aria-hidden="true"><use href="#rewind"/></svg>
+      <svg class="brand-word w1" viewBox="-6 -4 190 68" aria-hidden="true"><use href="#w-club"/></svg>
+      <svg class="brand-word w2" viewBox="-6 -4 190 68" aria-hidden="true"><use href="#w-back"/></svg>
+    </button>
     <p class="db-date" id="db-date">Caricamento rose…</p>
     <button type="button" class="icon-btn" id="btn-mute" aria-pressed="false">🔊</button>
   </header>
@@ -22,7 +31,15 @@
     <noscript><p class="banner">Per giocare serve JavaScript.</p></noscript>
 
     <section id="screen-home" class="screen">
-      <h1>Scala la Torre</h1>
+      <h1 class="logo">
+        <span class="sr-only">CLUBBACK: scala la Torre</span>
+        <svg class="logo-word w1" viewBox="-6 -4 190 68" aria-hidden="true"><use href="#w-club"/></svg>
+        <span class="logo-row" aria-hidden="true">
+          <svg class="logo-mark"><use href="#rewind"/></svg>
+          <svg class="logo-word w2" viewBox="-6 -4 190 68"><use href="#w-back"/></svg>
+        </span>
+      </h1>
+      <p class="tagline">Torna indietro nelle carriere</p>
       <p class="lead">10 piani, 10 club. A ogni piano indovina un calciatore della <strong>Serie A 2026/27</strong> che ha giocato in quella maglia. Il tempo corre, un errore e cadi.</p>
 
       <div class="challenge-card" id="challenge-card" hidden>
@@ -49,7 +66,7 @@
         <ul>
           <li>Scrivi almeno 2 lettere e scegli il calciatore dai suggerimenti.</li>
           <li>Lo stesso calciatore vale una sola volta per Torre.</li>
-          <li>Tempo: 8s al 1° piano, 12s al 2°, poi 3s in più a ogni piano.</li>
+          <li>Tempo: 15s ai primi due piani, poi sempre di più fino ai 36s del 10°.</li>
           <li>Risposta sbagliata o tempo scaduto: partita finita (salvo lo scudo in Allenamento).</li>
           <li>Punti: base del piano × rarità, più fino a 50 punti di velocità. Bonus 10/10 e zero esitazioni.</li>
           <li>Massimo 5 Torri al giorno, in qualsiasi modalità.</li>
