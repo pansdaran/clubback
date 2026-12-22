@@ -9,7 +9,7 @@
     "Le righe in _esempi NON vengono applicate: copiarle nelle liste vere per usarle.",
     "Le voci con chiave QID in clubs danno nomi italiani e colori curati ai club più noti.",
     "floors: i club che possono uscire a ogni piano della Torre (1-10). Chi non è elencato resta nel database ma non esce (tier 0).",
-    "floors 2: chi ha giocato in Serie A dal 2020/21 e oggi non c'è (da aggiornare a ogni stagione)."
+    "floors 2: chi ha giocato in Serie A dal 2020/21 e oggi non c'è, più alcuni club noti con almeno 10 giocatori da indovinare."
   ],
   "_esempi": {
     "transfers": [
@@ -1255,13 +1255,16 @@
       "Spezia",
       "Salernitana",
       "Cremonese",
-      "Pisa"
+      "Pisa",
+      "Marsiglia",
+      "Chelsea",
+      "Ajax",
+      "Benfica"
     ],
     "3": [
       "Real Madrid",
       "Manchester City",
       "Manchester United",
-      "Chelsea",
       "Paris Saint-Germain",
       "Bayern Monaco",
       "Tottenham",
@@ -1271,17 +1274,14 @@
     "4": [
       "Barcellona",
       "Arsenal",
-      "Ajax",
-      "Marsiglia",
       "Lille",
-      "Lecce"
+      "Lecce",
+      "Porto"
     ],
     "5": [
       "Venezia",
       "Frosinone",
       "Monaco",
-      "Porto",
-      "Benfica",
       "Aston Villa",
       "Bayer Leverkusen",
       "Everton",
@@ -1300,8 +1300,8 @@
       "Leeds",
       "Genk",
       "Club Brugge",
-      "Rennes",
-      "SPAL"
+      "SPAL",
+      "Rennes"
     ],
     "7": [
       "AZ Alkmaar",
@@ -1318,7 +1318,6 @@
       "Pescara"
     ],
     "8": [
-      "Watford",
       "Wolfsburg",
       "Southampton",
       "West Ham",
@@ -1330,7 +1329,8 @@
       "Stella Rossa",
       "Shakhtar Donetsk",
       "Boca Juniors",
-      "Crotone"
+      "Crotone",
+      "Watford"
     ],
     "9": [
       "River Plate",

@@ -4362,7 +4362,7 @@
     "#00428c",
     "#ffffff"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q122733082",
     "Q123515762",
@@ -4393,7 +4393,7 @@
     "#d8192c",
     "#ffffff"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q106691309",
     "Q110616805",
@@ -4442,7 +4442,7 @@
     "#ffffff",
     "#2faee0"
    ],
-   "difficulty_tier": 4,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q106200290",
     "Q110320890",
@@ -11117,7 +11117,7 @@
     "#ffffff",
     "#d2122e"
    ],
-   "difficulty_tier": 4,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q104602629",
     "Q105620383",
@@ -11981,7 +11981,7 @@
     "#1c46a0",
     "#ffffff"
    ],
-   "difficulty_tier": 3,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q110616805",
     "Q111145131",
