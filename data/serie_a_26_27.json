@@ -4180,7 +4180,7 @@
     "#e2001a",
     "#ffffff"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q21171299",
     "Q24084301",
@@ -4521,7 +4521,7 @@
     "#f5d000",
     "#d0202e"
    ],
-   "difficulty_tier": 4,
+   "difficulty_tier": 1,
    "valid_players": [
     "Q101246957",
     "Q102156391",
@@ -5440,7 +5440,7 @@
     "#1b4a9c",
     "#ffffff"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q107446975",
     "Q120907522",
@@ -6272,7 +6272,7 @@
     "#0b5ea8",
     "#111111"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q115110251",
     "Q29441778",
@@ -8450,7 +8450,7 @@
     "#d51f2c",
     "#ffffff"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 1,
    "valid_players": [
     "Q108816588",
     "Q110493351",
@@ -9496,7 +9496,7 @@
     "#0b2a5b",
     "#d81e3a"
    ],
-   "difficulty_tier": 3,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q106691309",
     "Q18962",
@@ -9646,7 +9646,7 @@
     "#111111",
     "#f47b20"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 1,
    "valid_players": [
     "Q105955048",
     "Q107999124",
@@ -11257,7 +11257,7 @@
     "#f7d117",
     "#1c4f9c"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 1,
    "valid_players": [
     "Q102156391",
     "Q106266670",
