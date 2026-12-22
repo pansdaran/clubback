@@ -635,15 +635,6 @@
       ],
       "pattern": "plain"
     },
-    "Q6664": {
-      "name": "Cesena",
-      "country": "ITA",
-      "colors": [
-        "#ffffff",
-        "#111111"
-      ],
-      "pattern": "plain"
-    },
     "Q6690": {
       "name": "Crotone",
       "country": "ITA",
@@ -1214,6 +1205,15 @@
     },
     "Q9653": {
       "country": "ENG"
+    },
+    "Q16848949": {
+      "name": "Cesena",
+      "country": "ITA",
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "plain"
     }
   }
 }

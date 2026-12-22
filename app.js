@@ -424,7 +424,7 @@ async function init() {
   }
   index = buildIndex(db.players);
   $('db-date').textContent = `Rose al ${formatDate(db.meta.updated_at)}`;
-  $('footer-date').textContent = `Stagione ${db.meta.season} · rose aggiornate al ${formatDate(db.meta.updated_at)} · ${db.meta.total_players} calciatori, ${db.meta.total_clubs} club${db.meta.source === 'roster+wikidata' ? ' (rose parziali)' : ''}.`;
+  $('footer-date').textContent = `Stagione ${db.meta.season} · rose aggiornate al ${formatDate(db.meta.updated_at)} · ${db.meta.total_players} calciatori, ${db.meta.total_clubs} club.`;
   goHome();
   loadChallenge();
 }

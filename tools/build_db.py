@@ -1,43 +1,45 @@
 #!/usr/bin/env python3
-"""Costruisce data/serie_a_26_27.json da Wikidata (CC0). Da eseguire una tantum.
+"""Costruisce data/serie_a_26_27.json. Da eseguire una tantum.
 
     pip install -r tools/requirements.txt
     export CLUBBACK_CONTACT="https://github.com/UTENTE/clubback"
-    python3 tools/build_db.py --roster tools/roster.json   # consigliato
-    python3 tools/build_db.py                              # rose scoperte da Wikidata
+    python3 tools/build_db.py
 
-Usa solo l'endpoint SPARQL ufficiale (nessuno scraping), poi applica tools/overrides.json.
+Rose (al 10 settembre 2026) e carriere vengono dalla Wikipedia in italiano (CC BY-SA 4.0),
+colori, paese e notorietà dei club da Wikidata (CC0). Solo API ufficiali, nessuno scraping.
+tools/overrides.json è applicato per ultimo. I casi dubbi finiscono in tools/dubbi.md.
 """
 import argparse
-import datetime as dt
 import json
 import os
 import re
 import sys
 import time
 import zlib
+from collections import Counter
 from pathlib import Path
 
 import requests
 from unidecode import unidecode
+
+import wikipedia
 
 ROOT = Path(__file__).resolve().parent.parent
 OVERRIDES = ROOT / "tools" / "overrides.json"
 OUTPUT = ROOT / "data" / "serie_a_26_27.json"
 ENDPOINT = "https://query.wikidata.org/sparql"
 
-FOOTBALLER = "Q937857"
-FOOTBALL_CLUB = "Q476028"
-SPORTS_CLUB = "Q847017"  # polisportive come il Boca Juniors
-MENS_TEAM = "Q103229495"  # "squadra maschile", voce separata dal club
-NATIONAL_TEAM = "Q6979593"
-MIN_BIRTH_YEAR = 1982  # scarta ex giocatori con appartenenze mai chiuse
+SNAPSHOT = "2026-09-10"  # mercato estivo chiuso
+REPORT = ROOT / "tools" / "dubbi.md"
 MIN_CLUB_LINKS = 10  # scarta squadre quasi sconosciute, impossibili da indovinare
 MIN_SINGLE_LINKS = 20  # con un solo calciatore valido il club deve essere più noto
-STALE_YEARS = 10
+# Codici paese delle rose (ISO) convertiti nelle sigle calcistiche.
+FIFA = {"DEU": "GER", "CHE": "SUI", "SWI": "SUI", "NGR": "NGA", "HRV": "CRO", "NLD": "NED", "DNK": "DEN", "PRT": "POR",
+        "GRC": "GRE", "XKS": "KOS", "BGR": "BUL", "CHL": "CHI", "URY": "URU"}
 RESERVE_RE = re.compile(
     r"(\b(u|under)[ -]?\d{2}\b|primavera|juniores|giovanil|youth|academy|reserves?\b|riserve|"
-    r"next gen|futuro\b|castilla|mestalla|junior team|recreativo granada|jong |amateur|\bII\b|\bB\b$|femminile|women)",
+    r"next gen|futuro\b|castilla|mestalla|junior team|recreativo granada|bilbao athletic|baskonia|"
+    r"jong |amateur|\bII\b|\s[BC23]$|femminile|women)",
     re.IGNORECASE,
 )
 FALLBACK_COLORS = ["#a81c2c", "#1d4fa3", "#0f7a43", "#5b2a86", "#f47b20", "#111111", "#d5001c", "#1c9ad6"]
@@ -47,17 +49,17 @@ def qid(uri):
     return uri.rsplit("/", 1)[-1]
 
 
-def make_session():
+def user_agent():
     contact = os.environ.get("CLUBBACK_CONTACT", "").strip()
     if not contact:
         print("AVVISO: imposta CLUBBACK_CONTACT (URL del repo o email): lo chiede la "
               "User-Agent policy di Wikimedia.", file=sys.stderr)
+    return f"CLUBBACK-build-db/2.0 ({contact or 'contatto non impostato'}) python-requests/{requests.__version__}"
+
+
+def make_session():
     session = requests.Session()
-    session.headers.update({
-        "User-Agent": f"CLUBBACK-build-db/1.0 ({contact or 'contatto non impostato'}) "
-                      f"python-requests/{requests.__version__}",
-        "Accept": "application/sparql-results+json",
-    })
+    session.headers.update({"User-Agent": user_agent(), "Accept": "application/sparql-results+json"})
     return session
 
 
@@ -87,143 +89,26 @@ def batches(items, size=150):
         yield " ".join(f"wd:{x}" for x in items[i:i + size])
 
 
-def resolve_clubs(session, config):
-    """Dai titoli di it.wikipedia ai QID: niente QID scritti a mano."""
-    titles = " ".join(f'{json.dumps(c["itwiki"], ensure_ascii=False)}@it' for c in config)
-    rows = sparql(session, f"""
-      SELECT ?club ?title WHERE {{
-        VALUES ?title {{ {titles} }}
-        ?page schema:name ?title ; schema:isPartOf <https://it.wikipedia.org/> ; schema:about ?club .
-      }}""")
-    found = {r["title"]["value"]: qid(r["club"]["value"]) for r in rows}
-    missing = [c["itwiki"] for c in config if c["itwiki"] not in found]
-    if missing:
-        raise RuntimeError("Titoli it.wikipedia non trovati (correggere overrides.json): " + ", ".join(missing))
-    return {found[c["itwiki"]]: c for c in config}
-
-
-# In Wikidata "tuttora in squadra" è una data di fine assente oppure di valore sconosciuto.
-OPEN_END = "OPTIONAL { ?st pq:P582 ?end } FILTER(!BOUND(?end) || !isLiteral(?end))"
-
-
-def fetch_squads(session, club_ids):
-    """Calciatori con un'appartenenza ancora aperta a uno dei club di Serie A."""
-    values = " ".join(f"wd:{c}" for c in club_ids)
-    rows = sparql(session, f"""
-      SELECT DISTINCT ?p WHERE {{
-        VALUES ?club {{ {values} }}
-        ?p p:P54 ?st . ?st ps:P54 ?club .
-        ?p wdt:P106 wd:{FOOTBALLER} ; wdt:P569 ?birth .
-        FILTER(YEAR(?birth) >= {MIN_BIRTH_YEAR})
-        {OPEN_END}
-        FILTER NOT EXISTS {{ ?st wikibase:rank wikibase:DeprecatedRank }}
-        FILTER NOT EXISTS {{ ?p wdt:P570 ?death }}
-      }}""")
-    return {qid(r["p"]["value"]) for r in rows}
-
-
-def resolve_players(session, names):
-    """Dal nome al QID; in caso di omonimia vince la voce con più sitelink."""
-    best = {}
-    for i in range(0, len(names), 40):
-        values = " ".join(f"{json.dumps(n, ensure_ascii=False)}@{lang}"
-                          for n in names[i:i + 40] for lang in ("it", "en", "mul"))
-        rows = sparql(session, f"""
-          SELECT ?name ?p ?links WHERE {{
-            VALUES ?name {{ {values} }}
-            ?p rdfs:label|skos:altLabel ?name ; wdt:P106 wd:{FOOTBALLER} ;
-               wdt:P569 ?birth ; wikibase:sitelinks ?links .
-            FILTER(YEAR(?birth) >= {MIN_BIRTH_YEAR})
-          }}""")
-        for r in rows:
-            name, candidate = r["name"]["value"], (int(r["links"]["value"]), qid(r["p"]["value"]))
-            best[name] = max(best.get(name, candidate), candidate)
-    return {name: p for name, (_, p) in best.items()}
-
-
-def fetch_careers(session, player_ids):
-    """Tutte le appartenenze (P54) dei candidati, tenendo solo i club."""
-    careers = {}
-    for values in batches(player_ids):
-        rows = sparql(session, f"""
-          SELECT ?p ?team ?start ?end ?rank WHERE {{
-            VALUES ?p {{ {values} }}
-            ?p p:P54 ?st . ?st ps:P54 ?team ; wikibase:rank ?rank .
-            FILTER NOT EXISTS {{ ?st wikibase:rank wikibase:DeprecatedRank }}
-            OPTIONAL {{ ?st pq:P580 ?start }}
-            OPTIONAL {{ ?st pq:P582 ?end }}
-          }}""")
-        for r in rows:
-            end = r.get("end", {}).get("value", "")
-            careers.setdefault(qid(r["p"]["value"]), []).append({
-                "team": qid(r["team"]["value"]),
-                "start": r.get("start", {}).get("value", ""),
-                "end": "" if end.startswith("http") else end,
-                "preferred": r.get("rank", {}).get("value", "").endswith("PreferredRank"),
-            })
-    clubs = fetch_club_ids(session, {s["team"] for stints in careers.values() for s in stints})
-    return {p: [{**s, "team": clubs[s["team"]]} for s in stints if s["team"] in clubs]
-            for p, stints in careers.items()}
-
-
-def fetch_club_ids(session, team_ids):
-    """{squadra: club}. Niente nazionali (Q6979593); la squadra maschile confluisce nel club."""
-    clubs = {}
-    for values in batches(team_ids):
-        rows = sparql(session, f"""
-          SELECT DISTINCT ?team ?parent WHERE {{
-            VALUES ?team {{ {values} }}
-            VALUES ?kind {{ wd:{FOOTBALL_CLUB} wd:{SPORTS_CLUB} wd:{MENS_TEAM} }}
-            ?team wdt:P31/wdt:P279* ?kind .
-            FILTER NOT EXISTS {{ ?team wdt:P31/wdt:P279* wd:{NATIONAL_TEAM} }}
-            OPTIONAL {{
-              ?team wdt:P31 wd:{MENS_TEAM} ; wdt:P361|wdt:P831 ?parent .
-              ?parent wdt:P31/wdt:P279* ?parentKind . VALUES ?parentKind {{ wd:{FOOTBALL_CLUB} wd:{SPORTS_CLUB} }}
-            }}
-          }}""")
-        for r in rows:
-            team = qid(r["team"]["value"])
-            clubs[team] = qid(r["parent"]["value"]) if "parent" in r else team
-    return clubs
-
-
-def current_club(stints, serie_a, today=None):
-    """L'appartenenza aperta più recente; None se è fuori dalla Serie A o sospetta.
-
-    Senza data d'inizio recente né rango preferito, un'appartenenza "aperta" è quasi
-    sempre una voce mai chiusa (ex giovanili, prestiti vecchi).
-    """
-    oldest = str((today or dt.date.today()).year - STALE_YEARS)
-    open_stints = [s for s in stints if not s["end"]]
-    preferred = [s for s in open_stints if s.get("preferred")]
-    pool = preferred or [s for s in open_stints if s["start"][:4] >= oldest]
-    if not pool:
-        return None
-    latest = max(pool, key=lambda s: (s["start"], s["team"] in serie_a))
-    return latest["team"] if latest["team"] in serie_a else None
-
-
-def fetch_players_info(session, player_ids):
-    info = {}
-    for values in batches(player_ids):
-        rows = sparql(session, f"""
-          SELECT ?p ?pLabel (SAMPLE(?sport) AS ?s) (SAMPLE(?citizen) AS ?c) WHERE {{
-            VALUES ?p {{ {values} }}
-            OPTIONAL {{ ?p wdt:P1532 ?a . ?a wdt:P3441|wdt:P298 ?sport }}
-            OPTIONAL {{ ?p wdt:P27 ?b . ?b wdt:P3441|wdt:P298 ?citizen }}
-            SERVICE wikibase:label {{ bd:serviceParam wikibase:language "it,en,mul,es,fr,de". }}
-          }} GROUP BY ?p ?pLabel""")
-        for r in rows:
-            nat = r.get("s", r.get("c", {})).get("value", "")
-            info[qid(r["p"]["value"])] = (r["pLabel"]["value"], nat)
-    return info
-
-
 def country_code(row):
     """Sigle calcistiche (GER, SUI, CRO…): FIFA se c'è, altrimenti ISO convertita."""
     code = row.get("f", row.get("i", {})).get("value", "INT")
-    return {"DEU": "GER", "CHE": "SUI", "HRV": "CRO", "NLD": "NED", "DNK": "DEN", "PRT": "POR",
-            "GRC": "GRE", "XKS": "KOS", "BGR": "BUL", "CHL": "CHI", "URY": "URU"}.get(code, code)
+    return FIFA.get(code, code)
+
+
+def fetch_home_nations(session, club_ids):
+    """Per i club del Regno Unito: Inghilterra, Scozia, Galles o Irlanda del Nord."""
+    nations = {}
+    for values in batches(club_ids):
+        rows = sparql(session, f"""
+          SELECT DISTINCT ?c ?nation WHERE {{
+            VALUES ?c {{ {values} }}
+            VALUES ?nation {{ wd:Q21 wd:Q22 wd:Q25 wd:Q26 }}
+            ?c (wdt:P159|wdt:P115|wdt:P131)/wdt:P131* ?nation .
+          }}""")
+        for r in rows:
+            nations[qid(r["c"]["value"])] = {"Q21": "ENG", "Q22": "SCO", "Q25": "WAL", "Q26": "NIR"}[
+                qid(r["nation"]["value"])]
+    return nations
 
 
 def fetch_clubs_info(session, club_ids):
@@ -246,6 +131,19 @@ def fetch_clubs_info(session, club_ids):
                 "links": int(r["links"]["value"]),
                 "colors": [f"#{h.lower()}" for h in r["colors"]["value"].split(",") if h],
             }
+    british = [c for c, v in info.items() if v["country"] == "GBR"]
+    if british:
+        for club_id, nation in fetch_home_nations(session, british).items():
+            info[club_id]["country"] = nation
+    for values in batches([c for c, v in info.items() if v["country"] == "INT"]):
+        rows = sparql(session, f"""
+          SELECT DISTINCT ?c ?state WHERE {{
+            VALUES ?c {{ {values} }}
+            VALUES ?state {{ wd:Q55 wd:Q29999 wd:Q756617 }}
+            ?c wdt:P17 ?state .
+          }}""")
+        for r in rows:
+            info[qid(r["c"]["value"])]["country"] = {"Q55": "NED", "Q29999": "NED", "Q756617": "DEN"}[qid(r["state"]["value"])]
     return info
 
 
@@ -258,14 +156,6 @@ def two_colors(club_id, colors):
 
 def search_key(name):
     return re.sub(r"[^a-z0-9]+", " ", unidecode(name).lower().replace("'", "")).strip()
-
-
-def clean_name(name):
-    """'Chelsea Football Club' -> 'Chelsea': più leggibile nel gioco."""
-    short = re.sub(r"\b(Football Club|Fußball-?[Cc]lub|Club de Fútbol|Futbol Club|Fútbol Club|Calcio|"
-                   r"F\.?C\.?|C\.?F\.?|A\.?C\.?|S\.?S\.?D?\.?|U\.?S\.?|A\.?S\.?D?\.?)(?!\w)|\b(18|19|20)\d\d\b", "", name)
-    short = " ".join(short.split()).strip(" .-")
-    return short if len(short) >= 3 else name
 
 
 def assign_tiers(clubs, popularity):
@@ -343,6 +233,8 @@ def apply_overrides(players, clubs, overrides, aliases=None):
                     clubs[club_id]["valid_players"].remove(player_id)
 
     for ref, patch in overrides.get("clubs", {}).items():
+        if re.fullmatch(r"Q\d+", ref) and ref not in clubs:
+            continue  # ritocco a un club che questa volta non c'è: non è un errore
         club_id = club_ref(ref)
         if not club_id:
             continue
@@ -354,93 +246,175 @@ def apply_overrides(players, clubs, overrides, aliases=None):
                 clubs[club_id][key] = patch[key]
 
 
-def discover(session, serie_a):
-    """Rose ricavate solo da Wikidata: complete quanto lo è Wikidata, da controllare."""
-    print("2/5 Rose attuali…")
-    candidates = fetch_squads(session, serie_a)
-    print(f"3/5 Carriere di {len(candidates)} candidati…")
-    careers = fetch_careers(session, candidates)
-    current = {p: current_club(s, serie_a) for p, s in careers.items()}
-    return {p: c for p, c in current.items() if c}, careers
+# ---------- Raccolta dei dati ----------
+
+def read_squads(wiki, config):
+    """Rose com'erano allo SNAPSHOT, senza chi aveva già lasciato il club."""
+    squads, sources = [], []
+    articles = wiki.pages([c["itwiki"] for c in config])
+    for c in config:
+        page = wiki.snapshot(f"{c['itwiki']} 2026-2027", f"{SNAPSHOT}T23:59:59Z")
+        squad = [e for e in wikipedia.parse_squad(page["text"]) if not e.departed]
+        club_id = articles[c["itwiki"]]["qid"]
+        squads.append((club_id, c["name"], squad))
+        sources.append({"title": page["title"], "revid": page["revid"]})
+        print(f"  {c['name']}: {len(squad)} in rosa (voce del {page['timestamp'][:10]})")
+    return squads, sources
 
 
-def from_roster(session, serie_a, roster, aliases):
-    """Il club attuale viene dal roster, la carriera da Wikidata."""
-    print("2/5 QID dei calciatori in rosa…")
-    ids = resolve_players(session, [r["name"] for r in roster])
-    current, rows = {}, {}
-    for r in roster:
-        player_id = ids.get(r["name"]) or "X-" + search_key(r["name"]).replace(" ", "-")
-        if r["name"] not in ids:
-            print(f"AVVISO: '{r['name']}' non trovato su Wikidata, uso solo il roster.", file=sys.stderr)
-        if r["current_club"] not in aliases:
-            raise RuntimeError(f"Roster: '{r['current_club']}' non è un club di current_serie_a.")
-        current[player_id] = aliases[r["current_club"]]
-        rows[player_id] = r
-    wikidata = [p for p in current if p.startswith("Q")]
-    print(f"3/5 Carriere di {len(wikidata)} calciatori…")
-    return current, fetch_careers(session, wikidata), rows
+def find_unlinked(wiki, squads, pages):
+    """Calciatori senza collegamento nella rosa: la voce cercata per nome vale
+    solo se la sua carriera riporta proprio quella squadra."""
+    missing = [(e, club) for _, club, squad in squads for e in squad if not pages.get(e.title or "")]
+    found = wiki.pages([t for e, _ in missing for t in (e.name, f"{e.name} (calciatore)")], content=True)
+    matches = {}
+    for entry, club in missing:
+        for title in (entry.name, f"{entry.name} (calciatore)"):
+            page = found.get(title)
+            career = wikipedia.parse_career(page["text"]) if page else None
+            if career and any(s.team == club for s in career):
+                matches[entry.name, club] = page
+    return matches
 
 
-def build(session, overrides, roster=None):
+def collect(wiki, squads):
+    """Unisce rose e schede dei giocatori: {id: dati grezzi}, più i casi dubbi."""
+    pages = wiki.pages([e.title for _, _, squad in squads for e in squad if e.title], content=True)
+    raw, doubts = {}, {}
+    unlinked = find_unlinked(wiki, squads, pages)
+    for club_id, club_name, squad in squads:
+        for entry in squad:
+            page = pages.get(entry.title or "") or unlinked.get((entry.name, club_name))
+            player_id = page["qid"] if page and page["qid"] else "X-" + search_key(entry.name).replace(" ", "-")
+            career = wikipedia.parse_career(page["text"]) if page else None
+            if page and career is None:
+                # La versione attuale può essere rotta: si prova quella allo SNAPSHOT.
+                try:
+                    career = wikipedia.parse_career(
+                        wiki.snapshot(page["title"], f"{SNAPSHOT}T23:59:59Z")["text"])
+                except RuntimeError:
+                    pass
+            if player_id in raw:
+                doubts.setdefault("In due rose contemporaneamente", []).append(
+                    f"{entry.name}: {raw[player_id]['club_name']} e {club_name}")
+                continue
+            if not page:
+                doubts.setdefault("Senza voce su Wikipedia (nota solo la squadra attuale)", []).append(
+                    f"{entry.name} ({club_name})")
+            elif career is None:
+                doubts.setdefault("Voce senza carriera leggibile (nota solo la squadra attuale)", []).append(
+                    f"{entry.name} ({club_name})")
+            raw[player_id] = {"entry": entry, "club": club_id, "club_name": club_name,
+                              "article": page["title"] if page else "", "career": career or []}
+    return raw, doubts
+
+
+def resolve_teams(wiki, raw):
+    """Assegna a ogni tappa di carriera il QID del club."""
+    stints = [s for p in raw.values() for s in p["career"]]
+    by_name = wiki.team_articles([s.team for s in stints if s.kind == "name"])
+    title_of = lambda s: s.team if s.kind == "title" else by_name.get(s.team)
+    pages = wiki.pages([t for t in map(title_of, stints) if t])
+    labels = {}
+    for player in raw.values():
+        resolved = []
+        for s in player["career"]:
+            page = pages.get(title_of(s) or "")
+            title = page["title"] if page else ""
+            label = s.team if s.kind == "name" else re.sub(r"\s*\([^)]*\)$", "", s.team)
+            if RESERVE_RE.search(label) or RESERVE_RE.search(title):
+                continue  # seconde squadre e giovanili
+            club_id = page["qid"] if page and page["qid"] else None
+            resolved.append((s.years, club_id, label))
+            if club_id:
+                labels.setdefault(club_id, Counter())[label] += 1
+        player["career"] = resolved
+    return {club_id: c.most_common(1)[0][0] for club_id, c in labels.items()}
+
+
+def apply_cutoff(wiki, raw, labels):
+    """Toglie dalla coda della carriera le squadre raggiunte dopo lo SNAPSHOT."""
+    late = {q: p for q, p in raw.items()
+            if p["career"] and p["career"][-1][1] != p["club"] and p["article"]}
+    old = {}
+    for player_id, player in late.items():
+        try:
+            text = wiki.snapshot(player["article"], f"{SNAPSHOT}T23:59:59Z")["text"]
+        except RuntimeError:
+            continue
+        old[player_id] = {"career": wikipedia.parse_career(text) or []}
+    labels.update({k: v for k, v in resolve_teams(wiki, old).items() if k not in labels})
+    for player_id, before in old.items():
+        career = raw[player_id]["career"]
+        known = {club_id for _, club_id, _ in before["career"]} | {raw[player_id]["club"]}
+        while before["career"] and career and career[-1][1] not in known:
+            career.pop()
+
+
+def check_careers(raw, doubts):
+    for player in raw.values():
+        career, name = player["career"], f"{player['entry'].name} ({player['club_name']})"
+        if not career:
+            continue
+        unresolved = sorted({label for _, club_id, label in career if not club_id})
+        if unresolved:
+            doubts.setdefault("Squadre senza voce riconoscibile (ignorate)", []).append(
+                f"{name}: {', '.join(unresolved)}")
+        if all(club_id != player["club"] for _, club_id, _ in career):
+            doubts.setdefault("La carriera non riporta la squadra in cui è in rosa", []).append(name)
+        elif career[-1][1] != player["club"]:
+            years, _, label = career[-1]
+            doubts.setdefault("L'ultima tappa in carriera è un'altra squadra (trasferimento dopo il 10/9 "
+                              "o rosa non aggiornata?)", []).append(f"{name}: {years} {label}")
+
+
+def search_name(entry, article):
+    """Il nome mostrato, più le eventuali parole del titolo della voce (es. 'Francesco Pio Esposito')."""
+    key = search_key(entry.name)
+    title = search_key(re.sub(r"\s*\([^)]*\)$", "", article))
+    extra = [w for w in title.split() if w not in key.split()]
+    return " ".join([key, *extra])
+
+
+def build(wiki, session, overrides):
     config = overrides["current_serie_a"]
     if len(config) != 20:
         raise RuntimeError(f"current_serie_a deve elencare 20 club, ne ha {len(config)}.")
-    print("1/5 Club di Serie A…")
-    serie_a = resolve_clubs(session, config)
-    aliases = {}
-    for club_id, c in serie_a.items():
-        aliases[c["itwiki"]] = club_id
-        aliases[c.get("name", c["itwiki"])] = club_id
+    print(f"1/4 Rose al {SNAPSHOT}…")
+    squads, sources = read_squads(wiki, config)
+    print(f"2/4 Schede di {sum(len(s) for _, _, s in squads)} calciatori…")
+    raw, doubts = collect(wiki, squads)
+    print("3/4 Squadre delle carriere…")
+    labels = resolve_teams(wiki, raw)
+    apply_cutoff(wiki, raw, labels)
+    check_careers(raw, doubts)
 
-    rows = {}
-    if roster is None:
-        current, careers = discover(session, serie_a)
-    else:
-        current, careers, rows = from_roster(session, serie_a, roster, aliases)
-
-    print(f"4/5 Dettagli di {len(current)} calciatori…")
-    info = fetch_players_info(session, [p for p in current if p.startswith("Q")])
-    players = {}
-    for p, club_id in current.items():
-        row = rows.get(p)
-        name, nationality = (row["name"], row.get("nationality", "")) if row else info.get(p, (p, ""))
-        if name != p:  # senza etichetta non è indovinabile
-            players[p] = {"name": name, "search_key": search_key(name),
-                          "current_club_id": club_id, "nationality": nationality}
-
-    teams = {s["team"] for p in players for s in careers.get(p, [])} | set(serie_a)
-    # I club citati solo nel roster o negli override vanno descritti anche loro.
-    teams |= {k for k in overrides.get("clubs", {}) if re.fullmatch(r"Q\d+", k)}
-    print(f"5/5 Dettagli di {len(teams)} club…")
+    serie_a = {club_id: name for club_id, name, _ in squads}
+    aliases = {name: club_id for club_id, name in serie_a.items()}
+    teams = {club_id for p in raw.values() for _, club_id, _ in p["career"] if club_id} | set(serie_a)
+    print(f"4/4 Dettagli di {len(teams)} club da Wikidata…")
     club_info = fetch_clubs_info(session, teams)
-    clubs, popularity = {}, {}
-    for club_id, meta in club_info.items():
+
+    players, clubs, popularity = {}, {}, {}
+    for club_id in teams:
+        meta = club_info.get(club_id, {"name": "", "country": "INT", "links": 0, "colors": []})
         is_current = club_id in serie_a
-        known = club_id in overrides.get("clubs", {})
-        if not (is_current or known) and (RESERVE_RE.search(meta["name"]) or meta["name"] == club_id
-                                          or meta["links"] < MIN_CLUB_LINKS):
+        if not (is_current or club_id in overrides.get("clubs", {})) and meta["links"] < MIN_CLUB_LINKS:
             continue
         clubs[club_id] = {
-            "name": serie_a[club_id].get("name", meta["name"]) if is_current else clean_name(meta["name"]),
+            "name": serie_a.get(club_id) or labels[club_id],
             "country": meta["country"], "is_current_serie_a": is_current,
             "colors": two_colors(club_id, meta["colors"]), "difficulty_tier": 1, "valid_players": [],
         }
         popularity[club_id] = meta["links"]
-    for p in players:
-        for team in sorted({s["team"] for s in careers.get(p, [])} | {players[p]["current_club_id"]}):
-            if team in clubs:
-                clubs[team]["valid_players"].append(p)
 
-    # Nomi brevi e colori degli override prima di risolvere i riferimenti per nome.
-    for ref, patch in overrides.get("clubs", {}).items():
-        if ref in clubs and "name" in patch:
-            clubs[ref]["name"] = patch["name"]
-    for p, row in rows.items():
-        for former in row.get("former", []):
-            club_id = find(clubs, former, "club", aliases)
-            if club_id and p not in clubs[club_id]["valid_players"]:
-                clubs[club_id]["valid_players"].append(p)
+    for player_id, p in raw.items():
+        entry = p["entry"]
+        players[player_id] = {"name": entry.name, "search_key": search_name(entry, p["article"]),
+                              "current_club_id": p["club"], "nationality": FIFA.get(entry.nation, entry.nation)}
+        for club_id in sorted({c for _, c, _ in p["career"] if c} | {p["club"]}):
+            if club_id in clubs:
+                clubs[club_id]["valid_players"].append(player_id)
 
     for club_id in [c for c, v in clubs.items() if not v["is_current_serie_a"]
                     and len(v["valid_players"]) < 2 and popularity[c] < MIN_SINGLE_LINKS]:
@@ -448,30 +422,42 @@ def build(session, overrides, roster=None):
 
     assign_tiers(clubs, popularity)
     apply_overrides(players, clubs, overrides, aliases)
-    return players, clubs
+    return players, clubs, sources, doubts
 
 
-def finalize(players, clubs, source="wikidata"):
+def finalize(players, clubs, sources):
     clubs = {k: v for k, v in clubs.items() if v["valid_players"]}
     for v in clubs.values():
         v["valid_players"] = sorted(set(v["valid_players"]))
     return {
         "meta": {
-            "season": "2026/2027", "updated_at": dt.date.today().isoformat(), "source": source,
-            "total_players": len(players), "total_clubs": len(clubs),
+            "season": "2026/2027", "updated_at": SNAPSHOT, "source": "wikipedia",
+            "license": "CC BY-SA 4.0", "attribution": "Rose e carriere: Wikipedia in italiano; club: Wikidata",
+            "total_players": len(players), "total_clubs": len(clubs), "pages": sources,
         },
         "players": dict(sorted(players.items())),
         "clubs": dict(sorted(clubs.items())),
     }
 
 
-def problems(db, min_squad=11, min_players=350):
+def report(doubts):
+    lines = [f"# Casi da controllare (rose al {SNAPSHOT})", "",
+             "Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.", ""]
+    for title, rows in doubts.items():
+        lines += [f"## {title} ({len(rows)})", "", *[f"- {r}" for r in sorted(rows)], ""]
+    return "\n".join(lines)
+
+
+def problems(db, min_squad=18, min_players=450):
     """Controlli minimi: meglio non sovrascrivere un database buono con uno rotto."""
     found = []
-    current = [c for c in db["clubs"].values() if c["is_current_serie_a"]]
+    current = {q: 0 for q, c in db["clubs"].items() if c["is_current_serie_a"]}
     if len(current) != 20:
         found.append(f"club di Serie A con giocatori: {len(current)}/20")
-    thin = [c["name"] for c in current if len(c["valid_players"]) < min_squad]
+    for p in db["players"].values():
+        if p["current_club_id"] in current:
+            current[p["current_club_id"]] += 1
+    thin = [db["clubs"][q]["name"] for q, n in current.items() if n < min_squad]
     if thin:
         found.append(f"rose sospette (<{min_squad}): " + ", ".join(thin))
     if db["meta"]["total_players"] < min_players:
@@ -486,14 +472,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--overrides", type=Path, default=OVERRIDES)
     parser.add_argument("--output", type=Path, default=OUTPUT)
-    parser.add_argument("--roster", type=Path, help="rose compilate a mano (es. tools/roster.json)")
+    parser.add_argument("--cache", type=Path, help="cartella in cui conservare le risposte di Wikipedia")
+    parser.add_argument("--report", type=Path, default=REPORT)
     parser.add_argument("--force", action="store_true", help="scrive anche se i controlli falliscono")
     args = parser.parse_args()
 
     overrides = json.loads(args.overrides.read_text(encoding="utf-8"))
-    roster = json.loads(args.roster.read_text(encoding="utf-8"))["players"] if args.roster else None
-    db = finalize(*build(make_session(), overrides, roster), source="roster+wikidata" if roster else "wikidata")
-    issues = problems(db, min_squad=5, min_players=140) if roster else problems(db)
+    wiki = wikipedia.Wiki(user_agent(), args.cache)
+    players, clubs, sources, doubts = build(wiki, make_session(), overrides)
+    db = finalize(players, clubs, sources)
+    issues = problems(db)
     for issue in issues:
         print(f"CONTROLLO: {issue}", file=sys.stderr)
     if issues and not args.force:
@@ -502,6 +490,9 @@ def main():
     tmp = args.output.with_suffix(".tmp")
     tmp.write_text(json.dumps(db, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tmp.replace(args.output)
+    args.report.write_text(report(doubts), encoding="utf-8")
+    for title, rows in doubts.items():
+        print(f"DA CONTROLLARE: {title}: {len(rows)}")
     print(f"Scritto {args.output}: {db['meta']['total_players']} calciatori, {db['meta']['total_clubs']} club.")
 
 

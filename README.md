@@ -17,31 +17,37 @@ python3 -m http.server 8000
 
 ## Dati
 
-`data/serie_a_26_27.json` è generato da `tools/build_db.py` in modalità **roster** (`meta.source = "roster+wikidata"`):
+`data/serie_a_26_27.json` contiene le **prime squadre di Serie A al 10 settembre 2026**:
 
-- chi è in Serie A e in quale club: `tools/roster.json`, 155 calciatori (rose parziali), compilati a mano da notizie di mercato e conoscenze pregresse, **non controllati uno per uno su fonti ufficiali**;
-- QID e carriere: Wikidata (CC0);
-- nomi italiani, colori e correzioni: `tools/overrides.json`.
+- **rose**: le 20 voci di stagione della Wikipedia in italiano, nella versione di quel giorno, senza chi aveva già lasciato il club;
+- **carriere**: il campo "Squadre" delle schede dei calciatori (giovanili e seconde squadre escluse), senza le tappe successive al 10 settembre;
+- **colori, paese e notorietà dei club**: Wikidata (CC0), con ritocchi in `tools/overrides.json`.
 
-Per rigenerarlo, dopo aver aggiornato roster o override:
+Alcuni giovani non hanno una voce: di loro si conosce solo la squadra attuale. L'elenco, con gli altri
+casi dubbi, è in [`tools/dubbi.md`](tools/dubbi.md).
+
+Per rigenerare tutto:
 
 ```bash
 pip install -r tools/requirements.txt
 ```
 
 ```bash
-CLUBBACK_CONTACT="https://github.com/UTENTE/clubback" python3 tools/build_db.py --roster tools/roster.json
+CLUBBACK_CONTACT="https://github.com/UTENTE/clubback" python3 tools/build_db.py --cache .cache
 ```
 
-Per aggiungere un calciatore basta una riga in `roster.json`.
+Lo script usa solo le API ufficiali e rispetta le attese richieste dal server. Sovrascrive il file solo
+se i controlli minimi passano. Con `--cache` le risposte di Wikipedia restano su disco: cancellare la
+cartella per scaricare di nuovo. Per cambiare data: `SNAPSHOT` in `tools/build_db.py`.
 
-**Modalità automatica** (senza `--roster`): ricava anche le rose da Wikidata. Al 21/12/2026 non è
-sufficiente (circa 300 calciatori, un club di Serie A senza nessuno): molte appartenenze mancano o non
-sono mai state chiuse. Lo script lo rileva e non sovrascrive il file. Può tornare utile quando Wikidata
-sarà più completa.
-
-Le carriere di Wikidata possono avere buchi o errori: si correggono con `add_career` e `remove_career`.
 Cambiare database può cambiare i club disponibili: un link di sfida non più ricostruibile viene segnalato.
+
+## Licenza dei dati
+
+Le rose e le carriere derivano dalla [Wikipedia in italiano](https://it.wikipedia.org) e il file
+`data/serie_a_26_27.json` è distribuito con la stessa licenza,
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it). Le voci usate (con il numero di
+revisione) sono in `meta.pages`; gli autori sono nella cronologia di ciascuna voce. I dati di Wikidata sono CC0.
 
 ## Scelte di progetto
 
