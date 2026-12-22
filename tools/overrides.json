@@ -1,0 +1,1219 @@
+{
+  "_guida": [
+    "Applicato per ultimo da build_db.py: vince sempre sui dati di Wikidata.",
+    "I riferimenti a club e calciatori accettano il QID oppure il nome esatto.",
+    "transfers: sposta un calciatore; se 'to' non è un club di Serie A il calciatore esce dal database.",
+    "add_career / remove_career: aggiunge o toglie un club dalla carriera.",
+    "clubs: colors, difficulty_tier (1-10), name, country, pattern (plain|stripes|hoops|halves|sleeves|sash|band) o exclude.",
+    "add_clubs: [{id, name, country, colors, difficulty_tier}], add_players: [{id, name, current_club, nationality}].",
+    "Le righe in _esempi NON vengono applicate: copiarle nelle liste vere per usarle.",
+    "Le voci con chiave QID in clubs danno nomi italiani e colori curati ai club più noti."
+  ],
+  "_esempi": {
+    "transfers": [
+      {
+        "player": "Nome Cognome",
+        "to": "Lazio",
+        "note": "trasferimento di gennaio non ancora su Wikidata"
+      }
+    ],
+    "add_career": [
+      {
+        "player": "Nome Cognome",
+        "club": "Empoli"
+      }
+    ],
+    "clubs": {
+      "Empoli": {
+        "difficulty_tier": 3
+      }
+    }
+  },
+  "current_serie_a": [
+    {
+      "itwiki": "Atalanta Bergamasca Calcio",
+      "name": "Atalanta"
+    },
+    {
+      "itwiki": "Bologna Football Club 1909",
+      "name": "Bologna"
+    },
+    {
+      "itwiki": "Cagliari Calcio",
+      "name": "Cagliari"
+    },
+    {
+      "itwiki": "Como 1907",
+      "name": "Como"
+    },
+    {
+      "itwiki": "ACF Fiorentina",
+      "name": "Fiorentina"
+    },
+    {
+      "itwiki": "Frosinone Calcio",
+      "name": "Frosinone"
+    },
+    {
+      "itwiki": "Genoa Cricket and Football Club",
+      "name": "Genoa"
+    },
+    {
+      "itwiki": "Football Club Internazionale Milano",
+      "name": "Inter"
+    },
+    {
+      "itwiki": "Juventus Football Club",
+      "name": "Juventus"
+    },
+    {
+      "itwiki": "Società Sportiva Lazio",
+      "name": "Lazio"
+    },
+    {
+      "itwiki": "Unione Sportiva Lecce",
+      "name": "Lecce"
+    },
+    {
+      "itwiki": "Associazione Calcio Milan",
+      "name": "Milan"
+    },
+    {
+      "itwiki": "Associazione Calcio Monza",
+      "name": "Monza"
+    },
+    {
+      "itwiki": "Società Sportiva Calcio Napoli",
+      "name": "Napoli"
+    },
+    {
+      "itwiki": "Parma Calcio 1913",
+      "name": "Parma"
+    },
+    {
+      "itwiki": "Associazione Sportiva Roma",
+      "name": "Roma"
+    },
+    {
+      "itwiki": "Unione Sportiva Sassuolo Calcio",
+      "name": "Sassuolo"
+    },
+    {
+      "itwiki": "Torino Football Club",
+      "name": "Torino"
+    },
+    {
+      "itwiki": "Udinese Calcio",
+      "name": "Udinese"
+    },
+    {
+      "itwiki": "Venezia Football Club",
+      "name": "Venezia"
+    }
+  ],
+  "add_clubs": [],
+  "add_players": [],
+  "transfers": [],
+  "add_career": [],
+  "remove_career": [],
+  "clubs": {
+    "Atalanta": {
+      "colors": [
+        "#1e4ea1",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Bologna": {
+      "colors": [
+        "#a21c26",
+        "#1a2f6b"
+      ],
+      "pattern": "stripes"
+    },
+    "Cagliari": {
+      "colors": [
+        "#a81c2c",
+        "#11295e"
+      ],
+      "pattern": "halves"
+    },
+    "Como": {
+      "colors": [
+        "#1d4fa3",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Fiorentina": {
+      "colors": [
+        "#5b2a86",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Frosinone": {
+      "colors": [
+        "#f7d117",
+        "#1c4f9c"
+      ],
+      "pattern": "plain"
+    },
+    "Genoa": {
+      "colors": [
+        "#b3122b",
+        "#14274e"
+      ],
+      "pattern": "halves"
+    },
+    "Inter": {
+      "colors": [
+        "#0a4ea3",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Juventus": {
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Lazio": {
+      "colors": [
+        "#8fd0f0",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Lecce": {
+      "colors": [
+        "#f5d000",
+        "#d0202e"
+      ],
+      "pattern": "stripes"
+    },
+    "Milan": {
+      "colors": [
+        "#d0142c",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Monza": {
+      "colors": [
+        "#d51f2c",
+        "#ffffff"
+      ],
+      "pattern": "band"
+    },
+    "Napoli": {
+      "colors": [
+        "#1c9ad6",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Parma": {
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "band"
+    },
+    "Roma": {
+      "colors": [
+        "#8e1b2e",
+        "#f0a30a"
+      ],
+      "pattern": "plain"
+    },
+    "Sassuolo": {
+      "colors": [
+        "#0f9d58",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Torino": {
+      "colors": [
+        "#7a1f2b",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Udinese": {
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "halves"
+    },
+    "Venezia": {
+      "colors": [
+        "#111111",
+        "#f47b20"
+      ],
+      "pattern": "band"
+    },
+    "Q8682": {
+      "name": "Real Madrid",
+      "country": "ESP",
+      "colors": [
+        "#ffffff",
+        "#d4af37"
+      ],
+      "pattern": "plain"
+    },
+    "Q18656": {
+      "name": "Manchester United",
+      "country": "ENG",
+      "colors": [
+        "#d81920",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q9616": {
+      "name": "Chelsea",
+      "country": "ENG",
+      "colors": [
+        "#1c46a0",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q6703": {
+      "name": "Empoli",
+      "country": "ITA",
+      "colors": [
+        "#1457b8",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q8639": {
+      "name": "Verona",
+      "country": "ITA",
+      "colors": [
+        "#12326e",
+        "#f6d32d"
+      ],
+      "pattern": "plain"
+    },
+    "Q1457": {
+      "name": "Sampdoria",
+      "country": "ITA",
+      "colors": [
+        "#1b4f9c",
+        "#ffffff"
+      ],
+      "pattern": "band"
+    },
+    "Q18741": {
+      "name": "Tottenham",
+      "country": "ENG",
+      "colors": [
+        "#ffffff",
+        "#0b1f4d"
+      ],
+      "pattern": "plain"
+    },
+    "Q81888": {
+      "name": "Ajax",
+      "country": "NED",
+      "colors": [
+        "#ffffff",
+        "#d2122e"
+      ],
+      "pattern": "band"
+    },
+    "Q41420": {
+      "name": "Borussia Dortmund",
+      "country": "GER",
+      "colors": [
+        "#fde100",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q1130849": {
+      "name": "Liverpool",
+      "country": "ENG",
+      "colors": [
+        "#c8102e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q50602": {
+      "name": "Manchester City",
+      "country": "ENG",
+      "colors": [
+        "#8cc3ea",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q483020": {
+      "name": "Paris Saint-Germain",
+      "country": "FRA",
+      "colors": [
+        "#0b2a5b",
+        "#d81e3a"
+      ],
+      "pattern": "band"
+    },
+    "Q8615": {
+      "name": "Spezia",
+      "country": "ITA",
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q759482": {
+      "name": "Cremonese",
+      "country": "ITA",
+      "colors": [
+        "#a8192e",
+        "#8a8d8f"
+      ],
+      "pattern": "stripes"
+    },
+    "Q847587": {
+      "name": "Salernitana",
+      "country": "ITA",
+      "colors": [
+        "#7b1c2e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q131499": {
+      "name": "Benfica",
+      "country": "POR",
+      "colors": [
+        "#d8192c",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q132885": {
+      "name": "Marsiglia",
+      "country": "FRA",
+      "colors": [
+        "#ffffff",
+        "#2faee0"
+      ],
+      "pattern": "plain"
+    },
+    "Q18711": {
+      "name": "Aston Villa",
+      "country": "ENG",
+      "colors": [
+        "#670e36",
+        "#95bfe5"
+      ],
+      "pattern": "sleeves"
+    },
+    "Q12297": {
+      "name": "Villarreal",
+      "country": "ESP",
+      "colors": [
+        "#f7e017",
+        "#00529f"
+      ],
+      "pattern": "plain"
+    },
+    "Q289613": {
+      "name": "Pisa",
+      "country": "ITA",
+      "colors": [
+        "#111111",
+        "#1b3c8c"
+      ],
+      "pattern": "stripes"
+    },
+    "Q6641": {
+      "name": "Bari",
+      "country": "ITA",
+      "colors": [
+        "#ffffff",
+        "#d0202e"
+      ],
+      "pattern": "plain"
+    },
+    "Q16344": {
+      "name": "Perugia",
+      "country": "ITA",
+      "colors": [
+        "#c8102e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q7156": {
+      "name": "Barcellona",
+      "country": "ESP",
+      "colors": [
+        "#a50044",
+        "#004d98"
+      ],
+      "pattern": "stripes"
+    },
+    "Q9617": {
+      "name": "Arsenal",
+      "country": "ENG",
+      "colors": [
+        "#ef0107",
+        "#ffffff"
+      ],
+      "pattern": "sleeves"
+    },
+    "Q8701": {
+      "name": "Atlético Madrid",
+      "country": "ESP",
+      "colors": [
+        "#cb3524",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q180305": {
+      "name": "Monaco",
+      "country": "FRA",
+      "colors": [
+        "#e2001a",
+        "#ffffff"
+      ],
+      "pattern": "halves"
+    },
+    "Q104761": {
+      "name": "Bayer Leverkusen",
+      "country": "GER",
+      "colors": [
+        "#e32221",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q2674": {
+      "name": "Palermo",
+      "country": "ITA",
+      "colors": [
+        "#f4a6c0",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q6630": {
+      "name": "Ascoli",
+      "country": "ITA",
+      "colors": [
+        "#111111",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q38245": {
+      "name": "Eintracht Francoforte",
+      "country": "GER",
+      "colors": [
+        "#111111",
+        "#e1000f"
+      ],
+      "pattern": "plain"
+    },
+    "Q10329": {
+      "name": "Siviglia",
+      "country": "ESP",
+      "colors": [
+        "#ffffff",
+        "#d4021d"
+      ],
+      "pattern": "plain"
+    },
+    "Q128446": {
+      "name": "Porto",
+      "country": "POR",
+      "colors": [
+        "#00428c",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q216032": {
+      "name": "Genk",
+      "country": "BEL",
+      "colors": [
+        "#1d4f9e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q1136016": {
+      "name": "Cosenza",
+      "country": "ITA",
+      "colors": [
+        "#1c2d5a",
+        "#c8102e"
+      ],
+      "pattern": "stripes"
+    },
+    "Q610621": {
+      "name": "Carpi",
+      "country": "ITA",
+      "colors": [
+        "#c8102e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q190916": {
+      "name": "Club Brugge",
+      "country": "BEL",
+      "colors": [
+        "#0b5ea8",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Q172803": {
+      "name": "Dinamo Zagabria",
+      "country": "CRO",
+      "colors": [
+        "#1b4a9c",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q19516": {
+      "name": "Lille",
+      "country": "FRA",
+      "colors": [
+        "#d5001c",
+        "#14235c"
+      ],
+      "pattern": "plain"
+    },
+    "Q32494": {
+      "name": "Schalke 04",
+      "country": "GER",
+      "colors": [
+        "#004d9d",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q18747": {
+      "name": "West Ham",
+      "country": "ENG",
+      "colors": [
+        "#7a263a",
+        "#1bb1e7"
+      ],
+      "pattern": "sleeves"
+    },
+    "Q19453": {
+      "name": "Brighton",
+      "country": "ENG",
+      "colors": [
+        "#0057b8",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q298217": {
+      "name": "Avellino",
+      "country": "ITA",
+      "colors": [
+        "#0b7a3b",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q6664": {
+      "name": "Cesena",
+      "country": "ITA",
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q6690": {
+      "name": "Crotone",
+      "country": "ITA",
+      "colors": [
+        "#c8102e",
+        "#14274e"
+      ],
+      "pattern": "stripes"
+    },
+    "Q101859": {
+      "name": "Wolfsburg",
+      "country": "GER",
+      "colors": [
+        "#65b32e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q189671": {
+      "name": "Basilea",
+      "country": "SUI",
+      "colors": [
+        "#c8102e",
+        "#14438c"
+      ],
+      "pattern": "halves"
+    },
+    "Q187528": {
+      "name": "Anderlecht",
+      "country": "BEL",
+      "colors": [
+        "#4b2683",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q18708": {
+      "name": "Fulham",
+      "country": "ENG",
+      "colors": [
+        "#ffffff",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q704": {
+      "name": "Lione",
+      "country": "FRA",
+      "colors": [
+        "#ffffff",
+        "#14387f"
+      ],
+      "pattern": "band"
+    },
+    "Q15799": {
+      "name": "River Plate",
+      "country": "ARG",
+      "colors": [
+        "#ffffff",
+        "#e2001a"
+      ],
+      "pattern": "sash"
+    },
+    "Q8806": {
+      "name": "Getafe",
+      "country": "ESP",
+      "colors": [
+        "#1d4f9e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q19518": {
+      "name": "Tolosa",
+      "country": "FRA",
+      "colors": [
+        "#5b2a86",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q185163": {
+      "name": "Nizza",
+      "country": "FRA",
+      "colors": [
+        "#c8102e",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Q101959": {
+      "name": "Borussia Mönchengladbach",
+      "country": "GER",
+      "colors": [
+        "#ffffff",
+        "#0b7a3b"
+      ],
+      "pattern": "plain"
+    },
+    "Q181216": {
+      "name": "Hajduk Spalato",
+      "country": "CRO",
+      "colors": [
+        "#ffffff",
+        "#1b3c8c"
+      ],
+      "pattern": "plain"
+    },
+    "Q22707": {
+      "name": "Hoffenheim",
+      "country": "GER",
+      "colors": [
+        "#1761b0",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q994811": {
+      "name": "Red Bull Salisburgo",
+      "country": "AUT",
+      "colors": [
+        "#ffffff",
+        "#d2122e"
+      ],
+      "pattern": "plain"
+    },
+    "Q11945": {
+      "name": "Girona",
+      "country": "ESP",
+      "colors": [
+        "#d0202e",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q51976": {
+      "name": "Werder Brema",
+      "country": "GER",
+      "colors": [
+        "#1a8a4a",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q18732": {
+      "name": "Southampton",
+      "country": "ENG",
+      "colors": [
+        "#d71920",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q1128631": {
+      "name": "Leeds",
+      "country": "ENG",
+      "colors": [
+        "#ffffff",
+        "#1d428a"
+      ],
+      "pattern": "plain"
+    },
+    "Q190561": {
+      "name": "Standard Liegi",
+      "country": "BEL",
+      "colors": [
+        "#d0202e",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q191264": {
+      "name": "AZ Alkmaar",
+      "country": "NED",
+      "colors": [
+        "#d0202e",
+        "#ffffff"
+      ],
+      "pattern": "sleeves"
+    },
+    "Q126334": {
+      "name": "Strasburgo",
+      "country": "FRA",
+      "colors": [
+        "#0b5ea8",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q141971": {
+      "name": "Union Berlino",
+      "country": "GER",
+      "colors": [
+        "#c8102e",
+        "#ffd700"
+      ],
+      "pattern": "plain"
+    },
+    "Q18721": {
+      "name": "Norwich",
+      "country": "ENG",
+      "colors": [
+        "#fff200",
+        "#00a650"
+      ],
+      "pattern": "plain"
+    },
+    "Q219233": {
+      "name": "Vitesse",
+      "country": "NED",
+      "colors": [
+        "#f7d117",
+        "#111111"
+      ],
+      "pattern": "stripes"
+    },
+    "Q6673": {
+      "name": "Cittadella",
+      "country": "ITA",
+      "colors": [
+        "#7a1f2b",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q301431": {
+      "name": "Aarhus",
+      "country": "DEN",
+      "colors": [
+        "#ffffff",
+        "#0b2a5b"
+      ],
+      "pattern": "plain"
+    },
+    "Q618520": {
+      "name": "Midtjylland",
+      "country": "DEN",
+      "colors": [
+        "#111111",
+        "#d0202e"
+      ],
+      "pattern": "plain"
+    },
+    "Q11938": {
+      "name": "PSV",
+      "country": "NED",
+      "colors": [
+        "#e2001a",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q19509": {
+      "name": "Rennes",
+      "country": "FRA",
+      "colors": [
+        "#d0202e",
+        "#111111"
+      ],
+      "pattern": "plain"
+    },
+    "Q702455": {
+      "name": "Lipsia",
+      "country": "GER",
+      "colors": [
+        "#ffffff",
+        "#dd0741"
+      ],
+      "pattern": "plain"
+    },
+    "Q4512": {
+      "name": "Stoccarda",
+      "country": "GER",
+      "colors": [
+        "#ffffff",
+        "#e32219"
+      ],
+      "pattern": "band"
+    },
+    "Q738060": {
+      "name": "Volendam",
+      "country": "NED",
+      "colors": [
+        "#f47b20",
+        "#ffffff"
+      ],
+      "pattern": "plain"
+    },
+    "Q170703": {
+      "name": "Boca Juniors",
+      "country": "ARG",
+      "colors": [
+        "#0a3a82",
+        "#f7c600"
+      ],
+      "pattern": "band"
+    },
+    "Q352251": {
+      "name": "Adana Demirspor"
+    },
+    "Q44441": {
+      "name": "Al-Ahli"
+    },
+    "Q663400": {
+      "name": "Deportivo Cali"
+    },
+    "Q182876": {
+      "name": "Auxerre"
+    },
+    "Q2037": {
+      "name": "Chievo Verona"
+    },
+    "Q777337": {
+      "name": "Pro Patria"
+    },
+    "Q80958": {
+      "name": "Botafogo"
+    },
+    "Q203573": {
+      "name": "Bursaspor"
+    },
+    "Q364698": {
+      "name": "Cercle Brugge"
+    },
+    "Q692646": {
+      "name": "Banfield"
+    },
+    "Q10286": {
+      "name": "Osasuna"
+    },
+    "Q318307": {
+      "name": "Rosario Central"
+    },
+    "Q215163": {
+      "name": "Vélez Sarsfield"
+    },
+    "Q856119": {
+      "name": "Leganés"
+    },
+    "Q216661": {
+      "name": "Tenerife"
+    },
+    "Q1024338": {
+      "name": "Defensa y Justicia"
+    },
+    "Q270995": {
+      "name": "Atlético Mineiro"
+    },
+    "Q459148": {
+      "name": "Guingamp"
+    },
+    "Q6601875": {
+      "name": "Fenerbahçe"
+    },
+    "Q16348": {
+      "name": "Alessandria"
+    },
+    "Q782989": {
+      "name": "Zaria Bălți"
+    },
+    "Q208574": {
+      "name": "Rabotnički"
+    },
+    "Q188656": {
+      "name": "Partizan"
+    },
+    "Q207501": {
+      "name": "Vojvodina"
+    },
+    "Q382418": {
+      "name": "Zeta"
+    },
+    "Q223262": {
+      "name": "Lucerna"
+    },
+    "Q201969": {
+      "name": "Winterthur"
+    },
+    "Q223264": {
+      "name": "Trenčín"
+    },
+    "Q175687": {
+      "name": "Dnipro"
+    },
+    "Q29112": {
+      "name": "Spartak Mosca"
+    },
+    "Q172969": {
+      "name": "Shakhtar Donetsk"
+    },
+    "Q845772": {
+      "name": "Partizani Tirana"
+    },
+    "Q495299": {
+      "name": "Galatasaray"
+    },
+    "Q51974": {
+      "name": "Amburgo"
+    },
+    "Q399282": {
+      "name": "Zrinjski Mostar"
+    },
+    "Q19473": {
+      "name": "Huddersfield",
+      "country": "ENG"
+    },
+    "Q19477": {
+      "name": "Hull City",
+      "country": "ENG"
+    },
+    "Q734785": {
+      "name": "Lechia Danzica"
+    },
+    "Q105853": {
+      "name": "Karlsruhe"
+    },
+    "Q138248": {
+      "name": "Sint-Truiden"
+    },
+    "Q370206": {
+      "name": "Ostenda"
+    },
+    "Q56542463": {
+      "name": "Vicenza"
+    },
+    "Q249643": {
+      "name": "LDU Quito"
+    },
+    "Q214374": {
+      "name": "Lillestrøm"
+    },
+    "Q48911": {
+      "name": "Lorient"
+    },
+    "Q19513": {
+      "name": "Montpellier"
+    },
+    "Q723644": {
+      "name": "Inter Zaprešić"
+    },
+    "Q6954589": {
+      "name": "Rudeš"
+    },
+    "Q959086": {
+      "name": "Lokomotiva Zagabria"
+    },
+    "Q176371": {
+      "name": "CSKA Mosca"
+    },
+    "Q276533": {
+      "name": "Racing Club"
+    },
+    "Q1255000": {
+      "name": "RNK Spalato"
+    },
+    "Q8749": {
+      "name": "Celta Vigo"
+    },
+    "Q8835": {
+      "name": "Maiorca"
+    },
+    "Q2195773": {
+      "name": "Mouscron"
+    },
+    "Q865735": {
+      "name": "Excelsior Mouscron"
+    },
+    "Q13385": {
+      "name": "SPAL",
+      "colors": [
+        "#7fc4ee",
+        "#ffffff"
+      ],
+      "pattern": "stripes"
+    },
+    "Q19512": {
+      "name": "Sochaux"
+    },
+    "Q35933": {
+      "name": "Corinthians"
+    },
+    "Q80845": {
+      "name": "Internacional"
+    },
+    "Q200321": {
+      "name": "Heerenveen"
+    },
+    "Q75684": {
+      "name": "Braga"
+    },
+    "Q124007617": {
+      "name": "Sturm Graz"
+    },
+    "Q30964198": {
+      "name": "Dnipro-1"
+    },
+    "Q370712": {
+      "name": "Excelsior Rotterdam"
+    },
+    "Q38568": {
+      "name": "San Paolo"
+    },
+    "Q3511548": {
+      "name": "SønderjyskE"
+    },
+    "Q309400": {
+      "name": "Boulogne"
+    },
+    "Q10407": {
+      "name": "Almería"
+    },
+    "Q11979": {
+      "name": "Las Palmas"
+    },
+    "Q105861": {
+      "name": "Bochum"
+    },
+    "Q211177": {
+      "name": "Viking"
+    },
+    "Q18661": {
+      "country": "ENG"
+    },
+    "Q18716": {
+      "country": "ENG"
+    },
+    "Q19442": {
+      "country": "ENG"
+    },
+    "Q19444": {
+      "country": "ENG"
+    },
+    "Q19456": {
+      "country": "ENG"
+    },
+    "Q19458": {
+      "country": "ENG"
+    },
+    "Q19467": {
+      "country": "ENG"
+    },
+    "Q19470": {
+      "country": "ENG"
+    },
+    "Q19481": {
+      "country": "ENG"
+    },
+    "Q19490": {
+      "country": "ENG"
+    },
+    "Q19500": {
+      "country": "ENG"
+    },
+    "Q19568": {
+      "country": "ENG"
+    },
+    "Q19607": {
+      "country": "ENG"
+    },
+    "Q269151": {
+      "country": "NED"
+    },
+    "Q2714": {
+      "country": "ENG"
+    },
+    "Q5794": {
+      "country": "ENG"
+    },
+    "Q9653": {
+      "country": "ENG"
+    }
+  }
+}

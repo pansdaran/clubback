@@ -1,0 +1,4280 @@
+{
+ "meta": {
+  "season": "2026/2027",
+  "updated_at": "2026-12-21",
+  "source": "roster+wikidata",
+  "total_players": 155,
+  "total_clubs": 213
+ },
+ "players": {
+  "Q101067809": {
+   "name": "Ange-Yoan Bonny",
+   "search_key": "ange yoan bonny",
+   "current_club_id": "Q631",
+   "nationality": "FRA"
+  },
+  "Q105620383": {
+   "name": "Lorenzo Lucca",
+   "search_key": "lorenzo lucca",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q107075915": {
+   "name": "Matías Soulé",
+   "search_key": "matias soule",
+   "current_club_id": "Q2739",
+   "nationality": "ARG"
+  },
+  "Q108114747": {
+   "name": "Santiago Castro",
+   "search_key": "santiago castro",
+   "current_club_id": "Q2739",
+   "nationality": "ARG"
+  },
+  "Q108200391": {
+   "name": "Koni De Winter",
+   "search_key": "koni de winter",
+   "current_club_id": "Q1543",
+   "nationality": "BEL"
+  },
+  "Q108215572": {
+   "name": "Gaetano Oristanio",
+   "search_key": "gaetano oristanio",
+   "current_club_id": "Q2768",
+   "nationality": "ITA"
+  },
+  "Q108491198": {
+   "name": "Federico Gatti",
+   "search_key": "federico gatti",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
+  "Q108616460": {
+   "name": "Alessandro Zanoli",
+   "search_key": "alessandro zanoli",
+   "current_club_id": "Q2798",
+   "nationality": "ITA"
+  },
+  "Q109255453": {
+   "name": "Mario Gila",
+   "search_key": "mario gila",
+   "current_club_id": "Q1543",
+   "nationality": "ESP"
+  },
+  "Q109605287": {
+   "name": "Konstantinos Koulierakis",
+   "search_key": "konstantinos koulierakis",
+   "current_club_id": "Q2739",
+   "nationality": "GRE"
+  },
+  "Q110320890": {
+   "name": "Jonathan Rowe",
+   "search_key": "jonathan rowe",
+   "current_club_id": "Q1886",
+   "nationality": "ENG"
+  },
+  "Q110616805": {
+   "name": "Diego Moreira",
+   "search_key": "diego moreira",
+   "current_club_id": "Q1543",
+   "nationality": "BEL"
+  },
+  "Q110624351": {
+   "name": "Jacopo Fazzini",
+   "search_key": "jacopo fazzini",
+   "current_club_id": "Q1900",
+   "nationality": "ITA"
+  },
+  "Q111345962": {
+   "name": "Franco Carboni",
+   "search_key": "franco carboni",
+   "current_club_id": "Q2693",
+   "nationality": "ARG"
+  },
+  "Q112338635": {
+   "name": "Máximo Perrone",
+   "search_key": "maximo perrone",
+   "current_club_id": "Q1120838",
+   "nationality": "ARG"
+  },
+  "Q114840161": {
+   "name": "Yanis Massolin",
+   "search_key": "yanis massolin",
+   "current_club_id": "Q1900",
+   "nationality": "FRA"
+  },
+  "Q115110251": {
+   "name": "Aleksandar Stanković",
+   "search_key": "aleksandar stankovic",
+   "current_club_id": "Q631",
+   "nationality": "SRB"
+  },
+  "Q115806025": {
+   "name": "Álex Jiménez",
+   "search_key": "alex jimenez",
+   "current_club_id": "Q2052",
+   "nationality": "ESP"
+  },
+  "Q116194607": {
+   "name": "Vasilije Adžić",
+   "search_key": "vasilije adzic",
+   "current_club_id": "Q8603",
+   "nationality": "MNE"
+  },
+  "Q116788482": {
+   "name": "Ebenezer Akinsanmiro",
+   "search_key": "ebenezer akinsanmiro",
+   "current_club_id": "Q289482",
+   "nationality": "NGA"
+  },
+  "Q117208045": {
+   "name": "Arthur Atta",
+   "search_key": "arthur atta",
+   "current_club_id": "Q2052",
+   "nationality": "FRA"
+  },
+  "Q117263625": {
+   "name": "Francesco Camarda",
+   "search_key": "francesco camarda",
+   "current_club_id": "Q1543",
+   "nationality": "ITA"
+  },
+  "Q119237165": {
+   "name": "Francesco Pio Esposito",
+   "search_key": "francesco pio esposito",
+   "current_club_id": "Q631",
+   "nationality": "ITA"
+  },
+  "Q120491938": {
+   "name": "Luis Hasa",
+   "search_key": "luis hasa",
+   "current_club_id": "Q845043",
+   "nationality": "ITA"
+  },
+  "Q122979479": {
+   "name": "Pietro Comuzzo",
+   "search_key": "pietro comuzzo",
+   "current_club_id": "Q2768",
+   "nationality": "ITA"
+  },
+  "Q123289726": {
+   "name": "Franco Mastantuono",
+   "search_key": "franco mastantuono",
+   "current_club_id": "Q2052",
+   "nationality": "ARG"
+  },
+  "Q127914": {
+   "name": "Sead Kolašinac",
+   "search_key": "sead kolasinac",
+   "current_club_id": "Q1886",
+   "nationality": "BIH"
+  },
+  "Q128895710": {
+   "name": "Jeff Ekhator",
+   "search_key": "jeff ekhator",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
+  "Q14625183": {
+   "name": "Mario Pašalić",
+   "search_key": "mario pasalic",
+   "current_club_id": "Q1886",
+   "nationality": "CRO"
+  },
+  "Q14831282": {
+   "name": "Giovanni Di Lorenzo",
+   "search_key": "giovanni di lorenzo",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q15220993": {
+   "name": "Federico Bernardeschi",
+   "search_key": "federico bernardeschi",
+   "current_club_id": "Q1893",
+   "nationality": "ITA"
+  },
+  "Q15951287": {
+   "name": "Danilo Cataldi",
+   "search_key": "danilo cataldi",
+   "current_club_id": "Q2609",
+   "nationality": "ITA"
+  },
+  "Q16147481": {
+   "name": "Amir Rrahmani",
+   "search_key": "amir rrahmani",
+   "current_club_id": "Q2641",
+   "nationality": "KOS"
+  },
+  "Q17274709": {
+   "name": "Mike Maignan",
+   "search_key": "mike maignan",
+   "current_club_id": "Q1543",
+   "nationality": "FRA"
+  },
+  "Q17501875": {
+   "name": "Nikola Vlašić",
+   "search_key": "nikola vlasic",
+   "current_club_id": "Q2768",
+   "nationality": "CRO"
+  },
+  "Q17517223": {
+   "name": "Vanja Milinković-Savić",
+   "search_key": "vanja milinkovic savic",
+   "current_club_id": "Q2641",
+   "nationality": "SRB"
+  },
+  "Q18044401": {
+   "name": "Franck Kessié",
+   "search_key": "franck kessie",
+   "current_club_id": "Q1886",
+   "nationality": "CIV"
+  },
+  "Q18589243": {
+   "name": "Mërgim Vojvoda",
+   "search_key": "mergim vojvoda",
+   "current_club_id": "Q2798",
+   "nationality": "KOS"
+  },
+  "Q18600395": {
+   "name": "Ivan Provedel",
+   "search_key": "ivan provedel",
+   "current_club_id": "Q631",
+   "nationality": "ITA"
+  },
+  "Q18616995": {
+   "name": "Ruben Loftus-Cheek",
+   "search_key": "ruben loftus cheek",
+   "current_club_id": "Q1543",
+   "nationality": "ENG"
+  },
+  "Q18638184": {
+   "name": "Harry Winks",
+   "search_key": "harry winks",
+   "current_club_id": "Q1900",
+   "nationality": "ENG"
+  },
+  "Q18683792": {
+   "name": "Che Adams",
+   "search_key": "che adams",
+   "current_club_id": "Q2768",
+   "nationality": "SCO"
+  },
+  "Q18962": {
+   "name": "Adrien Rabiot",
+   "search_key": "adrien rabiot",
+   "current_club_id": "Q1543",
+   "nationality": "FRA"
+  },
+  "Q19773058": {
+   "name": "Lorenzo Pellegrini",
+   "search_key": "lorenzo pellegrini",
+   "current_club_id": "Q2739",
+   "nationality": "ITA"
+  },
+  "Q19871936": {
+   "name": "Alfonso Pedraza",
+   "search_key": "alfonso pedraza",
+   "current_club_id": "Q2609",
+   "nationality": "ESP"
+  },
+  "Q19903718": {
+   "name": "Marcus Thuram",
+   "search_key": "marcus thuram",
+   "current_club_id": "Q631",
+   "nationality": "FRA"
+  },
+  "Q19938984": {
+   "name": "Manuel Akanji",
+   "search_key": "manuel akanji",
+   "current_club_id": "Q631",
+   "nationality": "SUI"
+  },
+  "Q20066885": {
+   "name": "Artem Dovbyk",
+   "search_key": "artem dovbyk",
+   "current_club_id": "Q1893",
+   "nationality": "UKR"
+  },
+  "Q20090225": {
+   "name": "Nicolò Barella",
+   "search_key": "nicolo barella",
+   "current_club_id": "Q631",
+   "nationality": "ITA"
+  },
+  "Q20204829": {
+   "name": "Federico Dimarco",
+   "search_key": "federico dimarco",
+   "current_club_id": "Q631",
+   "nationality": "ITA"
+  },
+  "Q2025900": {
+   "name": "John Stones",
+   "search_key": "john stones",
+   "current_club_id": "Q631",
+   "nationality": "ENG"
+  },
+  "Q20752635": {
+   "name": "Florian Grillitsch",
+   "search_key": "florian grillitsch",
+   "current_club_id": "Q845043",
+   "nationality": "AUT"
+  },
+  "Q20994068": {
+   "name": "Pervis Estupiñán",
+   "search_key": "pervis estupinan",
+   "current_club_id": "Q1543",
+   "nationality": "ECU"
+  },
+  "Q21063639": {
+   "name": "Toma Bašić",
+   "search_key": "toma basic",
+   "current_club_id": "Q501245",
+   "nationality": "CRO"
+  },
+  "Q21171299": {
+   "name": "Albert Guðmundsson",
+   "search_key": "albert gudmundsson",
+   "current_club_id": "Q2609",
+   "nationality": "ISL"
+  },
+  "Q21484126": {
+   "name": "Lautaro Martínez",
+   "search_key": "lautaro martinez",
+   "current_club_id": "Q631",
+   "nationality": "ARG"
+  },
+  "Q21573188": {
+   "name": "Jhon Lucumí",
+   "search_key": "jhon lucumi",
+   "current_club_id": "Q1422",
+   "nationality": "COL"
+  },
+  "Q21622039": {
+   "name": "Alex Meret",
+   "search_key": "alex meret",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q22004248": {
+   "name": "Wladimiro Falcone",
+   "search_key": "wladimiro falcone",
+   "current_club_id": "Q13391",
+   "nationality": "ITA"
+  },
+  "Q22082590": {
+   "name": "Nahuel Molina",
+   "search_key": "nahuel molina",
+   "current_club_id": "Q2739",
+   "nationality": "ARG"
+  },
+  "Q22237703": {
+   "name": "Gianluca Scamacca",
+   "search_key": "gianluca scamacca",
+   "current_club_id": "Q1886",
+   "nationality": "ITA"
+  },
+  "Q22279773": {
+   "name": "Christian Pulisic",
+   "search_key": "christian pulisic",
+   "current_club_id": "Q1543",
+   "nationality": "USA"
+  },
+  "Q23817858": {
+   "name": "Danilho Doekhi",
+   "search_key": "danilho doekhi",
+   "current_club_id": "Q2609",
+   "nationality": "NED"
+  },
+  "Q23899393": {
+   "name": "Manuel Locatelli",
+   "search_key": "manuel locatelli",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
+  "Q24068577": {
+   "name": "Fikayo Tomori",
+   "search_key": "fikayo tomori",
+   "current_club_id": "Q1543",
+   "nationality": "ENG"
+  },
+  "Q24084301": {
+   "name": "Donyell Malen",
+   "search_key": "donyell malen",
+   "current_club_id": "Q2739",
+   "nationality": "NED"
+  },
+  "Q25409292": {
+   "name": "Eljif Elmas",
+   "search_key": "eljif elmas",
+   "current_club_id": "Q1886",
+   "nationality": "MKD"
+  },
+  "Q27801691": {
+   "name": "David Neres",
+   "search_key": "david neres",
+   "current_club_id": "Q2641",
+   "nationality": "BRA"
+  },
+  "Q27881421": {
+   "name": "Riccardo Orsolini",
+   "search_key": "riccardo orsolini",
+   "current_club_id": "Q1893",
+   "nationality": "ITA"
+  },
+  "Q27889974": {
+   "name": "Moise Kean",
+   "search_key": "moise kean",
+   "current_club_id": "Q1120838",
+   "nationality": "ITA"
+  },
+  "Q27981508": {
+   "name": "Andrea Pinamonti",
+   "search_key": "andrea pinamonti",
+   "current_club_id": "Q2609",
+   "nationality": "ITA"
+  },
+  "Q28099191": {
+   "name": "Nikola Krstović",
+   "search_key": "nikola krstovic",
+   "current_club_id": "Q1886",
+   "nationality": "MNE"
+  },
+  "Q28561068": {
+   "name": "Alessandro Bastoni",
+   "search_key": "alessandro bastoni",
+   "current_club_id": "Q631",
+   "nationality": "ITA"
+  },
+  "Q285684": {
+   "name": "Marten de Roon",
+   "search_key": "marten de roon",
+   "current_club_id": "Q2739",
+   "nationality": "NED"
+  },
+  "Q28968068": {
+   "name": "Mattia Zaccagni",
+   "search_key": "mattia zaccagni",
+   "current_club_id": "Q2609",
+   "nationality": "ITA"
+  },
+  "Q28971436": {
+   "name": "Evan Ndicka",
+   "search_key": "evan ndicka",
+   "current_club_id": "Q2739",
+   "nationality": "CIV"
+  },
+  "Q28973528": {
+   "name": "Gianluca Mancini",
+   "search_key": "gianluca mancini",
+   "current_club_id": "Q2739",
+   "nationality": "ITA"
+  },
+  "Q29441778": {
+   "name": "Noa Lang",
+   "search_key": "noa lang",
+   "current_club_id": "Q2641",
+   "nationality": "NED"
+  },
+  "Q29624459": {
+   "name": "Scott McTominay",
+   "search_key": "scott mctominay",
+   "current_club_id": "Q2641",
+   "nationality": "SCO"
+  },
+  "Q29998966": {
+   "name": "Weston McKennie",
+   "search_key": "weston mckennie",
+   "current_club_id": "Q1422",
+   "nationality": "USA"
+  },
+  "Q34089943": {
+   "name": "Jean Butez",
+   "search_key": "jean butez",
+   "current_club_id": "Q1120838",
+   "nationality": "FRA"
+  },
+  "Q348407": {
+   "name": "Domenico Berardi",
+   "search_key": "domenico berardi",
+   "current_club_id": "Q8603",
+   "nationality": "ITA"
+  },
+  "Q357984": {
+   "name": "Kevin De Bruyne",
+   "search_key": "kevin de bruyne",
+   "current_club_id": "Q2641",
+   "nationality": "BEL"
+  },
+  "Q35851317": {
+   "name": "Lloyd Kelly",
+   "search_key": "lloyd kelly",
+   "current_club_id": "Q1422",
+   "nationality": "ENG"
+  },
+  "Q37893002": {
+   "name": "Matteo Gabbia",
+   "search_key": "matteo gabbia",
+   "current_club_id": "Q1543",
+   "nationality": "ITA"
+  },
+  "Q38245742": {
+   "name": "Mile Svilar",
+   "search_key": "mile svilar",
+   "current_club_id": "Q2739",
+   "nationality": "SRB"
+  },
+  "Q38693097": {
+   "name": "Gleison Bremer",
+   "search_key": "gleison bremer",
+   "current_club_id": "Q1422",
+   "nationality": "BRA"
+  },
+  "Q39498277": {
+   "name": "Teun Koopmeiners",
+   "search_key": "teun koopmeiners",
+   "current_club_id": "Q1422",
+   "nationality": "NED"
+  },
+  "Q40848615": {
+   "name": "Willem Geubbels",
+   "search_key": "willem geubbels",
+   "current_club_id": "Q13391",
+   "nationality": "FRA"
+  },
+  "Q40854589": {
+   "name": "Sam Beukema",
+   "search_key": "sam beukema",
+   "current_club_id": "Q2641",
+   "nationality": "NED"
+  },
+  "Q4201935": {
+   "name": "Pietro Terracciano",
+   "search_key": "pietro terracciano",
+   "current_club_id": "Q1543",
+   "nationality": "ITA"
+  },
+  "Q42303600": {
+   "name": "Edon Zhegrova",
+   "search_key": "edon zhegrova",
+   "current_club_id": "Q1422",
+   "nationality": "KOS"
+  },
+  "Q4241246": {
+   "name": "Bryan Cristante",
+   "search_key": "bryan cristante",
+   "current_club_id": "Q2739",
+   "nationality": "ITA"
+  },
+  "Q42847487": {
+   "name": "Billy Gilmour",
+   "search_key": "billy gilmour",
+   "current_club_id": "Q2641",
+   "nationality": "SCO"
+  },
+  "Q44083681": {
+   "name": "Guglielmo Vicario",
+   "search_key": "guglielmo vicario",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
+  "Q454910": {
+   "name": "Juan Jesus",
+   "search_key": "juan jesus",
+   "current_club_id": "Q501245",
+   "nationality": "BRA"
+  },
+  "Q47477260": {
+   "name": "Luis Milla",
+   "search_key": "luis milla",
+   "current_club_id": "Q1120838",
+   "nationality": "ESP"
+  },
+  "Q483837": {
+   "name": "Luka Modrić",
+   "search_key": "luka modric",
+   "current_club_id": "Q1543",
+   "nationality": "CRO"
+  },
+  "Q48770": {
+   "name": "Álvaro Morata",
+   "search_key": "alvaro morata",
+   "current_club_id": "Q1120838",
+   "nationality": "ESP"
+  },
+  "Q49166190": {
+   "name": "Alexis Saelemaekers",
+   "search_key": "alexis saelemaekers",
+   "current_club_id": "Q1543",
+   "nationality": "BEL"
+  },
+  "Q50233588": {
+   "name": "Leonardo Balerdi",
+   "search_key": "leonardo balerdi",
+   "current_club_id": "Q2739",
+   "nationality": "ARG"
+  },
+  "Q50628268": {
+   "name": "Zeki Çelik",
+   "search_key": "zeki celik",
+   "current_club_id": "Q1422",
+   "nationality": "TUR"
+  },
+  "Q51389133": {
+   "name": "Alessandro Buongiorno",
+   "search_key": "alessandro buongiorno",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q5241591": {
+   "name": "Davide Zappacosta",
+   "search_key": "davide zappacosta",
+   "current_club_id": "Q1886",
+   "nationality": "ITA"
+  },
+  "Q55366763": {
+   "name": "Davide Frattesi",
+   "search_key": "davide frattesi",
+   "current_club_id": "Q2609",
+   "nationality": "ITA"
+  },
+  "Q55956044": {
+   "name": "Arijanet Muric",
+   "search_key": "arijanet muric",
+   "current_club_id": "Q8603",
+   "nationality": "KOS"
+  },
+  "Q56222532": {
+   "name": "Djed Spence",
+   "search_key": "djed spence",
+   "current_club_id": "Q631",
+   "nationality": "ENG"
+  },
+  "Q56223006": {
+   "name": "Carlos Augusto",
+   "search_key": "carlos augusto",
+   "current_club_id": "Q631",
+   "nationality": "BRA"
+  },
+  "Q56441182": {
+   "name": "Kamil Grabara",
+   "search_key": "kamil grabara",
+   "current_club_id": "Q1422",
+   "nationality": "POL"
+  },
+  "Q57017297": {
+   "name": "Samuel Chukwueze",
+   "search_key": "samuel chukwueze",
+   "current_club_id": "Q1543",
+   "nationality": "NGA"
+  },
+  "Q57242914": {
+   "name": "Tommaso Pobega",
+   "search_key": "tommaso pobega",
+   "current_club_id": "Q1893",
+   "nationality": "ITA"
+  },
+  "Q58009580": {
+   "name": "Armand Laurienté",
+   "search_key": "armand lauriente",
+   "current_club_id": "Q8603",
+   "nationality": "FRA"
+  },
+  "Q58303861": {
+   "name": "Hans Nicolussi Caviglia",
+   "search_key": "hans nicolussi caviglia",
+   "current_club_id": "Q2693",
+   "nationality": "ITA"
+  },
+  "Q58465451": {
+   "name": "Khéphren Thuram",
+   "search_key": "khephren thuram",
+   "current_club_id": "Q1422",
+   "nationality": "FRA"
+  },
+  "Q59655998": {
+   "name": "Randal Kolo Muani",
+   "search_key": "randal kolo muani",
+   "current_club_id": "Q1422",
+   "nationality": "FRA"
+  },
+  "Q59913917": {
+   "name": "Curtis Jones",
+   "search_key": "curtis jones",
+   "current_club_id": "Q631",
+   "nationality": "ENG"
+  },
+  "Q59914562": {
+   "name": "Giacomo Raspadori",
+   "search_key": "giacomo raspadori",
+   "current_club_id": "Q1886",
+   "nationality": "ITA"
+  },
+  "Q60607725": {
+   "name": "Gianluca Gaetano",
+   "search_key": "gianluca gaetano",
+   "current_club_id": "Q1886",
+   "nationality": "ITA"
+  },
+  "Q60621615": {
+   "name": "Gonçalo Ramos",
+   "search_key": "goncalo ramos",
+   "current_club_id": "Q1543",
+   "nationality": "POR"
+  },
+  "Q60734883": {
+   "name": "Alessio Zerbin",
+   "search_key": "alessio zerbin",
+   "current_club_id": "Q845043",
+   "nationality": "ITA"
+  },
+  "Q61721648": {
+   "name": "Kristian Thorstvedt",
+   "search_key": "kristian thorstvedt",
+   "current_club_id": "Q8603",
+   "nationality": "NOR"
+  },
+  "Q61899299": {
+   "name": "Strahinja Pavlović",
+   "search_key": "strahinja pavlovic",
+   "current_club_id": "Q1543",
+   "nationality": "SRB"
+  },
+  "Q62059870": {
+   "name": "Akor Adams",
+   "search_key": "akor adams",
+   "current_club_id": "Q501245",
+   "nationality": "NGA"
+  },
+  "Q62076054": {
+   "name": "Sebastiano Esposito",
+   "search_key": "sebastiano esposito",
+   "current_club_id": "Q1900",
+   "nationality": "ITA"
+  },
+  "Q63117980": {
+   "name": "Marco Brescianini",
+   "search_key": "marco brescianini",
+   "current_club_id": "Q2052",
+   "nationality": "ITA"
+  },
+  "Q63244084": {
+   "name": "Roberto Piccoli",
+   "search_key": "roberto piccoli",
+   "current_club_id": "Q1893",
+   "nationality": "ITA"
+  },
+  "Q63364037": {
+   "name": "Armel Bella-Kotchap",
+   "search_key": "armel bella kotchap",
+   "current_club_id": "Q501245",
+   "nationality": "GER"
+  },
+  "Q63384393": {
+   "name": "Josep Martínez",
+   "search_key": "josep martinez",
+   "current_club_id": "Q631",
+   "nationality": "ESP"
+  },
+  "Q64029237": {
+   "name": "Manu Koné",
+   "search_key": "manu kone",
+   "current_club_id": "Q2739",
+   "nationality": "FRA"
+  },
+  "Q64167417": {
+   "name": "Marco Carnesecchi",
+   "search_key": "marco carnesecchi",
+   "current_club_id": "Q1886",
+   "nationality": "ITA"
+  },
+  "Q6439494": {
+   "name": "Giovanni Simeone",
+   "search_key": "giovanni simeone",
+   "current_club_id": "Q2768",
+   "nationality": "ARG"
+  },
+  "Q64896366": {
+   "name": "Lorenzo Colombo",
+   "search_key": "lorenzo colombo",
+   "current_club_id": "Q2074",
+   "nationality": "ITA"
+  },
+  "Q6526099": {
+   "name": "Leonardo Spinazzola",
+   "search_key": "leonardo spinazzola",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q65553869": {
+   "name": "Michael Folorunsho",
+   "search_key": "michael folorunsho",
+   "current_club_id": "Q289482",
+   "nationality": "ITA"
+  },
+  "Q66467324": {
+   "name": "Rasmus Højlund",
+   "search_key": "rasmus hojlund",
+   "current_club_id": "Q2641",
+   "nationality": "DEN"
+  },
+  "Q66818509": {
+   "name": "Vitinha",
+   "search_key": "vitinha",
+   "current_club_id": "Q2074",
+   "nationality": "POR"
+  },
+  "Q6789694": {
+   "name": "Matteo Politano",
+   "search_key": "matteo politano",
+   "current_club_id": "Q2641",
+   "nationality": "ITA"
+  },
+  "Q68607008": {
+   "name": "Charles De Ketelaere",
+   "search_key": "charles de ketelaere",
+   "current_club_id": "Q1886",
+   "nationality": "BEL"
+  },
+  "Q69656941": {
+   "name": "Andrea Cambiaso",
+   "search_key": "andrea cambiaso",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
+  "Q70007561": {
+   "name": "Gustav Isaksen",
+   "search_key": "gustav isaksen",
+   "current_club_id": "Q2609",
+   "nationality": "DEN"
+  },
+  "Q7197034": {
+   "name": "Piotr Zieliński",
+   "search_key": "piotr zielinski",
+   "current_club_id": "Q631",
+   "nationality": "POL"
+  },
+  "Q7599020": {
+   "name": "Stanislav Lobotka",
+   "search_key": "stanislav lobotka",
+   "current_club_id": "Q2641",
+   "nationality": "SVK"
+  },
+  "Q763465": {
+   "name": "Hakan Çalhanoğlu",
+   "search_key": "hakan calhanoglu",
+   "current_club_id": "Q631",
+   "nationality": "TUR"
+  },
+  "Q79058092": {
+   "name": "Lucas Da Cunha",
+   "search_key": "lucas da cunha",
+   "current_club_id": "Q1120838",
+   "nationality": "FRA"
+  },
+  "Q8080968": {
+   "name": "Łukasz Skorupski",
+   "search_key": "lukasz skorupski",
+   "current_club_id": "Q1893",
+   "nationality": "POL"
+  },
+  "Q84247209": {
+   "name": "Daniel Maldini",
+   "search_key": "daniel maldini",
+   "current_club_id": "Q1900",
+   "nationality": "ITA"
+  },
+  "Q84522640": {
+   "name": "El Bilal Touré",
+   "search_key": "el bilal toure",
+   "current_club_id": "Q2693",
+   "nationality": "MLI"
+  },
+  "Q85782624": {
+   "name": "Luis Henrique",
+   "search_key": "luis henrique",
+   "current_club_id": "Q631",
+   "nationality": "BRA"
+  },
+  "Q86835512": {
+   "name": "Radu Drăgușin",
+   "search_key": "radu dragusin",
+   "current_club_id": "Q2052",
+   "nationality": "ROU"
+  },
+  "Q97724521": {
+   "name": "Arthur Theate",
+   "search_key": "arthur theate",
+   "current_club_id": "Q1893",
+   "nationality": "BEL"
+  },
+  "Q98592909": {
+   "name": "Josip Šutalo",
+   "search_key": "josip sutalo",
+   "current_club_id": "Q2609",
+   "nationality": "CRO"
+  },
+  "Q98815671": {
+   "name": "Pierre Kalulu",
+   "search_key": "pierre kalulu",
+   "current_club_id": "Q1422",
+   "nationality": "FRA"
+  },
+  "Q98816361": {
+   "name": "Ardon Jashari",
+   "search_key": "ardon jashari",
+   "current_club_id": "Q1543",
+   "nationality": "SUI"
+  },
+  "Q99617367": {
+   "name": "Francisco Conceição",
+   "search_key": "francisco conceicao",
+   "current_club_id": "Q1422",
+   "nationality": "POR"
+  },
+  "X-yann-bisseck": {
+   "name": "Yann Bisseck",
+   "search_key": "yann bisseck",
+   "current_club_id": "Q631",
+   "nationality": "GER"
+  }
+ },
+ "clubs": {
+  "Q101859": {
+   "name": "Wolfsburg",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#65b32e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q109605287",
+    "Q357984",
+    "Q56441182"
+   ],
+   "pattern": "plain"
+  },
+  "Q101959": {
+   "name": "Borussia Mönchengladbach",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#0b7a3b"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q19903718",
+    "Q64029237"
+   ],
+   "pattern": "plain"
+  },
+  "Q1024338": {
+   "name": "Defensa y Justicia",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#00ff00"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q22082590"
+   ]
+  },
+  "Q10286": {
+   "name": "Osasuna",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0f7a43",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q20994068"
+   ]
+  },
+  "Q10319": {
+   "name": "Real Valladolid",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#800080",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q20752635"
+   ]
+  },
+  "Q10329": {
+   "name": "Siviglia",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#d4021d"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q62059870"
+   ],
+   "pattern": "plain"
+  },
+  "Q10407": {
+   "name": "Almería",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q20994068"
+   ]
+  },
+  "Q104761": {
+   "name": "Bayer Leverkusen",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#e32221",
+    "#111111"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q763465"
+   ],
+   "pattern": "plain"
+  },
+  "Q10512": {
+   "name": "Elche",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#00ff00",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q14625183"
+   ]
+  },
+  "Q105853": {
+   "name": "Karlsruhe",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q763465"
+   ]
+  },
+  "Q105861": {
+   "name": "Bochum",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000080"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q63364037"
+   ]
+  },
+  "Q108708": {
+   "name": "Fuenlabrada",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q47477260"
+   ]
+  },
+  "Q1120838": {
+   "name": "Como",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q112338635",
+    "Q18589243",
+    "Q20090225",
+    "Q22004248",
+    "Q27889974",
+    "Q34089943",
+    "Q47477260",
+    "Q48770",
+    "Q79058092"
+   ],
+   "pattern": "plain"
+  },
+  "Q1128631": {
+   "name": "Leeds",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#1d428a"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q19871936",
+    "Q29998966",
+    "Q56222532"
+   ],
+   "pattern": "plain"
+  },
+  "Q1130849": {
+   "name": "Liverpool",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q59913917"
+   ],
+   "pattern": "plain"
+  },
+  "Q1136016": {
+   "name": "Cosenza",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c2d5a",
+    "#c8102e"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q22004248",
+    "Q348407",
+    "Q63117980"
+   ],
+   "pattern": "stripes"
+  },
+  "Q11938": {
+   "name": "PSV",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#e2001a",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q21171299",
+    "Q22237703",
+    "Q24084301",
+    "Q29441778",
+    "Q63364037"
+   ],
+   "pattern": "stripes"
+  },
+  "Q11945": {
+   "name": "Girona",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d0202e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q20066885",
+    "Q55956044"
+   ],
+   "pattern": "stripes"
+  },
+  "Q11979": {
+   "name": "Las Palmas",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q63384393"
+   ]
+  },
+  "Q12297": {
+   "name": "Villarreal",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f7e017",
+    "#00529f"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q19871936",
+    "Q20994068",
+    "Q37893002",
+    "Q57017297"
+   ],
+   "pattern": "plain"
+  },
+  "Q124007617": {
+   "name": "Sturm Graz",
+   "country": "AUT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000000"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q66467324"
+   ]
+  },
+  "Q1255000": {
+   "name": "RNK Spalato",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q16147481"
+   ]
+  },
+  "Q126334": {
+   "name": "Strasburgo",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0b5ea8",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q110616805"
+   ],
+   "pattern": "plain"
+  },
+  "Q128446": {
+   "name": "Porto",
+   "country": "POR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#00428c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q66818509",
+    "Q99617367"
+   ],
+   "pattern": "stripes"
+  },
+  "Q131499": {
+   "name": "Benfica",
+   "country": "POR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d8192c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q110616805",
+    "Q27801691",
+    "Q38245742",
+    "Q4241246",
+    "Q60621615"
+   ],
+   "pattern": "plain"
+  },
+  "Q132885": {
+   "name": "Marsiglia",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#2faee0"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q110320890",
+    "Q127914",
+    "Q18962",
+    "Q50233588",
+    "Q66818509",
+    "Q85782624"
+   ],
+   "pattern": "plain"
+  },
+  "Q13385": {
+   "name": "SPAL",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#7fc4ee",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q17517223",
+    "Q21622039",
+    "Q62076054",
+    "Q64896366"
+   ],
+   "pattern": "stripes"
+  },
+  "Q13391": {
+   "name": "Lecce",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#f5d000",
+    "#d0202e"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q117263625",
+    "Q120491938",
+    "Q22004248",
+    "Q28099191",
+    "Q40848615",
+    "Q63244084",
+    "Q64896366"
+   ],
+   "pattern": "stripes"
+  },
+  "Q134255": {
+   "name": "Górnik Zabrze",
+   "country": "POL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ff0000"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q8080968"
+   ]
+  },
+  "Q138248": {
+   "name": "Sint-Truiden",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#0000ff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q18589243"
+   ]
+  },
+  "Q140497": {
+   "name": "Zagłębie Lubin",
+   "country": "POL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#00ff00",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q7197034"
+   ]
+  },
+  "Q141971": {
+   "name": "Union Berlino",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#ffd700"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q23817858"
+   ],
+   "pattern": "plain"
+  },
+  "Q1422": {
+   "name": "Juventus",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q107075915",
+    "Q108200391",
+    "Q108491198",
+    "Q116194607",
+    "Q120491938",
+    "Q128895710",
+    "Q15220993",
+    "Q18962",
+    "Q21573188",
+    "Q23899393",
+    "Q27881421",
+    "Q27889974",
+    "Q29998966",
+    "Q348407",
+    "Q35851317",
+    "Q38693097",
+    "Q39498277",
+    "Q42303600",
+    "Q44083681",
+    "Q48770",
+    "Q50628268",
+    "Q56441182",
+    "Q58303861",
+    "Q58465451",
+    "Q59655998",
+    "Q6526099",
+    "Q69656941",
+    "Q86835512",
+    "Q98815671",
+    "Q99617367"
+   ],
+   "pattern": "stripes"
+  },
+  "Q1457": {
+   "name": "Sampdoria",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1b4f9c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q108616460",
+    "Q116788482",
+    "Q18638184",
+    "Q22004248",
+    "Q62076054",
+    "Q86835512"
+   ],
+   "pattern": "band"
+  },
+  "Q1543": {
+   "name": "Milan",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#d0142c",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108200391",
+    "Q109255453",
+    "Q110616805",
+    "Q115806025",
+    "Q117263625",
+    "Q14625183",
+    "Q17274709",
+    "Q18044401",
+    "Q18616995",
+    "Q18962",
+    "Q20994068",
+    "Q22279773",
+    "Q23899393",
+    "Q24068577",
+    "Q37893002",
+    "Q4201935",
+    "Q4241246",
+    "Q483837",
+    "Q48770",
+    "Q49166190",
+    "Q57017297",
+    "Q57242914",
+    "Q60621615",
+    "Q61899299",
+    "Q64896366",
+    "Q68607008",
+    "Q763465",
+    "Q84247209",
+    "Q98815671",
+    "Q98816361"
+   ],
+   "pattern": "stripes"
+  },
+  "Q155186": {
+   "name": "Carl Zeiss Jena",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q18589243"
+   ]
+  },
+  "Q15799": {
+   "name": "River Plate",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#e2001a"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q111345962",
+    "Q123289726",
+    "Q6439494"
+   ],
+   "pattern": "sash"
+  },
+  "Q16344": {
+   "name": "Perugia",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q18600395",
+    "Q28973528",
+    "Q44083681",
+    "Q58303861",
+    "Q6526099",
+    "Q6789694"
+   ],
+   "pattern": "plain"
+  },
+  "Q16348": {
+   "name": "Alessandria",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#808080",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q108491198",
+    "Q69656941"
+   ]
+  },
+  "Q170703": {
+   "name": "Boca Juniors",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0a3a82",
+    "#f7c600"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q22082590",
+    "Q50233588"
+   ],
+   "pattern": "band"
+  },
+  "Q172803": {
+   "name": "Dinamo Zagabria",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1b4a9c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q16147481",
+    "Q483837",
+    "Q98592909"
+   ],
+   "pattern": "plain"
+  },
+  "Q172969": {
+   "name": "Shakhtar Donetsk",
+   "country": "UKR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q27801691"
+   ]
+  },
+  "Q175687": {
+   "name": "Dnipro",
+   "country": "UKR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q20066885"
+   ]
+  },
+  "Q176371": {
+   "name": "CSKA Mosca",
+   "country": "RUS",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q17501875"
+   ]
+  },
+  "Q180305": {
+   "name": "Monaco",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#e2001a",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q14625183",
+    "Q40848615",
+    "Q58465451",
+    "Q61899299"
+   ],
+   "pattern": "halves"
+  },
+  "Q181216": {
+   "name": "Hajduk Spalato",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#1b3c8c"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q14625183",
+    "Q17501875",
+    "Q21063639"
+   ],
+   "pattern": "plain"
+  },
+  "Q182876": {
+   "name": "Auxerre",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q28971436"
+   ]
+  },
+  "Q185163": {
+   "name": "Nizza",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#111111"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q58465451",
+    "Q79058092"
+   ],
+   "pattern": "stripes"
+  },
+  "Q18656": {
+   "name": "Manchester United",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d81920",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q17517223",
+    "Q29624459",
+    "Q66467324"
+   ],
+   "pattern": "plain"
+  },
+  "Q18661": {
+   "name": "Middlesbrough",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q285684",
+    "Q56222532"
+   ]
+  },
+  "Q18708": {
+   "name": "Fulham",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q18616995",
+    "Q57017297"
+   ],
+   "pattern": "plain"
+  },
+  "Q18711": {
+   "name": "Aston Villa",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#670e36",
+    "#95bfe5"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q24084301"
+   ],
+   "pattern": "sleeves"
+  },
+  "Q18716": {
+   "name": "Newcastle United",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000000"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q35851317"
+   ]
+  },
+  "Q18721": {
+   "name": "Norwich",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#fff200",
+    "#00a650"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q110320890",
+    "Q42847487"
+   ],
+   "pattern": "plain"
+  },
+  "Q18732": {
+   "name": "Southampton",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d71920",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q18683792",
+    "Q63364037"
+   ],
+   "pattern": "stripes"
+  },
+  "Q18741": {
+   "name": "Tottenham",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#0b1f4d"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q18638184",
+    "Q44083681",
+    "Q483837",
+    "Q56222532",
+    "Q59655998",
+    "Q86835512"
+   ],
+   "pattern": "plain"
+  },
+  "Q18747": {
+   "name": "West Ham",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#7a263a",
+    "#1bb1e7"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q17501875",
+    "Q22237703"
+   ],
+   "pattern": "sleeves"
+  },
+  "Q187528": {
+   "name": "Anderlecht",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#4b2683",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q38245742",
+    "Q49166190",
+    "Q62076054"
+   ],
+   "pattern": "plain"
+  },
+  "Q188430": {
+   "name": "København",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f47b20",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q56441182",
+    "Q66467324"
+   ]
+  },
+  "Q1886": {
+   "name": "Atalanta",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#1e4ea1",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q110320890",
+    "Q127914",
+    "Q14625183",
+    "Q18044401",
+    "Q22237703",
+    "Q25409292",
+    "Q27881421",
+    "Q28099191",
+    "Q28561068",
+    "Q285684",
+    "Q28973528",
+    "Q39498277",
+    "Q4241246",
+    "Q5241591",
+    "Q59914562",
+    "Q60607725",
+    "Q63117980",
+    "Q63244084",
+    "Q64167417",
+    "Q6526099",
+    "Q66467324",
+    "Q68607008",
+    "Q84247209",
+    "Q84522640"
+   ],
+   "pattern": "stripes"
+  },
+  "Q188656": {
+   "name": "Partizan",
+   "country": "SRB",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q61899299"
+   ]
+  },
+  "Q1893": {
+   "name": "Bologna",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#a21c26",
+    "#1a2f6b"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108114747",
+    "Q110320890",
+    "Q15220993",
+    "Q20066885",
+    "Q21573188",
+    "Q27881421",
+    "Q40854589",
+    "Q49166190",
+    "Q57242914",
+    "Q63244084",
+    "Q69656941",
+    "Q8080968",
+    "Q97724521"
+   ],
+   "pattern": "stripes"
+  },
+  "Q189671": {
+   "name": "Basilea",
+   "country": "SUI",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#14438c"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q19938984",
+    "Q42303600",
+    "Q61899299",
+    "Q62076054"
+   ],
+   "pattern": "halves"
+  },
+  "Q1900": {
+   "name": "Cagliari",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#a81c2c",
+    "#11295e"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108215572",
+    "Q110624351",
+    "Q111345962",
+    "Q114840161",
+    "Q18638184",
+    "Q20090225",
+    "Q44083681",
+    "Q60607725",
+    "Q62076054",
+    "Q63244084",
+    "Q6439494",
+    "Q65553869",
+    "Q84247209"
+   ],
+   "pattern": "halves"
+  },
+  "Q190561": {
+   "name": "Standard Liegi",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d0202e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q17517223",
+    "Q18589243",
+    "Q97724521"
+   ],
+   "pattern": "plain"
+  },
+  "Q190916": {
+   "name": "Club Brugge",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0b5ea8",
+    "#111111"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q115110251",
+    "Q29441778",
+    "Q68607008",
+    "Q98816361"
+   ],
+   "pattern": "stripes"
+  },
+  "Q191264": {
+   "name": "AZ Alkmaar",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d0202e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q21171299",
+    "Q39498277",
+    "Q40854589"
+   ],
+   "pattern": "sleeves"
+  },
+  "Q192071": {
+   "name": "de Nantes",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#00ff00"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q40848615",
+    "Q59655998"
+   ]
+  },
+  "Q19442": {
+   "name": "Barnsley",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q2025900"
+   ]
+  },
+  "Q19444": {
+   "name": "Birmingham City",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q18683792"
+   ]
+  },
+  "Q19453": {
+   "name": "Brighton",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0057b8",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q20994068",
+    "Q24068577",
+    "Q42847487"
+   ],
+   "pattern": "stripes"
+  },
+  "Q19456": {
+   "name": "Bristol City",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q35851317"
+   ]
+  },
+  "Q19458": {
+   "name": "Burnley",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#800032"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q55956044"
+   ]
+  },
+  "Q19467": {
+   "name": "Crystal Palace",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ff0000"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q18616995"
+   ]
+  },
+  "Q19470": {
+   "name": "Derby County",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000000"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q24068577"
+   ]
+  },
+  "Q19473": {
+   "name": "Huddersfield",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0f7a43",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q56441182"
+   ]
+  },
+  "Q19477": {
+   "name": "Hull City",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#000000",
+    "#ffbf00"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q24068577"
+   ]
+  },
+  "Q19481": {
+   "name": "Leicester City",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#002366"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q18638184"
+   ]
+  },
+  "Q19490": {
+   "name": "Nottingham Forest",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q55956044"
+   ]
+  },
+  "Q19500": {
+   "name": "Wolverhampton Wanderers",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#000000",
+    "#ffd700"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q66818509"
+   ]
+  },
+  "Q19509": {
+   "name": "Rennes",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d0202e",
+    "#111111"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q56222532",
+    "Q58009580",
+    "Q79058092",
+    "Q97724521"
+   ],
+   "pattern": "plain"
+  },
+  "Q19512": {
+   "name": "Sochaux",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q19903718"
+   ]
+  },
+  "Q19513": {
+   "name": "Montpellier",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q62059870"
+   ]
+  },
+  "Q19516": {
+   "name": "Lille",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#14235c"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q17274709",
+    "Q42303600",
+    "Q50628268"
+   ],
+   "pattern": "plain"
+  },
+  "Q19518": {
+   "name": "Tolosa",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q18962",
+    "Q64029237"
+   ],
+   "pattern": "plain"
+  },
+  "Q19568": {
+   "name": "AFC Bournemouth",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#000000"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q35851317"
+   ]
+  },
+  "Q19603": {
+   "name": "Twente",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q29441778"
+   ]
+  },
+  "Q19607": {
+   "name": "Sheffield United",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q18683792"
+   ]
+  },
+  "Q200321": {
+   "name": "Heerenveen",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q285684"
+   ]
+  },
+  "Q2018": {
+   "name": "Catania",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#007fff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q4201935"
+   ]
+  },
+  "Q201969": {
+   "name": "Winterthur",
+   "country": "SUI",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q19938984"
+   ]
+  },
+  "Q203573": {
+   "name": "Bursaspor",
+   "country": "TUR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q50628268"
+   ]
+  },
+  "Q2037": {
+   "name": "Chievo Verona",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q18600395"
+   ]
+  },
+  "Q2052": {
+   "name": "Fiorentina",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q110624351",
+    "Q115806025",
+    "Q117208045",
+    "Q122979479",
+    "Q123289726",
+    "Q15220993",
+    "Q15951287",
+    "Q21171299",
+    "Q27889974",
+    "Q28973528",
+    "Q4201935",
+    "Q58303861",
+    "Q63117980",
+    "Q63244084",
+    "Q6439494",
+    "Q65553869",
+    "Q86835512"
+   ],
+   "pattern": "plain"
+  },
+  "Q2074": {
+   "name": "Genoa",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#b3122b",
+    "#14274e"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108200391",
+    "Q108616460",
+    "Q128895710",
+    "Q15951287",
+    "Q21171299",
+    "Q22237703",
+    "Q27981508",
+    "Q5241591",
+    "Q56222532",
+    "Q63244084",
+    "Q63384393",
+    "Q6439494",
+    "Q64896366",
+    "Q66818509",
+    "Q69656941",
+    "Q86835512"
+   ],
+   "pattern": "halves"
+  },
+  "Q207501": {
+   "name": "Vojvodina",
+   "country": "SRB",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q17517223"
+   ]
+  },
+  "Q208228": {
+   "name": "Stade de Reims",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0f7a43",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q84522640"
+   ]
+  },
+  "Q208574": {
+   "name": "Rabotnički",
+   "country": "MKD",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q25409292"
+   ]
+  },
+  "Q209895": {
+   "name": "Sparta Rotterdam",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q285684"
+   ]
+  },
+  "Q210025": {
+   "name": "Nordsjælland",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q7599020"
+   ]
+  },
+  "Q211177": {
+   "name": "Viking",
+   "country": "NOR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q61721648"
+   ]
+  },
+  "Q2114224": {
+   "name": "Trapani",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#800000"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q51389133"
+   ]
+  },
+  "Q214374": {
+   "name": "Lillestrøm",
+   "country": "NOR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#000000"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q62059870"
+   ]
+  },
+  "Q215163": {
+   "name": "Vélez Sarsfield",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q108114747"
+   ]
+  },
+  "Q216032": {
+   "name": "Genk",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4f9e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q21573188",
+    "Q357984",
+    "Q42303600",
+    "Q61721648"
+   ],
+   "pattern": "plain"
+  },
+  "Q216661": {
+   "name": "Tenerife",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q47477260"
+   ]
+  },
+  "Q219233": {
+   "name": "Vitesse",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f7d117",
+    "#111111"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q23817858"
+   ],
+   "pattern": "stripes"
+  },
+  "Q2195773": {
+   "name": "Mouscron",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q34089943"
+   ]
+  },
+  "Q223262": {
+   "name": "Lucerna",
+   "country": "SUI",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q115110251",
+    "Q98816361"
+   ]
+  },
+  "Q223264": {
+   "name": "Trenčín",
+   "country": "SVK",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f47b20",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q7599020"
+   ]
+  },
+  "Q22707": {
+   "name": "Hoffenheim",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1761b0",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q20752635",
+    "Q63364037"
+   ],
+   "pattern": "plain"
+  },
+  "Q249643": {
+   "name": "LDU Quito",
+   "country": "ECU",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q20994068"
+   ]
+  },
+  "Q2609": {
+   "name": "Lazio",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#8fd0f0",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q109255453",
+    "Q15951287",
+    "Q18600395",
+    "Q19871936",
+    "Q21063639",
+    "Q21171299",
+    "Q23817858",
+    "Q27981508",
+    "Q28968068",
+    "Q55366763",
+    "Q70007561",
+    "Q84247209",
+    "Q98592909"
+   ],
+   "pattern": "plain"
+  },
+  "Q2641": {
+   "name": "Napoli",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q105620383",
+    "Q108616460",
+    "Q120491938",
+    "Q14831282",
+    "Q16147481",
+    "Q17517223",
+    "Q21622039",
+    "Q25409292",
+    "Q27801691",
+    "Q29441778",
+    "Q29624459",
+    "Q357984",
+    "Q40854589",
+    "Q42847487",
+    "Q454910",
+    "Q51389133",
+    "Q59914562",
+    "Q60607725",
+    "Q60734883",
+    "Q6439494",
+    "Q6526099",
+    "Q65553869",
+    "Q66467324",
+    "Q6789694",
+    "Q7197034",
+    "Q7599020"
+   ],
+   "pattern": "plain"
+  },
+  "Q2674": {
+   "name": "Palermo",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f4a6c0",
+    "#111111"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q105620383",
+    "Q4241246"
+   ],
+   "pattern": "plain"
+  },
+  "Q269151": {
+   "name": "PEC Zwolle",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q22237703"
+   ]
+  },
+  "Q2693": {
+   "name": "Parma",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q101067809",
+    "Q108215572",
+    "Q111345962",
+    "Q20204829",
+    "Q28561068",
+    "Q58303861",
+    "Q84522640"
+   ],
+   "pattern": "band"
+  },
+  "Q270995": {
+   "name": "Atlético Mineiro",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000000"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q38693097"
+   ]
+  },
+  "Q2710": {
+   "name": "Delfino Pescara",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q4241246",
+    "Q6789694"
+   ]
+  },
+  "Q2714": {
+   "name": "Watford",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#ff0000"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q20994068"
+   ]
+  },
+  "Q2739": {
+   "name": "Roma",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#8e1b2e",
+    "#f0a30a"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q107075915",
+    "Q108114747",
+    "Q109605287",
+    "Q19773058",
+    "Q20066885",
+    "Q22082590",
+    "Q24084301",
+    "Q285684",
+    "Q28971436",
+    "Q28973528",
+    "Q38245742",
+    "Q4241246",
+    "Q454910",
+    "Q49166190",
+    "Q50233588",
+    "Q50628268",
+    "Q5241591",
+    "Q64029237",
+    "Q6526099",
+    "Q6789694",
+    "Q8080968"
+   ],
+   "pattern": "plain"
+  },
+  "Q2756": {
+   "name": "Siena",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#000000"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q6526099"
+   ]
+  },
+  "Q276533": {
+   "name": "Racing Club",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#b2ffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q21484126"
+   ]
+  },
+  "Q2768": {
+   "name": "Torino",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#7a1f2b",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108215572",
+    "Q122979479",
+    "Q17501875",
+    "Q17517223",
+    "Q18589243",
+    "Q18683792",
+    "Q25409292",
+    "Q38693097",
+    "Q51389133",
+    "Q5241591",
+    "Q57242914",
+    "Q6439494"
+   ],
+   "pattern": "plain"
+  },
+  "Q2798": {
+   "name": "Udinese",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q105620383",
+    "Q108616460",
+    "Q117208045",
+    "Q18589243",
+    "Q18600395",
+    "Q21622039",
+    "Q22082590",
+    "Q44083681",
+    "Q7197034"
+   ],
+   "pattern": "halves"
+  },
+  "Q289482": {
+   "name": "Monza",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#d51f2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q111345962",
+    "Q116788482",
+    "Q55366763",
+    "Q56223006",
+    "Q60734883",
+    "Q64896366",
+    "Q65553869",
+    "Q84247209"
+   ],
+   "pattern": "band"
+  },
+  "Q289613": {
+   "name": "Pisa",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#1b3c8c"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q105620383",
+    "Q116788482",
+    "Q18600395"
+   ],
+   "pattern": "stripes"
+  },
+  "Q29112": {
+   "name": "Spartak Mosca",
+   "country": "RUS",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q14625183"
+   ]
+  },
+  "Q298217": {
+   "name": "Avellino",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0b7a3b",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q4201935",
+    "Q5241591"
+   ],
+   "pattern": "plain"
+  },
+  "Q301431": {
+   "name": "Aarhus",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#0b2a5b"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q56441182",
+    "X-yann-bisseck"
+   ],
+   "pattern": "plain"
+  },
+  "Q301726": {
+   "name": "Ruch Chorzów",
+   "country": "POL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q56441182"
+   ]
+  },
+  "Q309400": {
+   "name": "Boulogne",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q59655998"
+   ]
+  },
+  "Q309456": {
+   "name": "Lausanne-Sport",
+   "country": "SUI",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q79058092"
+   ]
+  },
+  "Q30964198": {
+   "name": "Dnipro-1",
+   "country": "UKR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q20066885"
+   ]
+  },
+  "Q318307": {
+   "name": "Rosario Central",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffd700",
+    "#000080"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q22082590"
+   ]
+  },
+  "Q321061": {
+   "name": "de Sion",
+   "country": "SUI",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q20204829"
+   ]
+  },
+  "Q32494": {
+   "name": "Schalke 04",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#004d9d",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q127914",
+    "Q29998966"
+   ],
+   "pattern": "plain"
+  },
+  "Q327238": {
+   "name": "Toronto",
+   "country": "CAN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q15220993"
+   ]
+  },
+  "Q332642": {
+   "name": "NAC Breda",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#000000"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q55956044"
+   ]
+  },
+  "Q344328": {
+   "name": "İstanbulspor",
+   "country": "TUR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q50628268"
+   ]
+  },
+  "Q3511548": {
+   "name": "SønderjyskE",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q20066885"
+   ]
+  },
+  "Q352251": {
+   "name": "Adana Demirspor",
+   "country": "TUR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q55956044"
+   ]
+  },
+  "Q35933": {
+   "name": "Corinthians",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q56223006"
+   ]
+  },
+  "Q364698": {
+   "name": "Cercle Brugge",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#00ff00",
+    "#000000"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q61899299"
+   ]
+  },
+  "Q370206": {
+   "name": "Ostenda",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#ff0000"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q97724521"
+   ]
+  },
+  "Q370712": {
+   "name": "Excelsior Rotterdam",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q23817858"
+   ]
+  },
+  "Q382418": {
+   "name": "Zeta",
+   "country": "MNE",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q28099191"
+   ]
+  },
+  "Q38245": {
+   "name": "Eintracht Francoforte",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#e1000f"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q28971436",
+    "Q59655998",
+    "Q97724521"
+   ],
+   "pattern": "plain"
+  },
+  "Q38568": {
+   "name": "San Paolo",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q27801691"
+   ]
+  },
+  "Q399282": {
+   "name": "Zrinjski Mostar",
+   "country": "BIH",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q483837"
+   ]
+  },
+  "Q41420": {
+   "name": "Borussia Dortmund",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#fde100",
+    "#111111"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q19938984",
+    "Q22279773",
+    "Q24084301",
+    "Q50233588"
+   ],
+   "pattern": "plain"
+  },
+  "Q44441": {
+   "name": "Al-Ahli",
+   "country": "SAU",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q18044401"
+   ]
+  },
+  "Q4512": {
+   "name": "Stoccarda",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#e32219"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q84522640"
+   ],
+   "pattern": "band"
+  },
+  "Q459148": {
+   "name": "Guingamp",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q19903718"
+   ]
+  },
+  "Q483020": {
+   "name": "Paris Saint-Germain",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0b2a5b",
+    "#d81e3a"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q18962",
+    "Q27889974",
+    "Q59655998",
+    "Q60621615",
+    "Q66818509"
+   ],
+   "pattern": "band"
+  },
+  "Q48911": {
+   "name": "Lorient",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#000000",
+    "#ffa500"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q58009580"
+   ]
+  },
+  "Q495299": {
+   "name": "Galatasaray",
+   "country": "TUR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#ff0000"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q29441778",
+    "Q48770"
+   ]
+  },
+  "Q501245": {
+   "name": "Venezia",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#111111",
+    "#f47b20"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q108215572",
+    "Q21063639",
+    "Q28968068",
+    "Q44083681",
+    "Q454910",
+    "Q58303861",
+    "Q60734883",
+    "Q62059870",
+    "Q62076054",
+    "Q63364037"
+   ],
+   "pattern": "band"
+  },
+  "Q50602": {
+   "name": "Manchester City",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#8cc3ea",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q112338635",
+    "Q19938984",
+    "Q2025900",
+    "Q357984",
+    "Q55956044"
+   ],
+   "pattern": "plain"
+  },
+  "Q51974": {
+   "name": "Amburgo",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q763465"
+   ]
+  },
+  "Q51976": {
+   "name": "Werder Brema",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1a8a4a",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q20752635",
+    "Q357984"
+   ],
+   "pattern": "plain"
+  },
+  "Q56542463": {
+   "name": "Vicenza",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q6526099"
+   ]
+  },
+  "Q5794": {
+   "name": "Everton",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#002366",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q17501875",
+    "Q2025900",
+    "Q27889974"
+   ]
+  },
+  "Q610621": {
+   "name": "Carpi",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q51389133"
+   ],
+   "pattern": "plain"
+  },
+  "Q618520": {
+   "name": "Midtjylland",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#d0202e"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q20066885",
+    "Q70007561"
+   ],
+   "pattern": "plain"
+  },
+  "Q631": {
+   "name": "Inter",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#0a4ea3",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q101067809",
+    "Q111345962",
+    "Q115110251",
+    "Q116788482",
+    "Q119237165",
+    "Q18600395",
+    "Q19903718",
+    "Q19938984",
+    "Q20090225",
+    "Q20204829",
+    "Q2025900",
+    "Q21484126",
+    "Q27981508",
+    "Q28561068",
+    "Q454910",
+    "Q55366763",
+    "Q56222532",
+    "Q56223006",
+    "Q59913917",
+    "Q62076054",
+    "Q63384393",
+    "Q6789694",
+    "Q7197034",
+    "Q763465",
+    "Q85782624",
+    "X-yann-bisseck"
+   ],
+   "pattern": "stripes"
+  },
+  "Q6601875": {
+   "name": "Fenerbahçe",
+   "country": "TUR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffff00",
+    "#000080"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q25409292"
+   ]
+  },
+  "Q6630": {
+   "name": "Ascoli",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q17517223",
+    "Q20204829",
+    "Q22237703",
+    "Q27881421",
+    "Q55366763"
+   ],
+   "pattern": "stripes"
+  },
+  "Q663400": {
+   "name": "Deportivo Cali",
+   "country": "COL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q21573188"
+   ]
+  },
+  "Q6641": {
+   "name": "Bari",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#d0202e"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q62076054",
+    "Q65553869"
+   ],
+   "pattern": "plain"
+  },
+  "Q6664": {
+   "name": "Cesena",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 7,
+   "valid_players": [
+    "Q18044401",
+    "Q60734883",
+    "Q64167417"
+   ],
+   "pattern": "plain"
+  },
+  "Q6673": {
+   "name": "Cittadella",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#7a1f2b",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q28968068"
+   ],
+   "pattern": "plain"
+  },
+  "Q6690": {
+   "name": "Crotone",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#c8102e",
+    "#14274e"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q15220993",
+    "Q15951287"
+   ],
+   "pattern": "stripes"
+  },
+  "Q6703": {
+   "name": "Empoli",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1457b8",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q108200391",
+    "Q110624351",
+    "Q14831282",
+    "Q18600395",
+    "Q20204829",
+    "Q27981508",
+    "Q4201935",
+    "Q44083681",
+    "Q55366763",
+    "Q62076054",
+    "Q63244084",
+    "Q64896366",
+    "Q6526099",
+    "Q69656941",
+    "Q7197034",
+    "Q8080968",
+    "Q84247209"
+   ],
+   "pattern": "plain"
+  },
+  "Q6767": {
+   "name": "Livorno",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#800000"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q22004248"
+   ]
+  },
+  "Q692646": {
+   "name": "Banfield",
+   "country": "ARG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#00ff00",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q6439494"
+   ]
+  },
+  "Q6954589": {
+   "name": "Rudeš",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f47b20",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q21063639"
+   ]
+  },
+  "Q702455": {
+   "name": "Lipsia",
+   "country": "GER",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#dd0741"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q25409292",
+    "Q63384393"
+   ],
+   "pattern": "plain"
+  },
+  "Q704": {
+   "name": "Lione",
+   "country": "FRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#14387f"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q110616805",
+    "Q40848615"
+   ],
+   "pattern": "band"
+  },
+  "Q7156": {
+   "name": "Barcellona",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a50044",
+    "#004d98"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q18044401"
+   ],
+   "pattern": "stripes"
+  },
+  "Q723644": {
+   "name": "Inter Zaprešić",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q483837"
+   ]
+  },
+  "Q734785": {
+   "name": "Lechia Danzica",
+   "country": "POL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q17517223"
+   ]
+  },
+  "Q738060": {
+   "name": "Volendam",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#f47b20",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q108215572",
+    "Q115110251"
+   ],
+   "pattern": "plain"
+  },
+  "Q749589": {
+   "name": "Go Ahead Eagles",
+   "country": "INT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#111111",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q40854589"
+   ]
+  },
+  "Q75684": {
+   "name": "Braga",
+   "country": "POR",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q20752635"
+   ]
+  },
+  "Q759482": {
+   "name": "Cremonese",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a8192e",
+    "#8a8d8f"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q22237703",
+    "Q60607725",
+    "Q60734883",
+    "Q64167417",
+    "Q64896366"
+   ],
+   "pattern": "stripes"
+  },
+  "Q777337": {
+   "name": "Pro Patria",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q108491198"
+   ]
+  },
+  "Q782989": {
+   "name": "Zaria Bălți",
+   "country": "MDA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q20066885"
+   ]
+  },
+  "Q80845": {
+   "name": "Internacional",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q454910"
+   ]
+  },
+  "Q80958": {
+   "name": "Botafogo",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#a81c2c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q85782624"
+   ]
+  },
+  "Q81888": {
+   "name": "Ajax",
+   "country": "NED",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#d2122e"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q105620383",
+    "Q20752635",
+    "Q23817858",
+    "Q24084301",
+    "Q27801691",
+    "Q29441778",
+    "Q98592909",
+    "Q99617367"
+   ],
+   "pattern": "band"
+  },
+  "Q8408": {
+   "name": "Modena",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q18600395"
+   ]
+  },
+  "Q845043": {
+   "name": "Frosinone",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#f7d117",
+    "#1c4f9c"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q107075915",
+    "Q108491198",
+    "Q120491938",
+    "Q20752635",
+    "Q27981508",
+    "Q60734883",
+    "Q63117980"
+   ],
+   "pattern": "plain"
+  },
+  "Q8455": {
+   "name": "Pro Vercelli",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q18600395"
+   ]
+  },
+  "Q845772": {
+   "name": "Partizani Tirana",
+   "country": "ALB",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q16147481"
+   ]
+  },
+  "Q847587": {
+   "name": "Salernitana",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#7b1c2e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 4,
+   "valid_players": [
+    "Q108616460",
+    "Q21063639",
+    "Q4201935",
+    "Q58303861",
+    "Q86835512"
+   ],
+   "pattern": "plain"
+  },
+  "Q8476": {
+   "name": "Reggina",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4fa3",
+    "#ffffff"
+   ],
+   "difficulty_tier": 9,
+   "valid_players": [
+    "Q14831282"
+   ]
+  },
+  "Q856119": {
+   "name": "Leganés",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#5b2a86",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q48770"
+   ]
+  },
+  "Q8603": {
+   "name": "Sassuolo",
+   "country": "ITA",
+   "is_current_serie_a": true,
+   "colors": [
+    "#0f9d58",
+    "#111111"
+   ],
+   "difficulty_tier": 1,
+   "valid_players": [
+    "Q116194607",
+    "Q19773058",
+    "Q22237703",
+    "Q23899393",
+    "Q27981508",
+    "Q348407",
+    "Q55366763",
+    "Q55956044",
+    "Q58009580",
+    "Q59914562",
+    "Q61721648",
+    "Q6789694"
+   ],
+   "pattern": "stripes"
+  },
+  "Q8615": {
+   "name": "Spezia",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#111111"
+   ],
+   "difficulty_tier": 3,
+   "valid_players": [
+    "Q119237165",
+    "Q18600395",
+    "Q57242914",
+    "Q63244084",
+    "Q84247209"
+   ],
+   "pattern": "plain"
+  },
+  "Q8639": {
+   "name": "Verona",
+   "country": "ITA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#12326e",
+    "#f6d32d"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q16147481",
+    "Q20204829",
+    "Q27889974",
+    "Q28968068",
+    "Q63244084",
+    "Q63364037",
+    "Q6439494",
+    "Q65553869"
+   ],
+   "pattern": "plain"
+  },
+  "Q865735": {
+   "name": "Excelsior Mouscron",
+   "country": "BEL",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q18589243"
+   ]
+  },
+  "Q8682": {
+   "name": "Real Madrid",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#d4af37"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q109255453",
+    "Q123289726",
+    "Q483837",
+    "Q48770"
+   ],
+   "pattern": "plain"
+  },
+  "Q8701": {
+   "name": "Atlético Madrid",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#cb3524",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q22082590",
+    "Q48770",
+    "Q59914562"
+   ],
+   "pattern": "stripes"
+  },
+  "Q8749": {
+   "name": "Celta Vigo",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0f7a43",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q7599020"
+   ]
+  },
+  "Q8806": {
+   "name": "Getafe",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1d4f9e",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q47477260"
+   ],
+   "pattern": "plain"
+  },
+  "Q8812": {
+   "name": "Granada",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0f7a43",
+    "#ffffff"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q20994068",
+    "Q47477260"
+   ]
+  },
+  "Q8835": {
+   "name": "Maiorca",
+   "country": "ESP",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#000000"
+   ],
+   "difficulty_tier": 5,
+   "valid_players": [
+    "Q20994068"
+   ]
+  },
+  "Q959086": {
+   "name": "Lokomotiva Zagabria",
+   "country": "CRO",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q16147481"
+   ]
+  },
+  "Q9616": {
+   "name": "Chelsea",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c46a0",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q110616805",
+    "Q14625183",
+    "Q18616995",
+    "Q22279773",
+    "Q24068577",
+    "Q357984",
+    "Q42847487",
+    "Q48770",
+    "Q5241591"
+   ],
+   "pattern": "plain"
+  },
+  "Q9617": {
+   "name": "Arsenal",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ef0107",
+    "#ffffff"
+   ],
+   "difficulty_tier": 2,
+   "valid_players": [
+    "Q127914"
+   ],
+   "pattern": "sleeves"
+  },
+  "Q9653": {
+   "name": "Ipswich Town",
+   "country": "ENG",
+   "is_current_serie_a": false,
+   "colors": [
+    "#0000ff",
+    "#ffffff"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q55956044"
+   ]
+  },
+  "Q994811": {
+   "name": "Red Bull Salisburgo",
+   "country": "AUT",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ffffff",
+    "#d2122e"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q61899299"
+   ],
+   "pattern": "plain"
+  }
+ }
+}

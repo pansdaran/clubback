@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'self'">
+  <meta name="description" content="CLUBBACK: scala la Torre di 10 piani indovinando i calciatori della Serie A 2026/27 dai loro club.">
+  <meta name="theme-color" content="#0f7a43">
+  <title>CLUBBACK · La Torre del calcio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f7a43'/%3E%3Cpath d='M8 26h16v-5H8zm2-7h12v-5H10zm3-7h6V7h-6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button type="button" class="brand" id="btn-home">CLUB<span>BACK</span></button>
+    <p class="db-date" id="db-date">Caricamento rose…</p>
+    <button type="button" class="icon-btn" id="btn-mute" aria-pressed="false">🔊</button>
+  </header>
+
+  <main>
+    <p class="banner" id="banner" role="status" hidden></p>
+    <noscript><p class="banner">Per giocare serve JavaScript.</p></noscript>
+
+    <section id="screen-home" class="screen">
+      <h1>Scala la Torre</h1>
+      <p class="lead">10 piani, 10 club. A ogni piano indovina un calciatore della <strong>Serie A 2026/27</strong> che ha giocato in quella maglia. Il tempo corre, un errore e cadi.</p>
+
+      <div class="challenge-card" id="challenge-card" hidden>
+        <h2 id="challenge-title">Sei stato sfidato!</h2>
+        <p id="challenge-info"></p>
+        <p class="warn" id="challenge-warning" hidden></p>
+        <button type="button" class="btn btn-primary" data-start="challenge">Accetta la sfida</button>
+      </div>
+
+      <div class="modes">
+        <button type="button" class="btn btn-primary" data-start="standard" disabled>Gioca</button>
+        <button type="button" class="btn" data-start="daily" disabled>Torre del giorno</button>
+        <button type="button" class="btn btn-ghost" data-start="training" disabled>Allenamento <small>1 scudo, −150 pt</small></button>
+      </div>
+
+      <dl class="stats">
+        <div><dt>Partite rimaste oggi</dt><dd id="stat-left">–</dd></div>
+        <div><dt>Record</dt><dd id="stat-best">–</dd></div>
+        <div><dt>Giorni di fila</dt><dd id="stat-streak">–</dd></div>
+      </dl>
+
+      <details class="rules">
+        <summary>Come si gioca</summary>
+        <ul>
+          <li>Scrivi almeno 2 lettere e scegli il calciatore dai suggerimenti.</li>
+          <li>Lo stesso calciatore vale una sola volta per Torre.</li>
+          <li>Tempo: 8s al 1° piano, 12s al 2°, poi 3s in più a ogni piano.</li>
+          <li>Risposta sbagliata o tempo scaduto: partita finita (salvo lo scudo in Allenamento).</li>
+          <li>Punti: base del piano × rarità, più fino a 50 punti di velocità. Bonus 10/10 e zero esitazioni.</li>
+          <li>Massimo 5 Torri al giorno, in qualsiasi modalità.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section id="screen-game" class="screen game" hidden>
+      <ol class="tower" id="tower" aria-label="Piani della Torre"></ol>
+      <div class="floor-panel">
+        <div class="hud">
+          <span id="hud-mode"></span>
+          <span><span id="hud-shield" hidden>🛡️ </span><strong id="hud-score">0</strong> pt</span>
+        </div>
+        <div class="timer" id="timer">
+          <div class="timer-bar"><div id="timer-fill"></div></div>
+          <span class="timer-num" id="timer-num" role="timer">0</span>
+        </div>
+        <article class="club" id="club">
+          <p class="floor-label" id="floor-label"></p>
+          <div id="club-kit"></div>
+          <h2 id="club-name"></h2>
+          <p class="club-meta" id="club-meta"></p>
+        </article>
+        <form id="answer-form" autocomplete="off">
+          <label for="answer" class="sr-only">Nome del calciatore</label>
+          <input id="answer" type="text" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list"
+                 placeholder="Chi ha giocato qui?" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="send">
+          <ul id="suggestions" role="listbox" hidden></ul>
+        </form>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="screen-result" class="screen" hidden>
+      <h1 id="result-title"></h1>
+      <p class="lead" id="result-sub"></p>
+      <p class="big-score"><span id="result-score">0</span> <small>punti</small></p>
+      <dl class="breakdown" id="result-breakdown"></dl>
+
+      <div class="challenge-card" id="duel" hidden>
+        <h2 id="duel-title"></h2>
+        <table>
+          <thead><tr><th></th><th>Tu</th><th id="duel-name">Sfidante</th><th>Δ</th></tr></thead>
+          <tbody id="duel-body"></tbody>
+        </table>
+        <p class="hint">Il confronto usa i punti sfida: rarità uguale per tutti e niente bonus giorni di fila.</p>
+      </div>
+
+      <ol class="recap" id="result-recap"></ol>
+
+      <div class="share">
+        <pre id="share-text"></pre>
+        <button type="button" class="btn btn-primary" id="btn-share">Copia risultato</button>
+        <label for="nickname">Il tuo nickname (facoltativo)</label>
+        <input id="nickname" type="text" maxlength="20" autocomplete="nickname">
+        <button type="button" class="btn" id="btn-challenge">Sfida un amico</button>
+        <textarea id="copy-fallback" rows="4" readonly hidden aria-label="Testo da copiare"></textarea>
+        <p class="feedback" id="copy-feedback" role="status"></p>
+      </div>
+      <button type="button" class="btn btn-ghost" id="btn-again">Torna alla partenza</button>
+    </section>
+  </main>
+
+  <footer>
+    <p id="footer-date"></p>
+    <p>Solo club registrati nel database: niente nazionali né giovanili, salvo correzioni manuali.</p>
+    <p>Dati: Wikidata (CC0) e correzioni manuali. Maglie stilizzate: nessun logo o foto. Progetto non affiliato a club, leghe o federazioni.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
