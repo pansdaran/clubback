@@ -113,7 +113,18 @@
   ],
   "add_clubs": [],
   "add_players": [],
-  "transfers": [],
+  "transfers": [
+    {
+      "player": "Calixte Ligue",
+      "to": "Rijeka",
+      "note": "in prestito all'estero al 30/9/2026"
+    },
+    {
+      "player": "Jesper Karlsson",
+      "to": "Servette",
+      "note": "in prestito all'estero al 30/9/2026"
+    }
+  ],
   "add_career": [],
   "remove_career": [],
   "clubs": {

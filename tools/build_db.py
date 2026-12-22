@@ -5,7 +5,7 @@
     export CLUBBACK_CONTACT="https://github.com/UTENTE/clubback"
     python3 tools/build_db.py
 
-Rose (al 10 settembre 2026) e carriere vengono dalla Wikipedia in italiano (CC BY-SA 4.0),
+Rose (al 30 settembre 2026) e carriere vengono dalla Wikipedia in italiano (CC BY-SA 4.0),
 colori, paese e notorietà dei club da Wikidata (CC0). Solo API ufficiali, nessuno scraping.
 tools/overrides.json è applicato per ultimo. I casi dubbi finiscono in tools/dubbi.md.
 """
@@ -29,7 +29,7 @@ OVERRIDES = ROOT / "tools" / "overrides.json"
 OUTPUT = ROOT / "data" / "serie_a_26_27.json"
 ENDPOINT = "https://query.wikidata.org/sparql"
 
-SNAPSHOT = "2026-09-10"  # mercato estivo chiuso
+SNAPSHOT = "2026-09-30"  # mercato estivo chiuso, anche all'estero
 REPORT = ROOT / "tools" / "dubbi.md"
 MIN_CLUB_LINKS = 10  # scarta squadre quasi sconosciute, impossibili da indovinare
 MIN_SINGLE_LINKS = 20  # con un solo calciatore valido il club deve essere più noto
@@ -364,7 +364,7 @@ def check_careers(raw, doubts):
             doubts.setdefault("La carriera non riporta la squadra in cui è in rosa", []).append(name)
         elif career[-1][1] != player["club"]:
             years, _, label = career[-1]
-            doubts.setdefault("L'ultima tappa in carriera è un'altra squadra (trasferimento dopo il 10/9 "
+            doubts.setdefault("L'ultima tappa in carriera è un'altra squadra (trasferimento dopo il 30/9 "
                               "o rosa non aggiornata?)", []).append(f"{name}: {years} {label}")
 
 
@@ -422,7 +422,10 @@ def build(wiki, session, overrides):
 
     assign_tiers(clubs, popularity)
     apply_overrides(players, clubs, overrides, aliases)
-    return players, clubs, sources, doubts
+    # Chi è stato tolto dagli override non è più un caso da controllare.
+    gone = tuple(f"{p['entry'].name} ({p['club_name']})" for q, p in raw.items() if q not in players)
+    doubts = {title: [r for r in rows if not (gone and r.startswith(gone))] for title, rows in doubts.items()}
+    return players, clubs, sources, {title: rows for title, rows in doubts.items() if rows}
 
 
 def finalize(players, clubs, sources):

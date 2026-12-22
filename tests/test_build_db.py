@@ -94,7 +94,7 @@ class BuildTest(unittest.TestCase):
         self.assertIn("Q501", db["clubs"])
         self.assertNotIn("Q502", db["clubs"], "tappa successiva allo SNAPSHOT")
         self.assertEqual(db["clubs"][f"Q{100 + INTER}"]["name"], "Inter")
-        self.assertEqual(db["meta"]["updated_at"], "2026-09-10")
+        self.assertEqual(db["meta"]["updated_at"], "2026-09-30")
         self.assertEqual(len(db["meta"]["pages"]), 20)
         self.assertIn("Senza Voce (Inter)", "\n".join(sum(doubts.values(), [])))
         self.assertTrue(build_db.problems(db), "un database minuscolo non deve passare i controlli")

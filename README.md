@@ -17,10 +17,10 @@ python3 -m http.server 8000
 
 ## Dati
 
-`data/serie_a_26_27.json` contiene le **prime squadre di Serie A al 10 settembre 2026**:
+`data/serie_a_26_27.json` contiene le **prime squadre di Serie A al 30 settembre 2026**:
 
 - **rose**: le 20 voci di stagione della Wikipedia in italiano, nella versione di quel giorno, senza chi aveva già lasciato il club;
-- **carriere**: il campo "Squadre" delle schede dei calciatori (giovanili e seconde squadre escluse), senza le tappe successive al 10 settembre;
+- **carriere**: il campo "Squadre" delle schede dei calciatori (giovanili e seconde squadre escluse), senza le tappe successive al 30 settembre;
 - **colori, paese e notorietà dei club**: Wikidata (CC0), con ritocchi in `tools/overrides.json`.
 
 Alcuni giovani non hanno una voce: di loro si conosce solo la squadra attuale. L'elenco, con gli altri

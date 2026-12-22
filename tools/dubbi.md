@@ -1,8 +1,8 @@
-# Casi da controllare (rose al 2026-09-10)
+# Casi da controllare (rose al 2026-09-30)
 
 Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 
-## Senza voce su Wikipedia (nota solo la squadra attuale) (57)
+## Senza voce su Wikipedia (nota solo la squadra attuale) (60)
 
 - Abdou Konaté (Parma)
 - Adrian Lahdo (Como)
@@ -10,9 +10,11 @@ Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 - Alessandro Mazzocchi (Parma)
 - Alessio Furlanetto (Lazio)
 - Alessio Pozzi (Venezia)
+- Alexandru Borbei (Lecce)
 - Alfonso De Luca (Napoli)
 - Aljaž Strajnar (Monza)
 - Andrea Luongo (Torino)
+- Augusto Owusu (Juventus)
 - Brando Mazzeo (Fiorentina)
 - Bruno Galassi (Lazio)
 - Christian Comotto (Milan)
@@ -25,6 +27,7 @@ Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 - Diego Mascardi (Torino)
 - Divine Onyemachi (Lecce)
 - Dominik Drobnić (Parma)
+- Elijah Scott (Lecce)
 - Federico Croci (Fiorentina)
 - Federico Serra (Lazio)
 - Filipe Bordon (Lazio)
@@ -36,6 +39,7 @@ Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 - Hjalte Lærke (Lecce)
 - Ivan Sulev (Cagliari)
 - Joi Nuredini (Genoa)
+- Justin Oboavwoduo (Juventus)
 - Lamine Fanne (Venezia)
 - Lapo Siviero (Torino)
 - Lorenzo Berardi (Venezia)
@@ -54,7 +58,6 @@ Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 - Riccardo Cassano (Como)
 - Saad El Haddad (Venezia)
 - Sebastiano Di Paolo (Cagliari)
-- Seydou Fini (Frosinone)
 - Simone Panada (Venezia)
 - Thomas Pompei (Atalanta)
 - Ukko Happonen (Bologna)
@@ -93,10 +96,3 @@ Generato da `tools/build_db.py`. Si correggono con `tools/overrides.json`.
 - Yanis Massolin (Cagliari): Francs Borains
 - Zeki Çelik (Juventus): Bursa Niluferspor
 - Zé Pedro (Cagliari): Fafe, Torcatense
-
-## L'ultima tappa in carriera è un'altra squadra (trasferimento dopo il 10/9 o rosa non aggiornata?) (4)
-
-- Anass Salah-Eddine (Roma): 2025-2026 PSV
-- Calixte Ligue (Venezia): 2026- Rijeka
-- Christ-Owen Kouassi (Lecce): 2026- Grenoble
-- Jesper Karlsson (Bologna): 2026- Servette

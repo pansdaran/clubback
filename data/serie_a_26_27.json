@@ -1,92 +1,92 @@
 {
  "meta": {
   "season": "2026/2027",
-  "updated_at": "2026-09-10",
+  "updated_at": "2026-09-30",
   "source": "wikipedia",
   "license": "CC BY-SA 4.0",
   "attribution": "Rose e carriere: Wikipedia in italiano; club: Wikidata",
   "total_players": 579,
-  "total_clubs": 515,
+  "total_clubs": 513,
   "pages": [
    {
     "title": "Atalanta Bergamasca Calcio 2026-2027",
-    "revid": 152335556
+    "revid": 152620949
    },
    {
     "title": "Bologna Football Club 1909 2026-2027",
-    "revid": 152365955
+    "revid": 152685951
    },
    {
     "title": "Cagliari Calcio 2026-2027",
-    "revid": 152371790
+    "revid": 152621108
    },
    {
     "title": "Como 1907 2026-2027",
-    "revid": 152414904
+    "revid": 152621152
    },
    {
     "title": "ACF Fiorentina 2026-2027",
-    "revid": 152375036
+    "revid": 152621693
    },
    {
     "title": "Frosinone Calcio 2026-2027",
-    "revid": 152382667
+    "revid": 152621335
    },
    {
     "title": "Genoa Cricket and Football Club 2026-2027",
-    "revid": 152331633
+    "revid": 152660964
    },
    {
     "title": "Football Club Internazionale Milano 2026-2027",
-    "revid": 152401083
+    "revid": 152621681
    },
    {
     "title": "Juventus Football Club 2026-2027",
-    "revid": 152416472
+    "revid": 152658247
    },
    {
     "title": "Società Sportiva Lazio 2026-2027",
-    "revid": 152395694
+    "revid": 152663993
    },
    {
     "title": "Unione Sportiva Lecce 2026-2027",
-    "revid": 152369659
+    "revid": 152621604
    },
    {
     "title": "Associazione Calcio Milan 2026-2027",
-    "revid": 152372472
+    "revid": 152624267
    },
    {
     "title": "Associazione Calcio Monza 2026-2027",
-    "revid": 152355836
+    "revid": 152649241
    },
    {
     "title": "Società Sportiva Calcio Napoli 2026-2027",
-    "revid": 152410804
+    "revid": 152621085
    },
    {
     "title": "Parma Calcio 1913 2026-2027",
-    "revid": 152353146
+    "revid": 152680631
    },
    {
     "title": "Associazione Sportiva Roma 2026-2027",
-    "revid": 152415712
+    "revid": 152622039
    },
    {
     "title": "Unione Sportiva Sassuolo Calcio 2026-2027",
-    "revid": 152370326
+    "revid": 152649225
    },
    {
     "title": "Torino Football Club 2026-2027",
-    "revid": 152394496
+    "revid": 152621682
    },
    {
     "title": "Udinese Calcio 2026-2027",
-    "revid": 152394936
+    "revid": 152626375
    },
    {
     "title": "Venezia Football Club 2026-2027",
-    "revid": 152352386
+    "revid": 152603220
    }
   ]
  },
@@ -132,12 +132,6 @@
    "search_key": "fedde leysen",
    "current_club_id": "Q8603",
    "nationality": "BEL"
-  },
-  "Q103232786": {
-   "name": "Warren Bondo",
-   "search_key": "warren bondo",
-   "current_club_id": "Q1543",
-   "nationality": "FRA"
   },
   "Q104602629": {
    "name": "Kian Fitz-Jim",
@@ -409,6 +403,12 @@
    "current_club_id": "Q2739",
    "nationality": "GRE"
   },
+  "Q109659684": {
+   "name": "Laurs Skjellerup",
+   "search_key": "laurs skjellerup",
+   "current_club_id": "Q8603",
+   "nationality": "DEN"
+  },
   "Q109924046": {
    "name": "Cristian Volpato",
    "search_key": "cristian volpato",
@@ -552,12 +552,6 @@
    "search_key": "maximo perrone",
    "current_club_id": "Q1120838",
    "nationality": "ARG"
-  },
-  "Q112658054": {
-   "name": "Devis Vásquez",
-   "search_key": "devis vasquez",
-   "current_club_id": "Q2739",
-   "nationality": "COL"
   },
   "Q113170833": {
    "name": "Bartosz Mrozek",
@@ -733,12 +727,6 @@
    "current_club_id": "Q2052",
    "nationality": "FRA"
   },
-  "Q117243070": {
-   "name": "Calixte Ligue",
-   "search_key": "calixte ligue",
-   "current_club_id": "Q501245",
-   "nationality": "SUI"
-  },
   "Q117263625": {
    "name": "Francesco Camarda",
    "search_key": "francesco camarda",
@@ -899,6 +887,12 @@
    "name": "Pietro Comuzzo",
    "search_key": "pietro comuzzo",
    "current_club_id": "Q2768",
+   "nationality": "ITA"
+  },
+  "Q123176679": {
+   "name": "Seydou Fini",
+   "search_key": "seydou fini",
+   "current_club_id": "Q845043",
    "nationality": "ITA"
   },
   "Q123289726": {
@@ -1151,13 +1145,7 @@
    "name": "Alessandro Romano",
    "search_key": "alessandro romano",
    "current_club_id": "Q1900",
-   "nationality": "SUI"
-  },
-  "Q134487191": {
-   "name": "Christ-Owen Kouassi",
-   "search_key": "christ owen kouassi",
-   "current_club_id": "Q13391",
-   "nationality": "CIV"
+   "nationality": "ITA"
   },
   "Q135336407": {
    "name": "Antonio Vergara",
@@ -1543,12 +1531,6 @@
    "current_club_id": "Q1543",
    "nationality": "FRA"
   },
-  "Q1914940": {
-   "name": "Patric",
-   "search_key": "patric patricio gabarron",
-   "current_club_id": "Q2609",
-   "nationality": "ESP"
-  },
   "Q19599124": {
    "name": "Benjamin Pavard",
    "search_key": "benjamin pavard",
@@ -1813,12 +1795,6 @@
    "current_club_id": "Q289482",
    "nationality": "POR"
   },
-  "Q24701050": {
-   "name": "Jesper Karlsson",
-   "search_key": "jesper karlsson",
-   "current_club_id": "Q1893",
-   "nationality": "SWE"
-  },
   "Q25409292": {
    "name": "Eljif Elmas",
    "search_key": "eljif elmas",
@@ -2058,6 +2034,12 @@
    "search_key": "marco bleve",
    "current_club_id": "Q13391",
    "nationality": "ITA"
+  },
+  "Q31981": {
+   "name": "David Alaba",
+   "search_key": "david alaba",
+   "current_club_id": "Q2798",
+   "nationality": "AUT"
   },
   "Q34089943": {
    "name": "Jean Butez",
@@ -2707,6 +2689,12 @@
    "current_club_id": "Q8603",
    "nationality": "ITA"
   },
+  "Q62657": {
+   "name": "Neto",
+   "search_key": "neto murara",
+   "current_club_id": "Q1422",
+   "nationality": "BRA"
+  },
   "Q63111660": {
    "name": "Santiago Pierotti",
    "search_key": "santiago pierotti",
@@ -2820,12 +2808,6 @@
    "search_key": "tomas bobcek",
    "current_club_id": "Q845043",
    "nationality": "SVK"
-  },
-  "Q65131685": {
-   "name": "Anass Salah-Eddine",
-   "search_key": "anass salah eddine",
-   "current_club_id": "Q2739",
-   "nationality": "MAR"
   },
   "Q6526099": {
    "name": "Leonardo Spinazzola",
@@ -3259,6 +3241,12 @@
    "current_club_id": "Q501245",
    "nationality": "ITA"
   },
+  "X-alexandru-borbei": {
+   "name": "Alexandru Borbei",
+   "search_key": "alexandru borbei",
+   "current_club_id": "Q13391",
+   "nationality": "ROM"
+  },
   "X-alfonso-de-luca": {
    "name": "Alfonso De Luca",
    "search_key": "alfonso de luca",
@@ -3277,6 +3265,12 @@
    "current_club_id": "Q2768",
    "nationality": "ITA"
   },
+  "X-augusto-owusu": {
+   "name": "Augusto Owusu",
+   "search_key": "augusto owusu",
+   "current_club_id": "Q1422",
+   "nationality": "ITA"
+  },
   "X-brando-mazzeo": {
    "name": "Brando Mazzeo",
    "search_key": "brando mazzeo",
@@ -3287,7 +3281,7 @@
    "name": "Bruno Galassi",
    "search_key": "bruno galassi",
    "current_club_id": "Q2609",
-   "nationality": "ESP"
+   "nationality": "ARG"
   },
   "X-christian-comotto": {
    "name": "Christian Comotto",
@@ -3348,6 +3342,12 @@
    "search_key": "dominik drobnic",
    "current_club_id": "Q2693",
    "nationality": "SVN"
+  },
+  "X-elijah-scott": {
+   "name": "Elijah Scott",
+   "search_key": "elijah scott",
+   "current_club_id": "Q13391",
+   "nationality": "GER"
   },
   "X-federico-croci": {
    "name": "Federico Croci",
@@ -3414,6 +3414,12 @@
    "search_key": "joi nuredini",
    "current_club_id": "Q2074",
    "nationality": "ALB"
+  },
+  "X-justin-oboavwoduo": {
+   "name": "Justin Oboavwoduo",
+   "search_key": "justin oboavwoduo",
+   "current_club_id": "Q1422",
+   "nationality": "ENG"
   },
   "X-lamine-fanne": {
    "name": "Lamine Fanne",
@@ -3521,12 +3527,6 @@
    "name": "Sebastiano Di Paolo",
    "search_key": "sebastiano di paolo",
    "current_club_id": "Q1900",
-   "nationality": "ITA"
-  },
-  "X-seydou-fini": {
-   "name": "Seydou Fini",
-   "search_key": "seydou fini",
-   "current_club_id": "Q845043",
    "nationality": "ITA"
   },
   "X-simone-panada": {
@@ -3741,6 +3741,7 @@
     "Q24052364",
     "Q28377792",
     "Q59306442",
+    "Q62657",
     "Q99304192"
    ]
   },
@@ -4186,7 +4187,6 @@
     "Q29441778",
     "Q56257819",
     "Q63364037",
-    "Q65131685",
     "Q666506"
    ],
    "pattern": "stripes"
@@ -4539,12 +4539,10 @@
     "Q124633002",
     "Q129167404",
     "Q130453642",
-    "Q134487191",
     "Q20949218",
     "Q20949250",
     "Q21622362",
     "Q22004248",
-    "Q24701050",
     "Q28099191",
     "Q29081863",
     "Q29427316",
@@ -4564,8 +4562,10 @@
     "Q98930014",
     "Q99646038",
     "Q99674396",
+    "X-alexandru-borbei",
     "X-christian-lupo",
     "X-divine-onyemachi",
+    "X-elijah-scott",
     "X-hjalte-laerke",
     "X-marlon-ubani",
     "X-niko-kovac",
@@ -4793,19 +4793,6 @@
     "Q59914667"
    ]
   },
-  "Q1394197": {
-   "name": "Falkenberg",
-   "country": "SWE",
-   "is_current_serie_a": false,
-   "colors": [
-    "#1c9ad6",
-    "#ffffff"
-   ],
-   "difficulty_tier": 9,
-   "valid_players": [
-    "Q24701050"
-   ]
-  },
   "Q141971": {
    "name": "Union Berlino",
    "country": "GER",
@@ -4894,6 +4881,7 @@
     "Q58465451",
     "Q59655998",
     "Q60676442",
+    "Q62657",
     "Q6526099",
     "Q66843837",
     "Q69656941",
@@ -4901,7 +4889,9 @@
     "Q84158344",
     "Q86835512",
     "Q98815671",
-    "Q99617367"
+    "Q99617367",
+    "X-augusto-owusu",
+    "X-justin-oboavwoduo"
    ],
    "pattern": "stripes"
   },
@@ -5057,13 +5047,11 @@
    ],
    "difficulty_tier": 1,
    "valid_players": [
-    "Q103232786",
     "Q108200391",
     "Q109255453",
     "Q110137666",
     "Q110616805",
     "Q111145131",
-    "Q112658054",
     "Q115806025",
     "Q117263625",
     "Q119377811",
@@ -5185,7 +5173,8 @@
    ],
    "difficulty_tier": 2,
    "valid_players": [
-    "Q19599124"
+    "Q19599124",
+    "Q31981"
    ]
   },
   "Q15799": {
@@ -5440,7 +5429,6 @@
    "valid_players": [
     "Q106691309",
     "Q110486415",
-    "Q112658054",
     "Q84522640"
    ]
   },
@@ -5692,7 +5680,7 @@
     "#c8102e",
     "#111111"
    ],
-   "difficulty_tier": 3,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q110114075",
     "Q116972162",
@@ -5724,7 +5712,7 @@
     "#ffffff",
     "#000080"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q110062672"
    ]
@@ -5896,7 +5884,6 @@
    ],
    "difficulty_tier": 4,
    "valid_players": [
-    "Q24701050",
     "Q47467341"
    ]
   },
@@ -6136,7 +6123,6 @@
     "Q15220993",
     "Q20066885",
     "Q21573188",
-    "Q24701050",
     "Q26251603",
     "Q27881421",
     "Q27914817",
@@ -6272,6 +6258,7 @@
    ],
    "difficulty_tier": 4,
    "valid_players": [
+    "Q123176679",
     "Q17517223",
     "Q18589243"
    ],
@@ -6310,7 +6297,6 @@
     "Q113557117",
     "Q14964792",
     "Q21171299",
-    "Q24701050",
     "Q26251603",
     "Q39498277",
     "Q40854589",
@@ -6612,9 +6598,8 @@
     "#0000ff",
     "#ffffff"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 6,
    "valid_players": [
-    "Q112658054",
     "Q98959093"
    ]
   },
@@ -6718,19 +6703,6 @@
    ],
    "pattern": "plain"
   },
-  "Q19523": {
-   "name": "Nancy",
-   "country": "FRA",
-   "is_current_serie_a": false,
-   "colors": [
-    "#ffffff",
-    "#111111"
-   ],
-   "difficulty_tier": 7,
-   "valid_players": [
-    "Q103232786"
-   ]
-  },
   "Q19568": {
    "name": "Bournemouth",
    "country": "ENG",
@@ -6739,12 +6711,13 @@
     "#ff0000",
     "#000000"
    ],
-   "difficulty_tier": 3,
+   "difficulty_tier": 2,
    "valid_players": [
     "Q115806025",
     "Q35851317",
     "Q43559571",
-    "Q47088449"
+    "Q47088449",
+    "Q62657"
    ]
   },
   "Q19580": {
@@ -6812,8 +6785,7 @@
    ],
    "difficulty_tier": 4,
    "valid_players": [
-    "Q29441778",
-    "Q65131685"
+    "Q29441778"
    ]
   },
   "Q19607": {
@@ -6905,8 +6877,9 @@
     "#a81c2c",
     "#ffffff"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 5,
    "valid_players": [
+    "Q109659684",
     "Q66843837"
    ]
   },
@@ -7033,6 +7006,7 @@
     "Q58303861",
     "Q59914389",
     "Q60676442",
+    "Q62657",
     "Q63117980",
     "Q63244084",
     "Q64031831",
@@ -7098,7 +7072,6 @@
    "difficulty_tier": 4,
    "valid_players": [
     "Q100792975",
-    "Q117243070",
     "Q58215762",
     "Q666506"
    ]
@@ -7137,6 +7110,7 @@
     "Q110493351",
     "Q114390965",
     "Q116913651",
+    "Q123176679",
     "Q125925137",
     "Q128895710",
     "Q12984",
@@ -7261,9 +7235,8 @@
     "#0000ff",
     "#ffffff"
    ],
-   "difficulty_tier": 7,
+   "difficulty_tier": 8,
    "valid_players": [
-    "Q134487191",
     "Q137999711"
    ]
   },
@@ -7376,19 +7349,6 @@
     "Q51389133",
     "Q64031831",
     "Q64167417"
-   ]
-  },
-  "Q211753": {
-   "name": "Elfsborg",
-   "country": "SWE",
-   "is_current_serie_a": false,
-   "colors": [
-    "#f47b20",
-    "#ffffff"
-   ],
-   "difficulty_tier": 7,
-   "valid_players": [
-    "Q24701050"
    ]
   },
   "Q2118510": {
@@ -7578,19 +7538,6 @@
    ],
    "pattern": "stripes"
   },
-  "Q219235": {
-   "name": "Servette",
-   "country": "SUI",
-   "is_current_serie_a": false,
-   "colors": [
-    "#b30033",
-    "#ffffff"
-   ],
-   "difficulty_tier": 7,
-   "valid_players": [
-    "Q24701050"
-   ]
-  },
   "Q219264": {
    "name": "Buducnost",
    "country": "MNE",
@@ -7652,7 +7599,7 @@
     "#ffffff",
     "#800000"
    ],
-   "difficulty_tier": 4,
+   "difficulty_tier": 3,
    "valid_players": [
     "Q104877690",
     "Q117208045",
@@ -7780,6 +7727,7 @@
    "valid_players": [
     "Q20752635",
     "Q30330390",
+    "Q31981",
     "Q982975"
    ],
    "pattern": "plain"
@@ -7808,7 +7756,7 @@
     "#1c9ad6",
     "#ffffff"
    ],
-   "difficulty_tier": 8,
+   "difficulty_tier": 7,
    "valid_players": [
     "Q30474499"
    ]
@@ -7850,7 +7798,6 @@
    ],
    "difficulty_tier": 4,
    "valid_players": [
-    "Q24701050",
     "Q42393756",
     "Q55357101"
    ]
@@ -7974,7 +7921,6 @@
     "Q15951287",
     "Q16234793",
     "Q18600395",
-    "Q1914940",
     "Q19871936",
     "Q21063639",
     "Q21171299",
@@ -8269,7 +8215,6 @@
     "Q109605287",
     "Q109924046",
     "Q110882542",
-    "Q112658054",
     "Q118188838",
     "Q119292800",
     "Q122114003",
@@ -8302,7 +8247,6 @@
     "Q63966349",
     "Q64029237",
     "Q64031898",
-    "Q65131685",
     "Q6526099",
     "Q8080968",
     "X-giorgio-de-marzi"
@@ -8456,6 +8400,7 @@
     "Q28465214",
     "Q28974273",
     "Q30103130",
+    "Q31981",
     "Q36641637",
     "Q42907495",
     "Q51339710",
@@ -8507,7 +8452,6 @@
    ],
    "difficulty_tier": 1,
    "valid_players": [
-    "Q103232786",
     "Q108816588",
     "Q110493351",
     "Q111345962",
@@ -8903,7 +8847,6 @@
    "valid_players": [
     "Q111344591",
     "Q114007856",
-    "Q117243070",
     "Q121755935",
     "Q56539556"
    ]
@@ -8961,7 +8904,7 @@
     "#ff0000",
     "#ffffff"
    ],
-   "difficulty_tier": 8,
+   "difficulty_tier": 7,
    "valid_players": [
     "Q15220993"
    ]
@@ -9189,9 +9132,10 @@
     "#d5001c",
     "#ffffff"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 5,
    "valid_players": [
     "Q104602629",
+    "Q123176679",
     "Q23817858"
    ]
   },
@@ -9403,7 +9347,6 @@
    ],
    "difficulty_tier": 6,
    "valid_players": [
-    "Q117243070",
     "Q119292800",
     "Q129167404"
    ]
@@ -9712,7 +9655,6 @@
     "Q108669013",
     "Q111345962",
     "Q113367951",
-    "Q117243070",
     "Q117730926",
     "Q120389429",
     "Q121271905",
@@ -9834,6 +9776,19 @@
     "Q56809124"
    ],
    "pattern": "plain"
+  },
+  "Q506832": {
+   "name": "Atletico Paranaense",
+   "country": "BRA",
+   "is_current_serie_a": false,
+   "colors": [
+    "#ff0000",
+    "#000000"
+   ],
+   "difficulty_tier": 6,
+   "valid_players": [
+    "Q62657"
+   ]
   },
   "Q509170": {
    "name": "Waasland-Beveren",
@@ -9974,19 +9929,6 @@
     "Q124021747"
    ]
   },
-  "Q605044": {
-   "name": "Club Guarani",
-   "country": "PRY",
-   "is_current_serie_a": false,
-   "colors": [
-    "#0f7a43",
-    "#ffffff"
-   ],
-   "difficulty_tier": 9,
-   "valid_players": [
-    "Q112658054"
-   ]
-  },
   "Q60701": {
    "name": "Laci",
    "country": "ALB",
@@ -10083,7 +10025,7 @@
     "#f47b20",
     "#ffffff"
    ],
-   "difficulty_tier": 9,
+   "difficulty_tier": 8,
    "valid_players": [
     "Q111128401",
     "Q137999711"
@@ -10331,10 +10273,9 @@
     "#111111",
     "#ffffff"
    ],
-   "difficulty_tier": 2,
+   "difficulty_tier": 3,
    "valid_players": [
     "Q108691113",
-    "Q112658054",
     "Q17517223",
     "Q20204829",
     "Q22237703",
@@ -10459,7 +10400,6 @@
     "Q108312337",
     "Q110624351",
     "Q111345962",
-    "Q112658054",
     "Q113414679",
     "Q130545770",
     "Q14831282",
@@ -10673,8 +10613,8 @@
     "Q128214524",
     "Q16648816",
     "Q18044401",
-    "Q1914940",
-    "Q38198371"
+    "Q38198371",
+    "Q62657"
    ],
    "pattern": "stripes"
   },
@@ -10728,6 +10668,19 @@
    "difficulty_tier": 8,
    "valid_players": [
     "Q98592909"
+   ]
+  },
+  "Q729560": {
+   "name": "Randers",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#1c9ad6",
+    "#ffffff"
+   ],
+   "difficulty_tier": 8,
+   "valid_players": [
+    "Q109659684"
    ]
   },
   "Q732002": {
@@ -10993,7 +10946,6 @@
    "difficulty_tier": 2,
    "valid_players": [
     "Q102156391",
-    "Q103232786",
     "Q105268643",
     "Q110137666",
     "Q16239746",
@@ -11019,9 +10971,8 @@
     "#5b2a86",
     "#ffffff"
    ],
-   "difficulty_tier": 8,
+   "difficulty_tier": 9,
    "valid_players": [
-    "Q134487191",
     "Q42907495"
    ]
   },
@@ -11128,6 +11079,7 @@
    "difficulty_tier": 4,
    "valid_players": [
     "Q23893097",
+    "Q62657",
     "Q85782624"
    ]
   },
@@ -11177,7 +11129,6 @@
     "Q51796228",
     "Q57457130",
     "Q63966349",
-    "Q65131685",
     "Q98592909",
     "Q99617367"
    ],
@@ -11242,6 +11193,19 @@
     "Q18600395",
     "Q2742115",
     "Q44188079"
+   ]
+  },
+  "Q841152": {
+   "name": "Hobro",
+   "country": "DEN",
+   "is_current_serie_a": false,
+   "colors": [
+    "#d5001c",
+    "#ffffff"
+   ],
+   "difficulty_tier": 10,
+   "valid_players": [
+    "Q109659684"
    ]
   },
   "Q841378": {
@@ -11311,6 +11275,7 @@
     "Q120491938",
     "Q121509768",
     "Q121778208",
+    "Q123176679",
     "Q124151324",
     "Q124344630",
     "Q131357489",
@@ -11335,8 +11300,7 @@
     "Q69408385",
     "Q87758056",
     "Q98046171",
-    "Q982975",
-    "X-seydou-fini"
+    "Q982975"
    ],
    "pattern": "plain"
   },
@@ -11432,7 +11396,6 @@
    ],
    "difficulty_tier": 3,
    "valid_players": [
-    "Q103232786",
     "Q113997600",
     "Q14831282",
     "Q20740730",
@@ -11520,6 +11483,7 @@
     "Q102179091",
     "Q107362893",
     "Q108669013",
+    "Q109659684",
     "Q109924046",
     "Q110062672",
     "Q111009946",
@@ -11578,6 +11542,7 @@
    "difficulty_tier": 2,
    "valid_players": [
     "Q108297713",
+    "Q109659684",
     "Q110832821",
     "Q110984652",
     "Q119237165",
@@ -11704,6 +11669,7 @@
     "Q121817143",
     "Q123289726",
     "Q133818258",
+    "Q31981",
     "Q483837"
    ],
    "pattern": "plain"
@@ -11935,7 +11901,7 @@
     "#ffff00",
     "#00ff00"
    ],
-   "difficulty_tier": 10,
+   "difficulty_tier": 9,
    "valid_players": [
     "Q113170833"
    ]
@@ -12047,7 +12013,8 @@
     "Q111145131",
     "Q127914",
     "Q196219",
-    "Q60676459"
+    "Q60676459",
+    "Q62657"
    ],
    "pattern": "sleeves"
   },
