@@ -30,7 +30,7 @@ test('il database rispetta lo schema', () => {
   assert.equal(Object.values(db.clubs).filter((c) => c.is_current_serie_a).length, 20);
 });
 
-test('timer dei piani', () => assert.deepEqual(TIMERS, [15, 15, 18, 18, 21, 24, 27, 30, 33, 36]));
+test('timer dei piani', () => assert.deepEqual(TIMERS, [15, 18, 21, 21, 24, 27, 30, 33, 36, 39]));
 
 test('ricerca senza accenti, maiuscole e trattini', () => {
   assert.equal(normalize('Vanja Milinković-Savić'), 'vanja milinkovic savic');

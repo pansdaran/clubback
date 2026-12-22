@@ -1,9 +1,9 @@
 // Regole di gioco: tutti i numeri modificabili stanno qui.
-export const RULES_VERSION = '2';
+export const RULES_VERSION = '3';
 export const DATA_URL = './data/serie_a_26_27.json';
 
 export const FLOORS = 10;
-export const TIMERS = [15, 15, 18, 18, 21, 24, 27, 30, 33, 36];
+export const TIMERS = [15, 18, 21, 21, 24, 27, 30, 33, 36, 39];
 export const FLOOR_BASE = [100, 120, 140, 160, 190, 220, 260, 300, 350, 420];
 export const TIER_BANDS = [[1, 1], [2, 2], [3, 3], [4, 4], [5, 5], [6, 6], [7, 7], [8, 8], [9, 9], [10, 10]];
 

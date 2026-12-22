@@ -8,7 +8,8 @@
     "add_clubs: [{id, name, country, colors, difficulty_tier}], add_players: [{id, name, current_club, nationality}].",
     "Le righe in _esempi NON vengono applicate: copiarle nelle liste vere per usarle.",
     "Le voci con chiave QID in clubs danno nomi italiani e colori curati ai club più noti.",
-    "floors: i club che possono uscire a ogni piano della Torre (1-10). Chi non è elencato resta nel database ma non esce (tier 0)."
+    "floors: i club che possono uscire a ogni piano della Torre (1-10). Chi non è elencato resta nel database ma non esce (tier 0).",
+    "floors 2: chi ha giocato in Serie A dal 2020/21 e oggi non c'è (da aggiornare a ogni stagione)."
   ],
   "_esempi": {
     "transfers": [
@@ -1237,9 +1238,7 @@
       "Roma",
       "Atalanta",
       "Lazio",
-      "Fiorentina"
-    ],
-    "2": [
+      "Fiorentina",
       "Torino",
       "Bologna",
       "Como",
@@ -1248,6 +1247,17 @@
       "Udinese",
       "Parma",
       "Sassuolo"
+    ],
+    "2": [
+      "Sampdoria",
+      "Verona",
+      "Empoli",
+      "Spezia",
+      "Salernitana",
+      "Cremonese",
+      "Pisa",
+      "Crotone",
+      "Benevento"
     ],
     "3": [
       "Real Madrid",
@@ -1266,9 +1276,6 @@
       "Ajax",
       "Marsiglia",
       "Lille",
-      "Sampdoria",
-      "Verona",
-      "Empoli",
       "Lecce",
       "Monza"
     ],
@@ -1282,10 +1289,7 @@
       "Bayer Leverkusen",
       "Everton",
       "Red Bull Salisburgo",
-      "Eintracht Francoforte",
-      "Salernitana",
-      "Spezia",
-      "Cremonese"
+      "Eintracht Francoforte"
     ],
     "6": [
       "PSV",
@@ -1313,7 +1317,6 @@
       "Bournemouth",
       "Fulham",
       "Bari",
-      "Pisa",
       "Perugia",
       "Pescara"
     ],
@@ -1325,7 +1328,6 @@
       "Newcastle",
       "Liverpool",
       "Nizza",
-      "Crotone",
       "Reggina",
       "Hajduk Spalato",
       "Stella Rossa",
