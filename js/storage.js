@@ -32,7 +32,7 @@ const previousDay = (day) => {
 };
 
 const playedOn = (day) => {
-  const a = read('attempts', null);
+  const a = read('towers', null);
   return a?.day === day ? a.count : 0;
 };
 
@@ -42,7 +42,7 @@ export function gamesLeft(day = dayKey(), max = MAX_GAMES_PER_DAY) {
 
 export function consumeGame(day = dayKey(), max = MAX_GAMES_PER_DAY) {
   if (!gamesLeft(day, max)) return false;
-  write('attempts', { day, count: playedOn(day) + 1 });
+  write('towers', { day, count: playedOn(day) + 1 });
   return true;
 }
 

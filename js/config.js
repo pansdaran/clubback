@@ -14,14 +14,13 @@ export const HESITATION_THRESHOLD = 0.2;
 export const STREAK_STEP = 0.05;
 export const STREAK_CAP = 0.35;
 export const SHIELD_PENALTY = 150;
-// Limite di Torri al giorno. null = nessun limite (disattivato per ora; rimettere 5 per riattivarlo).
-export const MAX_GAMES_PER_DAY = null;
+// Torre del giorno (e sfide) giocabili in un giorno. L'Allenamento è senza limiti. null = nessun limite.
+export const MAX_GAMES_PER_DAY = 1;
 
 // Sotto questo numero di risposte registrate per un club si usa il moltiplicatore "a freddo".
 export const MIN_LOCAL_SAMPLES = 8;
 
 export const MODES = {
-  standard: { label: 'Standard', shields: 0 },
   daily: { label: 'Torre del giorno', shields: 0 },
   training: { label: 'Allenamento', shields: 1 },
   challenge: { label: 'Sfida', shields: 0 },

@@ -43,11 +43,11 @@ function refreshHome() {
   $('stat-left').textContent = `${left}/${limit}`;
   $('stat-left').parentElement.hidden = limit === null;
   $('rule-limit').hidden = limit === null;
-  $('rule-limit').textContent = `Massimo ${limit} Torri al giorno, in qualsiasi modalità.`;
+  $('rule-limit').textContent = 'Una sola Torre del giorno. L’Allenamento è senza limiti.';
   $('stat-best').textContent = store.getBest();
   $('stat-streak').textContent = store.currentStreak();
-  for (const b of document.querySelectorAll('[data-start]')) b.disabled = !db || !left;
-  if (db && !left) banner(`Hai usato le ${limit} Torri di oggi. Si riparte a mezzanotte!`);
+  for (const b of document.querySelectorAll('[data-start]')) b.disabled = !db || (!left && b.dataset.start !== 'training');
+  if (db && !left) banner('Hai già giocato la Torre di oggi. Si riparte a mezzanotte: intanto puoi allenarti!');
 }
 
 function goHome() {
@@ -78,7 +78,7 @@ function startGame(mode) {
     return;
   }
   const day = store.dayKey();
-  if (!store.consumeGame(day)) { refreshHome(); return; }
+  if (mode !== 'training' && !store.consumeGame(day)) { refreshHome(); return; }
   banner('');
   game = {
     mode, day, clubIds, floor: 0, results: [], used: new Set(),
@@ -291,6 +291,9 @@ function endGame(failure = '') {
 
   renderRecap(lastResult);
   renderDuel(lastResult);
+  // Una sfida ricevuta vale come Torre del giorno: dall'Allenamento non se ne mandano.
+  for (const id of ['nickname', 'btn-challenge']) $(id).hidden = g.mode === 'training';
+  document.querySelector('label[for="nickname"]').hidden = g.mode === 'training';
   $('share-text').textContent = shareText(lastResult);
   $('copy-feedback').textContent = '';
   $('copy-fallback').hidden = true;
@@ -306,10 +309,12 @@ function renderRecap(r) {
     h('strong', { textContent: res.points })));
   if (r.floors < R.FLOORS) {
     const club = db.clubs[r.clubIds[r.floors]];
-    const examples = club.valid_players.filter((id) => !r.used.has(id)).slice(0, 3).map((id) => db.players[id].name);
+    // In Allenamento le risposte non si svelano.
+    const examples = r.mode === 'training' ? []
+      : club.valid_players.filter((id) => !r.used.has(id)).slice(0, 3).map((id) => db.players[id].name);
     items.push(h('li', {},
       h('span', { className: 'n', textContent: r.floors + 1 }),
-      h('span', { className: 'who' }, club.name, h('small', { textContent: `Potevi dire: ${examples.join(', ')}` })),
+      h('span', { className: 'who' }, club.name, ...(examples.length ? [h('small', { textContent: `Potevi dire: ${examples.join(', ')}` })] : [])),
       h('span', { textContent: r.failure === 'timeout' ? '⏰' : '❌' })));
   }
   $('result-recap').replaceChildren(...items);
@@ -382,7 +387,7 @@ function loadChallenge() {
     $('challenge-warning').hidden = !notes.some(Boolean);
     $('challenge-card').hidden = false;
   } catch (err) {
-    banner(`${err.message} Puoi comunque giocare una Torre normale.`);
+    banner(`${err.message} Puoi comunque giocare la Torre del giorno.`);
   }
 }
 
@@ -402,7 +407,7 @@ function bind() {
   });
   $('btn-mute').addEventListener('click', () => { toggleMute(); unlock(); paintMute(); });
   $('btn-home').addEventListener('click', () => {
-    const counts = R.MAX_GAMES_PER_DAY === null ? '' : ` La partita conta comunque tra le ${R.MAX_GAMES_PER_DAY} di oggi.`;
+    const counts = game?.mode === 'training' ? '' : ' La Torre di oggi è già spesa.';
     if (game && !confirm(`Abbandonare la Torre?${counts}`)) return;
     goHome();
   });
