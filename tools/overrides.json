@@ -127,12 +127,7 @@
       "note": "in prestito all'estero al 30/9/2026"
     }
   ],
-  "add_career": [
-    {
-      "player": "Arthur Theate",
-      "club": "Standard Liegi"
-    }
-  ],
+  "add_career": [],
   "remove_career": [],
   "clubs": {
     "Atalanta": {
