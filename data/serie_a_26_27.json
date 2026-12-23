@@ -3595,7 +3595,7 @@
     "#ffffff",
     "#0b7a3b"
    ],
-   "difficulty_tier": 7,
+   "difficulty_tier": 6,
    "valid_players": [
     "Q19903718",
     "Q64029237"
@@ -4362,7 +4362,7 @@
     "#00428c",
     "#ffffff"
    ],
-   "difficulty_tier": 4,
+   "difficulty_tier": 5,
    "valid_players": [
     "Q122733082",
     "Q123515762",
@@ -4801,7 +4801,7 @@
     "#c8102e",
     "#ffd700"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 9,
    "valid_players": [
     "Q23817858",
     "Q38218627"
@@ -5185,7 +5185,7 @@
     "#ffffff",
     "#e2001a"
    ],
-   "difficulty_tier": 9,
+   "difficulty_tier": 8,
    "valid_players": [
     "Q111345962",
     "Q123289726",
@@ -5803,7 +5803,7 @@
     "#670e36",
     "#95bfe5"
    ],
-   "difficulty_tier": 5,
+   "difficulty_tier": 4,
    "valid_players": [
     "Q15830968",
     "Q18156147",
@@ -5829,14 +5829,14 @@
    ]
   },
   "Q18721": {
-   "name": "Norwich",
+   "name": "Norwich City",
    "country": "ENG",
    "is_current_serie_a": false,
    "colors": [
     "#fff200",
     "#00a650"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 10,
    "valid_players": [
     "Q110320890",
     "Q42847487"
@@ -6256,11 +6256,12 @@
     "#d0202e",
     "#ffffff"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 10,
    "valid_players": [
     "Q123176679",
     "Q17517223",
-    "Q18589243"
+    "Q18589243",
+    "Q97724521"
    ],
    "pattern": "plain"
   },
@@ -6292,7 +6293,7 @@
     "#d0202e",
     "#ffffff"
    ],
-   "difficulty_tier": 7,
+   "difficulty_tier": 6,
    "valid_players": [
     "Q113557117",
     "Q14964792",
@@ -8172,7 +8173,7 @@
     "#ffff00",
     "#ff0000"
    ],
-   "difficulty_tier": 8,
+   "difficulty_tier": 7,
    "valid_players": [
     "Q110714297",
     "Q111009946",
@@ -8706,7 +8707,7 @@
     "#ffffff",
     "#0b2a5b"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 9,
    "valid_players": [
     "Q107739292",
     "Q43769705",
@@ -9035,7 +9036,7 @@
     "#0f7a43",
     "#ffffff"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 10,
    "valid_players": [
     "Q60734883",
     "Q69691627"
@@ -9076,7 +9077,7 @@
     "#111111",
     "#ffffff"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 9,
    "valid_players": [
     "Q111944826",
     "Q56223006",
@@ -10307,7 +10308,7 @@
     "#ffffff",
     "#d0202e"
    ],
-   "difficulty_tier": 7,
+   "difficulty_tier": 6,
    "valid_players": [
     "Q130295509",
     "Q16239746",
@@ -10571,7 +10572,7 @@
     "#ffffff",
     "#dd0741"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 5,
    "valid_players": [
     "Q23047466",
     "Q25409292",
@@ -10899,7 +10900,7 @@
     "#00ff00",
     "#ffffff"
    ],
-   "difficulty_tier": 6,
+   "difficulty_tier": 5,
    "valid_players": [
     "Q134055641",
     "Q56289593",
@@ -11368,7 +11369,7 @@
     "#7b1c2e",
     "#ffffff"
    ],
-   "difficulty_tier": 2,
+   "difficulty_tier": 3,
    "valid_players": [
     "Q107999124",
     "Q108616460",
@@ -11814,7 +11815,7 @@
     "#1d4f9e",
     "#ffffff"
    ],
-   "difficulty_tier": 0,
+   "difficulty_tier": 10,
    "valid_players": [
     "Q23679804",
     "Q47477260"
