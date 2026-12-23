@@ -309,12 +309,9 @@ function renderRecap(r) {
     h('strong', { textContent: res.points })));
   if (r.floors < R.FLOORS) {
     const club = db.clubs[r.clubIds[r.floors]];
-    // In Allenamento le risposte non si svelano.
-    const examples = r.mode === 'training' ? []
-      : club.valid_players.filter((id) => !r.used.has(id)).slice(0, 3).map((id) => db.players[id].name);
     items.push(h('li', {},
       h('span', { className: 'n', textContent: r.floors + 1 }),
-      h('span', { className: 'who' }, club.name, ...(examples.length ? [h('small', { textContent: `Potevi dire: ${examples.join(', ')}` })] : [])),
+      h('span', { className: 'who' }, club.name),
       h('span', { textContent: r.failure === 'timeout' ? '⏰' : '❌' })));
   }
   $('result-recap').replaceChildren(...items);

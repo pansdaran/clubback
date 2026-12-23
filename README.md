@@ -54,7 +54,7 @@ revisione) sono in `meta.pages`; gli autori sono nella cronologia di ciascuna vo
 | Tema | Comportamento |
 |---|---|
 | Invio valido | Si sceglie un calciatore dai suggerimenti. Testo libero o un nome già usato non fermano il timer. |
-| Limite | Una Torre del giorno (o sfida ricevuta) per giorno di calendario, ora locale; conta all'avvio. L'Allenamento è senza limiti e non svela le risposte. |
+| Limite | Una Torre del giorno (o sfida ricevuta) per giorno di calendario, ora locale; conta all'avvio. L'Allenamento è senza limiti. Quando si cade, le risposte non vengono svelate. |
 | Niente vicoli ciechi | Ogni piano ha più risposte valide dei piani precedenti che possono consumarle. |
 | Rarità a freddo | `1 + 1/√(risposte valide)`, limitata a 1.0x–2.0x. |
 | Rarità con storico | Da 8 risposte salvate per quel club: `3 − 4 × quota della scelta`, limitata a 1.0x–3.0x. |
